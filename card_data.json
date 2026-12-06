@@ -1,0 +1,409 @@
+[
+  {
+    "card_id": 100101,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-07-01 10:33:31",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100102,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-03-22 22:08:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100201,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-04-15 17:34:27",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100301,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-06-05 12:16:36",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100401,
+    "rarity": 4,
+    "talent_level": 1,
+    "create_time": "2025-12-08 22:47:27",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100402,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2025-10-15 01:11:24",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100601,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2025-07-09 07:25:05",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100602,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-04-11 03:22:18",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100701,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-06-26 05:04:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100801,
+    "rarity": 4,
+    "talent_level": 2,
+    "create_time": "2025-06-26 05:04:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 100901,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-06-26 05:04:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101001,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-11-05 15:20:25",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101101,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-07-12 01:16:05",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101201,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-03-22 22:11:18",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101301,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-06-26 05:38:04",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101302,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2025-07-26 02:27:17",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101401,
+    "rarity": 4,
+    "talent_level": 3,
+    "create_time": "2025-07-01 10:33:31",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101402,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-02-03 11:30:01",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101601,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-06-05 12:14:41",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101701,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2025-12-08 22:43:44",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 101801,
+    "rarity": 4,
+    "talent_level": 1,
+    "create_time": "2025-07-01 10:33:31",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102001,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2025-11-05 15:20:25",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102101,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-02-26 04:31:56",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102301,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2025-08-14 16:36:34",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102401,
+    "rarity": 4,
+    "talent_level": 3,
+    "create_time": "2025-07-26 02:29:22",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102501,
+    "rarity": 5,
+    "talent_level": 5,
+    "create_time": "2025-12-08 22:02:40",
+    "skill_data_array": [
+      {
+        "skill_id": 200232,
+        "level": 3
+      },
+      {
+        "skill_id": 201202,
+        "level": 3
+      },
+      {
+        "skill_id": 201221,
+        "level": 1
+      },
+      {
+        "skill_id": 201222,
+        "level": 3
+      },
+      {
+        "skill_id": 201421,
+        "level": 1
+      },
+      {
+        "skill_id": 201422,
+        "level": 3
+      },
+      {
+        "skill_id": 201581,
+        "level": 3
+      }
+    ]
+  },
+  {
+    "card_id": 102601,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-06-05 12:15:57",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102701,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-06-28 15:07:25",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 102801,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-03-16 15:07:12",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 103201,
+    "rarity": 5,
+    "talent_level": 5,
+    "create_time": "2025-07-01 10:33:31",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 103501,
+    "rarity": 5,
+    "talent_level": 2,
+    "create_time": "2025-06-27 16:47:16",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 103701,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-03-22 22:12:11",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 103801,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2025-08-01 00:02:32",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 103901,
+    "rarity": 3,
+    "talent_level": 3,
+    "create_time": "2025-12-08 22:46:21",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 104001,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2025-12-08 22:47:27",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 104101,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-06-26 05:04:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 104501,
+    "rarity": 4,
+    "talent_level": 3,
+    "create_time": "2025-06-26 05:23:15",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 104601,
+    "rarity": 4,
+    "talent_level": 5,
+    "create_time": "2025-08-19 19:41:11",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 104801,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-04-15 16:18:57",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 105201,
+    "rarity": 4,
+    "talent_level": 3,
+    "create_time": "2025-06-26 05:04:42",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 105202,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-03-16 15:07:12",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 105601,
+    "rarity": 4,
+    "talent_level": 1,
+    "create_time": "2025-07-09 07:25:05",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 105801,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2025-12-08 22:45:15",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 105901,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-06-05 12:14:01",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106001,
+    "rarity": 5,
+    "talent_level": 5,
+    "create_time": "2025-07-01 10:33:31",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106101,
+    "rarity": 5,
+    "talent_level": 3,
+    "create_time": "2025-06-26 15:16:21",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106102,
+    "rarity": 3,
+    "talent_level": 4,
+    "create_time": "2026-04-28 05:09:12",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106201,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-03-13 01:45:47",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106701,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-03-23 17:02:58",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106801,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-03-16 15:07:12",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 107101,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-03-13 01:45:47",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 107401,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-04-05 22:05:13",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 107801,
+    "rarity": 3,
+    "talent_level": 5,
+    "create_time": "2026-10-24 22:16:58",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 108701,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-11-08 09:22:42",
+    "skill_data_array": []
+  }
+]

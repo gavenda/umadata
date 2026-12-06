@@ -1,0 +1,18 @@
+{
+  "archive_type": "umadump-career",
+  "created_utc": "2026-11-12T18:53:26.493488+00:00",
+  "dumper_version": "2.11.1",
+  "identity": {
+    "single_mode_chara_id": 746,
+    "card_id": 104601,
+    "scenario_id": 3,
+    "route_id": 31,
+    "start_time": "2026-11-12 18:53:21"
+  },
+  "snapshot_phase": "career_observation",
+  "snapshot_file_pattern": "turns/turn_{turn:03d}_{revision:03d}.json",
+  "payload_format": "single_mode_load_response.data",
+  "log_file": "log.json",
+  "event_timeline_file": "events.json",
+  "finalized_veteran_file": "veteran.json"
+}

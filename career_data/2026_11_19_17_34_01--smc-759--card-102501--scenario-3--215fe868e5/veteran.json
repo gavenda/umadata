@@ -1,0 +1,935 @@
+{
+  "viewer_id": 308920455837,
+  "trained_chara_id": 2292,
+  "owner_viewer_id": 0,
+  "owner_trained_chara_id": 0,
+  "single_mode_chara_id": 0,
+  "chara_seed": 0,
+  "card_id": 102501,
+  "succession_trained_chara_id_1": 0,
+  "succession_trained_chara_id_2": 0,
+  "use_type": 0,
+  "speed": 1366,
+  "stamina": 673,
+  "power": 1059,
+  "wiz": 1015,
+  "guts": 598,
+  "fans": 366542,
+  "rank_score": 18927,
+  "rank": 17,
+  "scenario_id": 3,
+  "route_id": 0,
+  "arrive_route_race_id": 0,
+  "proper_ground_turf": 8,
+  "proper_ground_dirt": 1,
+  "proper_running_style_nige": 1,
+  "proper_running_style_senko": 5,
+  "proper_running_style_sashi": 7,
+  "proper_running_style_oikomi": 7,
+  "proper_distance_short": 1,
+  "proper_distance_mile": 2,
+  "proper_distance_middle": 7,
+  "proper_distance_long": 7,
+  "succession_num": 0,
+  "rarity": 5,
+  "is_saved": 1,
+  "is_locked": 0,
+  "talent_level": 5,
+  "race_cloth_id": 0,
+  "chara_grade": 10,
+  "running_style": 4,
+  "nickname_id": 236,
+  "wins": 12,
+  "register_time": "2026-11-19 18:07:00",
+  "create_time": "2026-11-19 18:07:00",
+  "skill_array": [
+    {
+      "skill_id": 100251,
+      "level": 5
+    },
+    {
+      "skill_id": 200012,
+      "level": 1
+    },
+    {
+      "skill_id": 200162,
+      "level": 1
+    },
+    {
+      "skill_id": 200192,
+      "level": 1
+    },
+    {
+      "skill_id": 200331,
+      "level": 1
+    },
+    {
+      "skill_id": 200352,
+      "level": 1
+    },
+    {
+      "skill_id": 200452,
+      "level": 1
+    },
+    {
+      "skill_id": 200501,
+      "level": 1
+    },
+    {
+      "skill_id": 200642,
+      "level": 1
+    },
+    {
+      "skill_id": 201172,
+      "level": 1
+    },
+    {
+      "skill_id": 201202,
+      "level": 1
+    },
+    {
+      "skill_id": 201221,
+      "level": 1
+    },
+    {
+      "skill_id": 201482,
+      "level": 1
+    },
+    {
+      "skill_id": 201492,
+      "level": 1
+    },
+    {
+      "skill_id": 201502,
+      "level": 1
+    },
+    {
+      "skill_id": 201581,
+      "level": 1
+    },
+    {
+      "skill_id": 202021,
+      "level": 1
+    },
+    {
+      "skill_id": 202422,
+      "level": 1
+    },
+    {
+      "skill_id": 910071,
+      "level": 1
+    }
+  ],
+  "support_card_list": [
+    {
+      "position": 1,
+      "support_card_id": 20020,
+      "exp": 74990,
+      "limit_break_count": 4
+    },
+    {
+      "position": 2,
+      "support_card_id": 30010,
+      "exp": 23885,
+      "limit_break_count": 0
+    },
+    {
+      "position": 3,
+      "support_card_id": 30097,
+      "exp": 23885,
+      "limit_break_count": 0
+    },
+    {
+      "position": 4,
+      "support_card_id": 20023,
+      "exp": 74990,
+      "limit_break_count": 4
+    },
+    {
+      "position": 5,
+      "support_card_id": 30028,
+      "exp": 118185,
+      "limit_break_count": 4
+    },
+    {
+      "position": 6,
+      "support_card_id": 30052,
+      "exp": 118185,
+      "limit_break_count": 4
+    }
+  ],
+  "race_result_list": [
+    {
+      "turn": 12,
+      "program_id": 851,
+      "weather": 1,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 24,
+      "program_id": 625,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 2,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 29,
+      "program_id": 169,
+      "weather": 1,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 42,
+      "program_id": 177,
+      "weather": 3,
+      "ground_condition": 4,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 44,
+      "program_id": 168,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 48,
+      "program_id": 81,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 50,
+      "program_id": 8,
+      "weather": 4,
+      "ground_condition": 3,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 56,
+      "program_id": 4,
+      "weather": 3,
+      "ground_condition": 4,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 3,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 60,
+      "program_id": 74,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 70,
+      "program_id": 79,
+      "weather": 3,
+      "ground_condition": 3,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 72,
+      "program_id": 81,
+      "weather": 3,
+      "ground_condition": 4,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 74,
+      "program_id": 2019,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 76,
+      "program_id": 2120,
+      "weather": 1,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    },
+    {
+      "turn": 78,
+      "program_id": 2219,
+      "weather": 2,
+      "ground_condition": 1,
+      "running_style": 4,
+      "popularity": 0,
+      "result_rank": 1,
+      "result_time": 0,
+      "prize_money": 0
+    }
+  ],
+  "win_saddle_id_array": [
+    6,
+    10,
+    11,
+    14,
+    16,
+    42,
+    45,
+    62
+  ],
+  "nickname_id_array": [
+    1,
+    2,
+    7,
+    8,
+    16,
+    22,
+    34,
+    38,
+    42,
+    59,
+    63,
+    92,
+    98,
+    103,
+    121,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    140,
+    142,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241
+  ],
+  "factor_info_array": [
+    {
+      "factor_id": 202,
+      "level": 0
+    },
+    {
+      "factor_id": 2402,
+      "level": 0
+    },
+    {
+      "factor_id": 1001202,
+      "level": 0
+    },
+    {
+      "factor_id": 1002302,
+      "level": 0
+    },
+    {
+      "factor_id": 2001602,
+      "level": 0
+    },
+    {
+      "factor_id": 2004501,
+      "level": 0
+    },
+    {
+      "factor_id": 2005002,
+      "level": 0
+    },
+    {
+      "factor_id": 2012202,
+      "level": 0
+    },
+    {
+      "factor_id": 2014802,
+      "level": 0
+    },
+    {
+      "factor_id": 10250102,
+      "level": 0
+    }
+  ],
+  "factor_extend_array": [],
+  "succession_chara_array": [
+    {
+      "position_id": 10,
+      "card_id": 106701,
+      "rank": 14,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 303,
+          "level": 0
+        },
+        {
+          "factor_id": 3302,
+          "level": 0
+        },
+        {
+          "factor_id": 1000302,
+          "level": 0
+        },
+        {
+          "factor_id": 1000701,
+          "level": 0
+        },
+        {
+          "factor_id": 1001101,
+          "level": 0
+        },
+        {
+          "factor_id": 1002301,
+          "level": 0
+        },
+        {
+          "factor_id": 2002701,
+          "level": 0
+        },
+        {
+          "factor_id": 2002801,
+          "level": 0
+        },
+        {
+          "factor_id": 2004602,
+          "level": 0
+        },
+        {
+          "factor_id": 2007401,
+          "level": 0
+        },
+        {
+          "factor_id": 2024201,
+          "level": 0
+        },
+        {
+          "factor_id": 2100602,
+          "level": 0
+        },
+        {
+          "factor_id": 3000301,
+          "level": 0
+        },
+        {
+          "factor_id": 10670102,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17,
+        19,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        34,
+        35
+      ],
+      "owner_viewer_id": 0
+    },
+    {
+      "position_id": 20,
+      "card_id": 100702,
+      "rank": 16,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 303,
+          "level": 0
+        },
+        {
+          "factor_id": 2402,
+          "level": 0
+        },
+        {
+          "factor_id": 1000301,
+          "level": 0
+        },
+        {
+          "factor_id": 1000601,
+          "level": 0
+        },
+        {
+          "factor_id": 1000701,
+          "level": 0
+        },
+        {
+          "factor_id": 1001201,
+          "level": 0
+        },
+        {
+          "factor_id": 1001801,
+          "level": 0
+        },
+        {
+          "factor_id": 1002301,
+          "level": 0
+        },
+        {
+          "factor_id": 2000101,
+          "level": 0
+        },
+        {
+          "factor_id": 2003602,
+          "level": 0
+        },
+        {
+          "factor_id": 2003801,
+          "level": 0
+        },
+        {
+          "factor_id": 2011001,
+          "level": 0
+        },
+        {
+          "factor_id": 2011502,
+          "level": 0
+        },
+        {
+          "factor_id": 2014801,
+          "level": 0
+        },
+        {
+          "factor_id": 2017002,
+          "level": 0
+        },
+        {
+          "factor_id": 2022601,
+          "level": 0
+        },
+        {
+          "factor_id": 2100701,
+          "level": 0
+        },
+        {
+          "factor_id": 10070201,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        25,
+        26,
+        27,
+        33,
+        34,
+        38,
+        165
+      ],
+      "owner_viewer_id": 368457784273
+    },
+    {
+      "position_id": 11,
+      "card_id": 106001,
+      "rank": 13,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 202,
+          "level": 0
+        },
+        {
+          "factor_id": 1101,
+          "level": 0
+        },
+        {
+          "factor_id": 2001402,
+          "level": 0
+        },
+        {
+          "factor_id": 2004902,
+          "level": 0
+        },
+        {
+          "factor_id": 3000202,
+          "level": 0
+        },
+        {
+          "factor_id": 10600101,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        6,
+        10,
+        14,
+        15,
+        26,
+        117,
+        141
+      ],
+      "owner_viewer_id": 0
+    },
+    {
+      "position_id": 12,
+      "card_id": 100103,
+      "rank": 17,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 203,
+          "level": 0
+        },
+        {
+          "factor_id": 2402,
+          "level": 0
+        },
+        {
+          "factor_id": 2004602,
+          "level": 0
+        },
+        {
+          "factor_id": 2007402,
+          "level": 0
+        },
+        {
+          "factor_id": 2016103,
+          "level": 0
+        },
+        {
+          "factor_id": 3000202,
+          "level": 0
+        },
+        {
+          "factor_id": 10010301,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        10,
+        11,
+        12,
+        13,
+        16,
+        82
+      ],
+      "owner_viewer_id": 852516609257
+    },
+    {
+      "position_id": 21,
+      "card_id": 101402,
+      "rank": 15,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 303,
+          "level": 0
+        },
+        {
+          "factor_id": 1102,
+          "level": 0
+        },
+        {
+          "factor_id": 1000603,
+          "level": 0
+        },
+        {
+          "factor_id": 1000702,
+          "level": 0
+        },
+        {
+          "factor_id": 1001701,
+          "level": 0
+        },
+        {
+          "factor_id": 1001802,
+          "level": 0
+        },
+        {
+          "factor_id": 1001901,
+          "level": 0
+        },
+        {
+          "factor_id": 1002401,
+          "level": 0
+        },
+        {
+          "factor_id": 1003102,
+          "level": 0
+        },
+        {
+          "factor_id": 2001401,
+          "level": 0
+        },
+        {
+          "factor_id": 2003502,
+          "level": 0
+        },
+        {
+          "factor_id": 2004901,
+          "level": 0
+        },
+        {
+          "factor_id": 2006002,
+          "level": 0
+        },
+        {
+          "factor_id": 2006102,
+          "level": 0
+        },
+        {
+          "factor_id": 2007002,
+          "level": 0
+        },
+        {
+          "factor_id": 2010301,
+          "level": 0
+        },
+        {
+          "factor_id": 2015901,
+          "level": 0
+        },
+        {
+          "factor_id": 2016101,
+          "level": 0
+        },
+        {
+          "factor_id": 2016802,
+          "level": 0
+        },
+        {
+          "factor_id": 2024501,
+          "level": 0
+        },
+        {
+          "factor_id": 3000401,
+          "level": 0
+        },
+        {
+          "factor_id": 10140201,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        25,
+        26,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        38,
+        165,
+        168,
+        65,
+        85
+      ],
+      "owner_viewer_id": 946600361267
+    },
+    {
+      "position_id": 22,
+      "card_id": 100101,
+      "rank": 17,
+      "rarity": 3,
+      "talent_level": 5,
+      "factor_info_array": [
+        {
+          "factor_id": 303,
+          "level": 0
+        },
+        {
+          "factor_id": 1101,
+          "level": 0
+        },
+        {
+          "factor_id": 1000302,
+          "level": 0
+        },
+        {
+          "factor_id": 1001001,
+          "level": 0
+        },
+        {
+          "factor_id": 1001601,
+          "level": 0
+        },
+        {
+          "factor_id": 1002302,
+          "level": 0
+        },
+        {
+          "factor_id": 2003301,
+          "level": 0
+        },
+        {
+          "factor_id": 2003502,
+          "level": 0
+        },
+        {
+          "factor_id": 2003602,
+          "level": 0
+        },
+        {
+          "factor_id": 2005102,
+          "level": 0
+        },
+        {
+          "factor_id": 2006002,
+          "level": 0
+        },
+        {
+          "factor_id": 2014103,
+          "level": 0
+        },
+        {
+          "factor_id": 2016103,
+          "level": 0
+        },
+        {
+          "factor_id": 2100302,
+          "level": 0
+        },
+        {
+          "factor_id": 10010102,
+          "level": 0
+        }
+      ],
+      "win_saddle_id_array": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        25,
+        26,
+        27,
+        34,
+        35,
+        42,
+        45,
+        62,
+        64,
+        71,
+        76,
+        83,
+        84,
+        93,
+        96,
+        122,
+        124,
+        126,
+        130,
+        132
+      ],
+      "owner_viewer_id": 368457784273
+    }
+  ],
+  "icon_type": 0,
+  "memo": ""
+}
