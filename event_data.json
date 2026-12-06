@@ -15133,6 +15133,12 @@
       "new_flag": 0
     },
     {
+      "chara_id": 1053,
+      "data_id": 830094001,
+      "create_time": "0000-00-00 00:00:00",
+      "new_flag": 0
+    },
+    {
       "chara_id": 1054,
       "data_id": 801054001,
       "create_time": "0000-00-00 00:00:00",
@@ -17067,6 +17073,12 @@
     {
       "chara_id": 1064,
       "data_id": 830027001,
+      "create_time": "0000-00-00 00:00:00",
+      "new_flag": 0
+    },
+    {
+      "chara_id": 1064,
+      "data_id": 830115001,
       "create_time": "0000-00-00 00:00:00",
       "new_flag": 0
     },

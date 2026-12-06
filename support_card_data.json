@@ -20,7 +20,7 @@
     "exp": 155,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:04:42",
     "create_time": "2025-06-26 05:04:42",
     "extra_data": {
@@ -95,7 +95,7 @@
     "exp": 2910,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-26 05:38:53",
     "create_time": "2025-06-26 05:38:53",
     "extra_data": {
@@ -380,7 +380,7 @@
     "exp": 3005,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-27 21:32:03",
     "create_time": "2025-06-27 21:32:03",
     "extra_data": {
@@ -455,7 +455,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-27 16:49:39",
     "create_time": "2025-06-27 16:49:39",
     "extra_data": {
@@ -725,7 +725,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-26 05:04:42",
     "create_time": "2025-06-26 05:04:42",
     "extra_data": {
@@ -830,7 +830,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-07-16 22:18:45",
     "create_time": "2025-07-16 22:18:45",
     "extra_data": {
@@ -1053,14 +1053,14 @@
     "viewer_id": 308920455837,
     "support_card_id": 10071,
     "exp": 0,
-    "limit_break_count": 3,
+    "limit_break_count": 4,
     "favorite_flag": 0,
     "stock": 0,
     "possess_time": "2026-08-06 02:33:19",
     "create_time": "2026-08-06 02:33:19",
     "extra_data": {
       "level": 1,
-      "max_level": 35,
+      "max_level": 40,
       "best_training": 3
     }
   },
@@ -1085,7 +1085,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-12-18 22:09:37",
     "create_time": "2025-12-18 22:09:37",
     "extra_data": {
@@ -1400,7 +1400,7 @@
     "exp": 74990,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-26 05:39:33",
     "create_time": "2025-06-26 05:39:33",
     "extra_data": {
@@ -1923,14 +1923,14 @@
     "viewer_id": 308920455837,
     "support_card_id": 20040,
     "exp": 0,
-    "limit_break_count": 3,
+    "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 0,
     "possess_time": "2026-03-19 17:23:04",
     "create_time": "2026-03-19 17:23:04",
     "extra_data": {
       "level": 1,
-      "max_level": 40,
+      "max_level": 45,
       "best_training": 1
     }
   },
@@ -3017,15 +3017,15 @@
   {
     "viewer_id": 308920455837,
     "support_card_id": 30137,
-    "exp": 37785,
-    "limit_break_count": 1,
+    "exp": 56935,
+    "limit_break_count": 2,
     "favorite_flag": 0,
     "stock": 0,
     "possess_time": "2026-12-02 19:45:59",
     "create_time": "2026-12-02 19:45:59",
     "extra_data": {
-      "level": 35,
-      "max_level": 35,
+      "level": 40,
+      "max_level": 40,
       "best_training": 6
     }
   },
