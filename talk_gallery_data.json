@@ -303,6 +303,14 @@
     {
       "home_story_trigger_id": 584,
       "new_flag": 1
+    },
+    {
+      "home_story_trigger_id": 585,
+      "new_flag": 1
+    },
+    {
+      "home_story_trigger_id": 590,
+      "new_flag": 1
     }
   ]
 }

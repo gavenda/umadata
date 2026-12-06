@@ -126,6 +126,13 @@
     "skill_data_array": []
   },
   {
+    "card_id": 101502,
+    "rarity": 3,
+    "talent_level": 1,
+    "create_time": "2026-12-04 04:31:49",
+    "skill_data_array": []
+  },
+  {
     "card_id": 101601,
     "rarity": 3,
     "talent_level": 1,
@@ -362,6 +369,13 @@
     "rarity": 3,
     "talent_level": 5,
     "create_time": "2026-03-13 01:45:47",
+    "skill_data_array": []
+  },
+  {
+    "card_id": 106601,
+    "rarity": 1,
+    "talent_level": 1,
+    "create_time": "2026-12-04 04:31:49",
     "skill_data_array": []
   },
   {

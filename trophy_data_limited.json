@@ -5056,6 +5056,10 @@
             "win_count": 0
           },
           {
+            "chara_id": 1074,
+            "win_count": 0
+          },
+          {
             "chara_id": 1006,
             "win_count": 0
           },
@@ -5101,10 +5105,6 @@
           },
           {
             "chara_id": 1068,
-            "win_count": 0
-          },
-          {
-            "chara_id": 1074,
             "win_count": 0
           }
         ]
@@ -5209,6 +5209,51 @@
           },
           {
             "chara_id": 1071,
+            "win_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trophy_id": 9023,
+    "create_time": "0000-00-00 00:00:00",
+    "race_instance_info_array": [
+      {
+        "race_instance_id": 0,
+        "trophy_chara_info_array": [
+          {
+            "chara_id": 1025,
+            "win_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trophy_id": 9033,
+    "create_time": "0000-00-00 00:00:00",
+    "race_instance_info_array": [
+      {
+        "race_instance_id": 0,
+        "trophy_chara_info_array": [
+          {
+            "chara_id": 1025,
+            "win_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trophy_id": 9043,
+    "create_time": "0000-00-00 00:00:00",
+    "race_instance_info_array": [
+      {
+        "race_instance_id": 0,
+        "trophy_chara_info_array": [
+          {
+            "chara_id": 1025,
             "win_count": 0
           }
         ]
