@@ -20,7 +20,7 @@
     "exp": 155,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-26 05:04:42",
     "create_time": "2025-06-26 05:04:42",
     "extra_data": {
@@ -35,7 +35,7 @@
     "exp": 130,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:04:42",
     "create_time": "2025-06-26 05:04:42",
     "extra_data": {
@@ -110,7 +110,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:38:53",
     "create_time": "2025-06-26 05:38:53",
     "extra_data": {
@@ -365,7 +365,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:29:59",
     "create_time": "2025-06-26 05:29:59",
     "extra_data": {
@@ -545,7 +545,7 @@
     "exp": 2085,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 2,
+    "stock": 3,
     "possess_time": "2025-06-26 05:29:43",
     "create_time": "2025-06-26 05:29:43",
     "extra_data": {
@@ -680,7 +680,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-29 07:52:53",
     "create_time": "2025-06-29 07:52:53",
     "extra_data": {
@@ -830,7 +830,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-07-16 22:18:45",
     "create_time": "2025-07-16 22:18:45",
     "extra_data": {
@@ -1325,7 +1325,7 @@
     "exp": 0,
     "limit_break_count": 1,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2026-12-02 05:22:40",
     "create_time": "2026-12-02 05:22:40",
     "extra_data": {
@@ -1535,7 +1535,7 @@
     "exp": 74990,
     "limit_break_count": 4,
     "favorite_flag": 1,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:29:43",
     "create_time": "2025-06-26 05:29:43",
     "extra_data": {
@@ -3017,15 +3017,15 @@
   {
     "viewer_id": 308920455837,
     "support_card_id": 30137,
-    "exp": 56935,
-    "limit_break_count": 2,
+    "exp": 82935,
+    "limit_break_count": 3,
     "favorite_flag": 0,
     "stock": 0,
     "possess_time": "2026-12-02 19:45:59",
     "create_time": "2026-12-02 19:45:59",
     "extra_data": {
-      "level": 40,
-      "max_level": 40,
+      "level": 45,
+      "max_level": 45,
       "best_training": 6
     }
   },
