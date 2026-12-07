@@ -1,0 +1,284 @@
+# [Creeping Shadow] Manhattan Cafe | scenario 5 | stats s/t/p/g/w
+# deck: 1=[Radiant] Mejiro Ramonu LB1, 2=[Fire at My Heels] Kitasan Black LB4, 3=[5:00 a.m.—Right on Schedule] Eishin Flash LB4, 4=[Q≠0] Agnes Tachyon LB1, 5=[Chasing Eternal Glory] Progenitors and Guides LB1, 6=[Daring to Dream] Nice Nature LB4
+# C rows: training L<level> f<fail%> gains w[partners] (! = hint partner)
+T29 461/378/465/202/272 hp38/104 mot5 sp418 fans8637 -> 464/381/468/202/275 hp38 sp462
+  E Run in Yayoi Sho (G2) => Competed as the number 1 favorite and won; Agnes Tachyon placed 2nd
+  E After the Yayoi Sho: Guidepost => Speed+3; Stamina+3; Power+3; Wit+3; Skill Pts+44; hint+1 Cloudy Days ○; bond Director Akikawa+4
+  E Embraced in a Sea of Insight => Obtained Stamina Fragment; Obtained Power Crystal
+T30 464/381/468/202/275 hp38/104 mot5 sp462 fans16274 -> 464/381/468/202/275 hp104 sp462
+  C SpdL3 f23% s+35,p+10,sp+13,hp-21 w[Kitasan Black, Eishin Flash, Nice Nature] | StaL2 f21% t+18,g+9,sp+9,hp-21 w[Mejiro Ramonu, Agnes Tachyon, Etsuko Otonashi] | PowL3 f23% t+6,p+13,sp+6,hp-22 | GutL2 f25% s+2,p+3,g+12,sp+6,hp-21 | WitL2 f0% s+2,w+10,sp+6,hp+5 w[Director Akikawa]
+  E The Blessing of the Three Goddesses
+  E Rest
+  E Well-Rested! [opts:You look well.] => Energy recovered by 66
+  E Embraced in a Sea of Insight => Obtained Guts Fragment; Obtained Stamina Crystal; Obtained Power Crystal; Obtained Darley Arabian's Wisdom
+T31 464/381/468/202/275 hp104/104 mot5 sp462 fans16274 -> 543/466/511/202/275 hp86 sp478
+  C SpdL3 f0% s+36,p+11,sp+14,hp-21 w[Kitasan Black!, Agnes Tachyon, Nice Nature] | StaL2 f0% t+14,g+7,sp+6,hp-21 w[Etsuko Otonashi] | PowL3 f0% t+6,p+13,sp+6,hp-22 | GutL2 f0% s+2,p+3,g+12,sp+6,hp-21 w[Director Akikawa] | WitL2 f0% s+4,w+13,sp+7,hp+5 w[Eishin Flash]
+  E Inspiration
+  E Spark of Inspiration => Speed cap+3; Speed+25; Stamina cap+14; Stamina+85; Power cap+5; Power+22; Wit cap+6; Late Surger Aptitude went up; hint+2 Rainy Days ○; hint+2 Eternal Encompassing Shine; hint+3 Presents from X
+  E Inspiration
+  E Training: Turf (level 3) => Speed+54; Power+21; Skill Pts+16; Energy-18; bond Kitasan Black+4; bond Agnes Tachyon+7; bond Nice Nature+4
+  E A Hint for Growth => hint+3 Straightaway Recovery; bond Kitasan Black is maxed out
+T32 543/466/511/202/275 hp86/104 mot5 sp478 fans16274 -> 564/471/511/202/301 hp96 sp504
+  C SpdL3 f0% s+14,p+3,sp+6,hp-21 | StaL2 f0% t+17,g+9,sp+7,hp-21 w[Kitasan Black] | PowL3 f0% t+9,p+16,sp+6,hp-22 w[Agnes Tachyon, Progenitors and Guides] | GutL2 f0% s+5,p+5,g+17,sp+10,hp-21 w[Mejiro Ramonu!, Eishin Flash, Etsuko Otonashi] | WitL2 f0% s+3,w+19,sp+9,hp+10 w[Nice Nature!]
+  E Through the Crystalline Glass [opts:Everything okay here? Should I get security?|Your older sister?|Sorry, what was that?|I see...|Jewels...|Did you explain to her the reasoning behind
+your choice?|...?!|(Wow...)|(He's so shocked, he fell to his knees!)|...!|Looks like it.|Whoa!|(Hm... They think she's like a gemstone, eh?)] => Speed+5; Stamina+5; Wit+5; Skill Pts+16; bond Mejiro Ramonu is maxed out
+  E Training: Study (level 2) => Speed+16; Wit+21; Skill Pts+10; Energy recovered by 10; bond Nice Nature is maxed out
+  E A Hint for Growth => hint+2 Lay Low; bond Nice Nature is maxed out
+T33 564/471/511/202/301 hp96/104 mot5 sp504 fans16274 -> 564/471/511/202/306 hp96 sp504
+  C SpdL3 f0% s+19,p+4,sp+7,hp-21 w[Agnes Tachyon] | StaL2 f0% t+14,g+7,sp+6,hp-21 w[Director Akikawa] | PowL3 f0% t+7,p+18,sp+7,hp-22 w[Kitasan Black, Etsuko Otonashi] | GutL2 f0% s+3,p+5,g+12,sp+6,hp-21 w[Progenitors and Guides] | WitL2 f0% s+9,w+36,sp+19,hp+13 w[Mejiro Ramonu, Eishin Flash, Nice Nature]
+  E Stepping Back => Wit+5
+T34 587/471/511/202/347 hp104/104 mot5 sp525 fans16274 -> 587/476/511/202/347 hp104 sp525
+  C SpdL3 f0% s+17,p+4,sp+7,hp-21 w[Nice Nature!, Etsuko Otonashi] | StaL2 f0% t+14,g+7,sp+6,hp-21 w[Director Akikawa] | PowL3 f0% t+7,p+16,sp+8,hp-22 w[Mejiro Ramonu] | GutL2 f0% s+4,p+7,g+15,sp+7,hp-21 w[Kitasan Black, Progenitors and Guides] | WitL2 f0% s+4,w+13,sp+7,hp+5 w[Eishin Flash]
+  E Training: Study (level 2) => Speed+23; Wit+41; Skill Pts+21; Energy recovered by 8; bond Eishin Flash+7; bond Mejiro Ramonu is maxed out; bond Nice Nature is maxed out
+  E Giving Up => Stamina+5
+T35 604/476/528/220/347 hp86/104 mot5 sp533 fans16274 -> 641/476/542/220/347 hp68 sp542
+  C SpdL3 f0% s+22,p+5,sp+8,hp-21 w[Eishin Flash] | StaL2 f0% t+14,g+7,sp+6,hp-21 | PowL3 f0% t+7,p+15,sp+7,hp-22 w[Nice Nature] | GutL2 f0% s+4,p+4,g+15,sp+9,hp-21 w[Mejiro Ramonu, Agnes Tachyon!, Etsuko Otonashi] | WitL2 f0% s+3,w+13,sp+7,hp+5 w[Kitasan Black, Director Akikawa]
+  E Training: Slope (level 2) => Speed+17; Power+17; Guts+18; Skill Pts+8; Energy-18; bond Progenitors and Guides+4; bond Kitasan Black is maxed out
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+  E Training: Turf (level 3) => Speed+37; Power+14; Skill Pts+9; Energy-18; bond Eishin Flash+7
+  E Shining in Their Own Way
+T36 641/476/542/220/347 hp68/104 mot5 sp542 fans16274
+  C SpdL4 f0% s+21,p+6,sp+7,hp-23 w[Agnes Tachyon] | StaL2 f0% t+21,g+11,sp+9,hp-21 w[Kitasan Black, Eishin Flash] | PowL3 f0% t+7,p+15,sp+7,hp-22 w[Nice Nature] | GutL2 f0% s+2,p+4,g+14,sp+8,hp-21 w[Mejiro Ramonu] | WitL2 f0% s+2,w+10,sp+6,hp+5 w[Director Akikawa]
+  E Training Level Up => Speed training leveled up
+T37 677/476/558/220/347 hp48/104 mot5 sp550 fans16274 -> 707/476/558/220/384 hp104 sp567
+  C SpeedL5 f8% s+16,p+6,sp+6,hp-25 | StaminaL5 f6% t+22,g+11,sp+7,hp-26 w[Nice Nature] | PowerL5 f7% t+11,p+19,sp+7,hp-26 w[Eishin Flash] | GutsL5 f9% s+5,p+6,g+16,sp+6,hp-26 w[Progenitors and Guides] | WitL5 f0% hp+8,s+12,w+30,sp+15 w[Mejiro Ramonu, Kitasan Black, Agnes Tachyon!]
+  E Training: Turf (level 4) => Speed+36; Power+16; Skill Pts+8; Energy-20; bond Agnes Tachyon+7
+  E Summer Camp (Year 2) Begins!
+  E Encouragement! A Gift for Summer
+Camp
+  E Divine Wisdom => Divine Wisdom absorbed; Energy recovered by 50; Darley Arabian's Insight Lvl+1!; For 1 turn(s), effectiveness of all Training surpasses Lvl 5!; All stats gained from racing will be increased by 35%
+T38 713/476/560/220/384 hp104/104 mot5 sp567 fans16274
+  C SpeedL5 f0% s+16,p+6,sp+6,hp-25 | StaminaL5 f0% t+25,g+12,sp+7,hp-26 w[Progenitors and Guides, Nice Nature] | PowerL5 f0% t+9,p+15,sp+6,hp-26 | GutsL5 f0% s+6,p+6,g+20,sp+9,hp-26 w[Mejiro Ramonu, Agnes Tachyon] | WitL5 f0% hp+5,s+4,w+14,sp+6
+  E Training: SeaTraining5 (level 5) => Speed+30; Wit+37; Skill Pts+17; Energy recovered by 6; bond Agnes Tachyon+6; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out
+  E A Hint for Growth => Speed+6; Power+2; bond Agnes Tachyon is maxed out
+T39 713/505/560/234/384 hp82/104 mot5 sp575 fans16274
+  C SpeedL5 f0% s+26,p+8,sp+8,hp-25 w[Eishin Flash] | StaminaL5 f0% t+20,g+10,sp+6,hp-26 w[Agnes Tachyon] | PowerL5 f0% t+11,p+17,sp+6,hp-26 w[Progenitors and Guides] | GutsL5 f0% s+6,p+10,g+27,sp+12,hp-26 w[Mejiro Ramonu, Kitasan Black, Nice Nature] | WitL5 f0% hp+5,s+4,w+14,sp+6
+  E Training: SeaTraining2 (level 5) => Stamina+29; Guts+14; Skill Pts+8; Energy-22; bond Progenitors and Guides+4; bond Nice Nature is maxed out; Obtained Stamina Fragment
+T40 743/505/569/234/384 hp61/104 mot5 sp584 fans16274 -> 780/509/591/234/384 hp40 sp594
+  C SpeedL5 f0% s+30,p+11,sp+9,hp-25 w[Agnes Tachyon, Progenitors and Guides] | StaminaL5 f0% t+27,g+14,sp+10,hp-26 w[Mejiro Ramonu, Eishin Flash!] | PowerL5 f0% t+9,p+15,sp+6,hp-26 | GutsL5 f0% s+5,p+9,g+23,sp+9,hp-26 w[Kitasan Black, Nice Nature!] | WitL5 f0% hp+5,s+4,w+14,sp+6
+  E Training: SeaTraining1 (level 5) => Speed+30; Power+9; Skill Pts+9; Energy-21; bond Eishin Flash+7; Obtained Speed Fragment; Obtained Speed Fragment; Obtained Stamina Crystal
+  E At Summer Camp (Year 2) [opts:Yes, I want to know more about her.|You said your friend "leads" you. What does
+that mean?|...Is she still the only one?|Lavender|What?!] => Power+10
+  E Training: SeaTraining1 (level 5) => Speed+37; Power+12; Skill Pts+10; Energy-21; bond Progenitors and Guides+3; bond Agnes Tachyon is maxed out; Obtained Speed Fragment; Obtained Speed Fragment; Obtained Speed Crystal; Obtained Stamina Crystal
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Acquired Pure Passion: Progenitors and Guides; bond Progenitors and Guides is maxed out; Obtained Speed Fragment; Obtained Speed Crystal
+  E Ripening Progress
+T41 785/514/591/234/389 hp40/104 mot5 sp594 fans16274 -> 844/514/607/234/389 hp21 sp643
+  C SpdL4 f20% s+40,p+14,sp+14,hp-23 w[Kitasan Black, Agnes Tachyon, Etsuko Otonashi] | StaL2 f17% t+14,g+7,sp+6,hp-21 | PowL3 f19% t+9,p+19,sp+10,hp-22 w[Mejiro Ramonu, Eishin Flash!] | GutL2 f21% s+2,p+3,g+12,sp+6,hp-21 w[Director Akikawa] | WitL2 f0% s+7,w+27,sp+14,hp+11 w[Progenitors and Guides, Nice Nature]
+  E Summer Camp (Year 2) Ends [opts:...I learned a few things.] => Speed+5; Stamina+5; Wit+5
+  E The Ultimate Omlet Training Arc [opts:What's with all the noise?!|What are you two doing?|That's so impressive!|Where are you going?!|You're soaking wet!|(She threw the eggs and the frying pan in the
+air!)|(I can see it—the infinite cosmos!)|...It's just a regular, everyday omelet!|The power of endless possibility! Infinityyyyy!] => Skill Pts+33; bond Bamboo Memory didn't go up
+  E Training: Turf (level 4) => Speed+59; Power+16; Skill Pts+16; Energy-19; bond Etsuko Otonashi+2; bond Kitasan Black is maxed out; bond Agnes Tachyon is maxed out; Obtained Power Fragment; Obtained Power Fragment; Obtained Power Crystal; Obtained Speed Crystal; Obtained Byerley Turk's Wisdom
+T42 846/514/607/234/389 hp21/104 mot5 sp643 fans16274 -> 846/514/607/234/389 hp32 sp643
+  E Reporter's Appraisal => Speed+2; bond Etsuko Otonashi+7
+  E Irrepressible Feelings [opts:Nice work!|Yep. So I guess you felt like racing?|What's wrong?|Go eat something sweet.|She really respects you...] => Energy recovered by 11; bond Nice Nature is maxed out
+  E Before the St. Lite Kinen
+  E Run in St. Lite Kinen (G2) => Competed as the number 1 favorite and won
+  E After the St. Lite Kinen: Sixth Sense => Speed+3; Stamina+3; Guts+3; Wit+3; Skill Pts+44; bond Director Akikawa+4
+T43 849/517/607/237/392 hp32/104 mot5 sp687 fans24425 -> 860/517/607/237/403 hp62 sp417
+  C SpdL4 f37% s+29,p+8,sp+12,hp-23 w[Mejiro Ramonu, Eishin Flash] | StaL2 f33% t+14,g+7,sp+6,hp-21 | PowL3 f35% t+6,p+13,sp+6,hp-22 w[Director Akikawa] | GutL2 f37% s+7,p+12,g+24,sp+14,hp-21 w[Kitasan Black, Progenitors and Guides, Nice Nature] | WitL2 f1% s+3,w+11,sp+6,hp+5 w[Agnes Tachyon]
+  E Taking a Break => Pure Passion: Progenitors and Guides lost. Friendship Training with Progenitors and Guides can no longer be triggered
+  E Go for recreation with Godolphin Barb
+  E Almost like Magic => Energy recovered by 30; Mood remains Great; Speed+11; Wit+11; hint+1 Productive Plan; hint+1 Countermeasure; bond Progenitors and Guides is maxed out
+  E Invitation to the WBC
+T44 860/517/607/237/403 hp62/104 mot5 sp417 fans24425 -> 860/517/607/237/403 hp62 sp417
+  E Before the Kikuka Sho
+  E Run in Kikuka Sho (G1) => Competed as the number 1 favorite and placed 2nd
+  E After the Kikuka Sho: Fruition => Speed+2; Stamina+2; Power+2; Guts+2; Wit+2; Skill Pts+57; bond Director Akikawa+4
+T45 862/519/609/239/405 hp62/104 mot5 sp474 fans31475 -> 905/519/621/239/405 hp43 sp483
+  C SpdL4 f0% s+24,p+7,sp+8,hp-23 w[Eishin Flash, Director Akikawa] | StaL2 f0% t+17,g+8,sp+8,hp-21 w[Mejiro Ramonu, Etsuko Otonashi] | PowL3 f0% t+8,p+15,sp+7,hp-22 w[Progenitors and Guides] | GutL2 f0% s+2,p+4,g+14,sp+7,hp-21 w[Nice Nature] | WitL2 f0% s+3,w+11,sp+6,hp+5 w[Agnes Tachyon]
+  E Training: Turf (level 4) => Speed+43; Power+12; Skill Pts+9; Energy-19; bond Eishin Flash+2; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+3; bond Director Akikawa+5
+T46 905/519/621/239/405 hp43/104 mot5 sp486 fans31475 -> 905/519/621/239/405 hp54 sp519
+  C SpdL4 f15% s+15,p+4,sp+6,hp-23 w[Director Akikawa] | StaL2 f12% t+16,g+8,sp+7,hp-21 w[Nice Nature!] | PowL3 f14% t+6,p+13,sp+6,hp-22 w[Etsuko Otonashi] | GutL2 f16% s+2,p+4,g+14,sp+8,hp-21 w[Mejiro Ramonu] | WitL2 f0% s+4,w+14,sp+9,hp+5 w[Kitasan Black!, Progenitors and Guides]
+  E Training Level Up => Speed training leveled up
+  E Researching the Limits of Running:
+Velocity [opts:That was Agnes Tachyon?!|What happened to you?|But did you really need that device?] => Energy recovered by 11; Skill Pts+33; hint+3 Unstoppable
+  E Go for recreation with Byerley Turk
+T47 905/527/629/247/405 hp84/108 mot5 sp519 fans31475 -> 907/527/631/247/407 hp84 sp519
+  C SpdL5 f0% s+31,p+13,sp+13,hp-25 w[Mejiro Ramonu, Kitasan Black] | StaL2 f0% t+14,g+7,sp+6,hp-21 | PowL3 f0% t+6,p+13,sp+6,hp-22 | GutL2 f0% s+3,p+3,g+13,sp+6,hp-21 w[Agnes Tachyon] | WitL2 f0% s+6,w+24,sp+10,hp+10 w[Eishin Flash, Nice Nature!, Etsuko Otonashi]
+  E The Cyclone's Strength [opts:What about the two behind you?|...Want to head back?|G-got it!|Another?|I don't know what we would've done without
+you.] => Max Energy increased by 4; Energy recovered by 30; Mood remains Great; Stamina+8; Power+8; Guts+8; hint+1 All I've Got; hint+1 Deep Breaths; bond Progenitors and Guides is maxed out
+  E Chasing Brilliance [opts:All good. You're really getting into this.|Satono Diamond's?|Why not get some advice?] => Mood remains Great; Speed+2; Power+2; Wit+2; bond Kitasan Black is maxed out
+T48 958/527/651/247/407 hp63/108 mot5 sp534 fans31475 -> 961/530/654/250/410 hp53 sp591
+  E Training: Turf (level 5) => Speed+51; Power+20; Skill Pts+15; Energy-21; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out
+  E Tea Trap => Energy-10; Mood went down
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; T.M. Opera O placed 4th; Meisho Doto placed 3rd
+  E After the Arima Kinen: Phenomenon => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+57; hint+1 Firm Conditions ○; hint+1 Outer Swell; bond Director Akikawa+4
+  E Before the WBC
+  E Run in WBC (EX) => Competed as the number 1 favorite and won
+T49 980/549/673/269/429 hp53/108 mot4 sp705 fans91995 -> 1028/549/691/269/429 hp82 sp716
+  C SpdL5 f1% s+28,p+12,sp+10,hp-25 w[Kitasan Black, Nice Nature!] | StaL2 f0% t+18,g+8,sp+9,hp-21 w[Mejiro Ramonu!, Progenitors and Guides] | PowL3 f0% t+7,p+15,sp+7,hp-22 w[Eishin Flash, Agnes Tachyon] | GutL2 f1% s+2,p+3,g+11,sp+5,hp-21 w[Director Akikawa] | WitL2 f0% s+2,w+9,sp+5,hp+5 w[Etsuko Otonashi]
+  E After the WBC: Victory => Speed+19; Stamina+19; Power+19; Guts+19; Wit+19; Skill Pts+114; bond Director Akikawa+5
+  E New Year's Shrine Visit [opts:She said she was too busy.|...?!|The soothing of starlight.] => Energy recovered by 30
+  E Training Level Up => Stamina training leveled up; Power training leveled up; Guts training leveled up; Wit training leveled up
+  E Training: Turf (level 5) => Speed+48; Power+18; Skill Pts+11; Energy-21; bond Kitasan Black is maxed out; bond Nice Nature is maxed out
+  E A Hint for Growth => hint+2 Kokura Racecourse ○; bond Nice Nature is maxed out
+  E Raffle Time! [opts:What kind of fable?|Let's eat it!] => Energy recovered by 20
+T50 1028/549/691/269/429 hp82/108 mot4 sp716 fans91995 -> 1028/549/691/269/429 hp82 sp716
+  C SpdL5 f0% s+15,p+5,sp+5,hp-25 w[Etsuko Otonashi] | StaL3 f0% t+17,g+7,sp+6,hp-22 w[Nice Nature] | PowL4 f0% t+9,p+19,sp+7,hp-24 w[Kitasan Black, Agnes Tachyon] | GutL3 f0% s+5,p+5,g+14,sp+8,hp-22 w[Eishin Flash, Progenitors and Guides] | WitL3 f0% s+2,w+11,sp+5,hp+5 w[Director Akikawa]
+  E A Logical Conclusion
+  E Go for recreation with Darley Arabian
+  E From Goddesses to Students [opts:I'm glad I had good news to share.|All teachers should aspire to be like you.|I want to train her into a strong runner.|...Me?|A-a hundred?!] => Energy recovered by 26; Mood went up; Stamina+15; Power+15; Guts+15; bond Progenitors and Guides is maxed out
+T51 1028/564/706/284/429 hp108/108 mot5 sp716 fans91995 -> 1050/564/706/284/459 hp108 sp727
+  C SpdL5 f0% s+26,p+11,sp+9,hp-25 w[Kitasan Black] | StaL3 f0% t+15,g+7,sp+6,hp-22 w[Etsuko Otonashi] | PowL4 f0% t+9,p+17,sp+8,hp-24 w[Mejiro Ramonu] | GutL3 f0% s+5,p+5,g+15,sp+8,hp-22 w[Agnes Tachyon, Progenitors and Guides] | WitL3 f0% s+6,w+26,sp+10,hp+10 w[Eishin Flash, Nice Nature, Director Akikawa]
+  E Valentine's Day [opts:I can't.|That's right...|The difference is that <i>you</i> believe in your
+friend, Cafe.|Yes...|I can't.|...I don't know.|I don't think so.] => Chasing After You leveled up
+  E Training: Study (level 3) => Speed+22; Wit+30; Skill Pts+11; Energy is full; bond Director Akikawa+2; bond Eishin Flash is maxed out; bond Nice Nature is maxed out
+  E Director's Appraisal => Skill Pts+4; bond Director Akikawa+5
+T52 1050/564/706/284/459 hp108/108 mot5 sp731 fans91995
+  C SpdL5 f0% s+26,p+8,sp+8,hp-25 w[Eishin Flash, Etsuko Otonashi] | StaL3 f0% t+19,g+9,sp+7,hp-22 w[Kitasan Black, Director Akikawa] | PowL4 f0% t+11,p+18,sp+8,hp-24 w[Agnes Tachyon, Progenitors and Guides] | GutL3 f0% s+2,p+3,g+13,sp+6,hp-22 | WitL3 f0% s+5,w+32,sp+16,hp+13 w[Mejiro Ramonu, Nice Nature]
+T53 1071/564/706/284/496 hp108/108 mot5 sp749 fans91995 -> 1071/605/776/284/516 hp88 sp784
+  C SpdL5 f0% s+27,p+9,sp+9,hp-25 w[Agnes Tachyon] | StaL3 f0% t+15,g+7,sp+6,hp-22 | PowL4 f0% t+13,p+27,sp+12,hp-24 w[Mejiro Ramonu, Kitasan Black, Nice Nature, Director Akikawa] | GutL3 f0% s+3,p+5,g+14,sp+7,hp-22 w[Progenitors and Guides] | WitL3 f0% s+2,w+12,sp+6,hp+5 w[Etsuko Otonashi]
+  E Training: Study (level 3) => Speed+21; Wit+37; Skill Pts+18; Energy is full; bond Mejiro Ramonu is maxed out; bond Nice Nature is maxed out
+  E One with the Shadows [opts:How did you find this?|I... see?|Do you like it?|Have fun!|It was like you vanished into thin air.|...What do you mean?] => Wit+20
+  E Divine Wisdom => Divine Wisdom absorbed; Byerley Turk's Insight Lvl+1!; For 1 turn(s), Friendship Training triggers in all Training types!
+  E Training: Dirt (level 4) => Stamina+41; Power+70; Skill Pts+30; Energy-20; bond Director Akikawa+2; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out; bond Nice Nature is maxed out
+  E Director's Appraisal => Skill Pts+5; bond Director Akikawa+5
+  E Extra Training [opts:It's getting late. How about another time?] => Energy recovered by 5
+T54 1071/605/776/284/516 hp93/108 mot5 sp784 fans91995 -> 1103/609/786/284/521 hp83 sp796
+  C SpdL5 f0% s+23,p+9,sp+10,hp-25 w[Mejiro Ramonu, Progenitors and Guides] | StaL3 f0% t+15,g+7,sp+6,hp-22 | PowL4 f0% t+10,p+19,sp+7,hp-24 w[Agnes Tachyon, Nice Nature] | GutL3 f0% s+5,p+7,g+20,sp+9,hp-22 w[Kitasan Black, Eishin Flash, Etsuko Otonashi] | WitL3 f0% s+2,w+12,sp+6,hp+5 w[Director Akikawa]
+  E Revenge with a Quiz! => Energy recovered by 11; Speed+5; Wit+5; hint+1 On Your Left!; bond Nice Nature is maxed out
+  E Training: Turf (level 5) => Speed+27; Power+10; Skill Pts+12; Energy-21; bond Mejiro Ramonu is maxed out; bond Progenitors and Guides is maxed out; Obtained Power Fragment
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Acquired Pure Passion: Progenitors and Guides; bond Progenitors and Guides is maxed out; Obtained Stamina Fragment; Obtained Power Crystal
+  E Extra Training [opts:It's getting late. How about another time?] => Energy recovered by 5
+T55 1103/609/786/284/521 hp88/108 mot5 sp796 fans91995 -> 1126/679/820/305/521 hp70 sp806
+  C SpdL5 f0% s+16,p+6,sp+6,hp-25 | StaL3 f0% t+18,g+8,sp+7,hp-22 w[Nice Nature] | PowL4 f0% t+10,p+19,sp+8,hp-24 w[Eishin Flash, Agnes Tachyon, Director Akikawa] | GutL3 f0% s+4,p+6,g+18,sp+9,hp-22 w[Progenitors and Guides] | WitL3 f0% s+3,w+18,sp+11,hp+8 w[Mejiro Ramonu, Etsuko Otonashi]
+  E Inspiration
+  E Spark of Inspiration => Speed cap+3; Speed+19; Stamina cap+14; Stamina+70; Power cap+6; Power+22; Guts cap+2; Wit cap+6; Medium Aptitude went up; hint+2 Eternal Encompassing Shine; hint+3 Lovely Spring Breeze; hint+2 Just a Little Farther!; hint+3 Nakayama Racecourse ○; hint+1 Sunny Days ○; hint+4 Rosy Outlook
+  E Inspiration
+  E Fan Fest [opts:...|What about the other customers?|Are you out of stock?|Looks like they've found you.|It just goes to show how passionately they were
+searching.] => Mood remains Great; Chasing After You leveled up
+  E Training: Slope (level 3) => Speed+4; Power+12; Guts+21; Skill Pts+10; Energy-18; bond Progenitors and Guides is maxed out; Obtained Skill Pts Fragment; Obtained Skill Pts Fragment; Obtained Skill Pts Crystal; Obtained Power Crystal
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Skill Pts+4; bond Progenitors and Guides is maxed out; Obtained Stamina Fragment
+T56 1126/683/820/305/521 hp70/108 mot5 sp810 fans91995 -> 1129/686/823/308/541 hp70 sp867
+  E A Single Glance [opts:Huh?|W-wait a second!|Well, um...|Were the books interesting?|You... wonder?] => Wit+17; bond Mejiro Ramonu is maxed out
+  E Before the Tenno Sho (Spring)
+  E Run in Tenno Sho (Spring) (G1) => Competed as the number 1 favorite and won; Special Week placed 6th
+  E After the Tenno Sho (Spring): Flying => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+57; bond Director Akikawa+3
+  E Blazing Rays of Insight => Obtained Guts Fragment; Obtained Stamina Crystal
+  E Fickle Weather
+T57 1129/686/823/308/541 hp70/108 mot5 sp867 fans114843 -> 1150/721/860/308/541 hp65 sp882
+  C SpdL5 f0% s+35,p+14,sp+16,hp-25 w[Mejiro Ramonu!, Progenitors and Guides, Nice Nature] | StaL3 f0% t+15,g+7,sp+6,hp-22 | PowL4 f0% t+9,p+19,sp+7,hp-24 w[Kitasan Black!, Etsuko Otonashi] | GutL3 f0% s+6,p+4,g+17,sp+8,hp-22 w[Eishin Flash, Agnes Tachyon] | WitL3 f0% s+2,w+12,sp+6,hp+5 w[Director Akikawa]
+  E Taking a Break => Pure Passion: Progenitors and Guides lost. Friendship Training with Progenitors and Guides can no longer be triggered
+  E A Demon's Whisper [opts:Huh?|Let's take part in the experiment!] => Energy recovered by 15; Speed+15; Stamina+15
+  E Training: Dirt (level 4) => Stamina+20; Power+35; Skill Pts+15; Energy-20; bond Kitasan Black is maxed out; bond Progenitors and Guides is maxed out; Obtained Skill Pts Fragment; Obtained Guts Crystal; Obtained Stamina Crystal; Obtained Byerley Turk's Wisdom
+  E A Hint for Growth => Speed+6; Power+2; bond Kitasan Black is maxed out
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Acquired Pure Passion: Progenitors and Guides; bond Progenitors and Guides is maxed out
+T58 1150/725/860/308/541 hp65/108 mot5 sp882 fans114843 -> 1201/735/889/308/541 hp44 sp904
+  C SpdL5 f0% s+43,p+17,sp+14,hp-25 w[Kitasan Black, Agnes Tachyon!] | StaL3 f0% t+15,g+7,sp+6,hp-22 | PowL4 f0% t+9,p+17,sp+8,hp-24 w[Mejiro Ramonu] | GutL3 f0% s+4,p+4,g+16,sp+7,hp-22 w[Eishin Flash] | WitL3 f0% s+2,w+12,sp+6,hp+5 w[Director Akikawa]
+  E Parting Ways => Stamina+10
+T59 1201/735/889/308/541 hp44/108 mot5 sp904 fans114843 -> 1201/735/889/308/541 hp44 sp904
+  C SpdL5 f14% s+15,p+13,sp+11,hp-25 w[Kitasan Black, Nice Nature!, Director Akikawa] | StaL3 f11% t+17,g+7,sp+6,hp-22 w[Agnes Tachyon, Etsuko Otonashi] | PowL4 f13% t+7,p+14,sp+6,hp-24 | GutL3 f14% s+1,p+4,g+16,sp+8,hp-22 w[Mejiro Ramonu] | WitL3 f0% s+1,w+12,sp+6,hp+5
+  E Training: Turf (level 5) => Speed+51 to new heights; Power+29; Skill Pts+22; Energy-21; bond Kitasan Black is maxed out; bond Agnes Tachyon is maxed out
+  E A Hint for Growth => hint+3 Medium Straightaways ○; bond Agnes Tachyon is maxed out
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+  E Rest
+  E Well-Rested! [opts:You look well.] => Energy recovered by 64
+T60 1201/735/889/308/541 hp108/108 mot5 sp904 fans114843 -> 1202/738/892/311/544 hp108 sp961
+  E Taking a Break => Pure Passion: Progenitors and Guides lost. Friendship Training with Progenitors and Guides can no longer be triggered
+  E Happenstance Introduced Through
+Intervention [opts:A running style.|Why did you ask me?] => hint+1 Late Surger Savvy ○; bond Agnes Tachyon is maxed out
+  E Before the Takarazuka Kinen
+  E Run in Takarazuka Kinen (G1) => Competed as the number 1 favorite and won; Silence Suzuka placed 2nd
+  E After the Takarazuka Kinen: Realm of
+the Gods => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+57; bond Director Akikawa is maxed out
+  E The Duty to Protect
+T61 1202/738/892/311/544 hp108/108 mot5 sp961 fans137691
+  C SpeedL5 f0% s+8,p+6,sp+6,hp-25 | StaminaL5 f0% t+18,g+9,sp+6,hp-26 | PowerL5 f0% t+11,p+18,sp+7,hp-26 w[Nice Nature] | GutsL5 f0% s+4,p+9,g+25,sp+9,hp-26 w[Kitasan Black!, Eishin Flash, Agnes Tachyon] | WitL5 f0% hp+8,s+3,w+22,sp+11 w[Mejiro Ramonu]
+  E Summer Camp (Year 3) Begins!
+T62 1206/738/892/311/570 hp108/108 mot5 sp980 fans137691
+  C SpeedL5 f0% s+15,p+13,sp+13,hp-25 w[Mejiro Ramonu, Kitasan Black] | StaminaL5 f0% t+20,g+10,sp+6,hp-26 w[Agnes Tachyon] | PowerL5 f0% t+9,p+15,sp+6,hp-26 | GutsL5 f0% s+2,p+6,g+16,sp+7,hp-26 w[Progenitors and Guides] | WitL5 f0% hp+5,s+3,w+17,sp+7 w[Eishin Flash]
+  E Training: SeaTraining5 (level 5) => Speed+4 to new heights; Wit+26; Skill Pts+19; Energy is full; bond Mejiro Ramonu is maxed out
+T63 1224/738/916/311/570 hp87/108 mot5 sp1001 fans137691 -> 1224/738/916/311/575 hp87 sp1001
+  C SpeedL5 f0% s+9,p+7,sp+7,hp-25 w[Progenitors and Guides] | StaminaL5 f0% t+22,g+11,sp+7,hp-26 w[Nice Nature] | PowerL5 f0% t+11,p+21,sp+7,hp-26 w[Kitasan Black] | GutsL5 f0% s+1,p+4,g+15,sp+6,hp-26 | WitL5 f0% hp+8,s+3,w+22,sp+11 w[Mejiro Ramonu]
+  E Training: SeaTraining1 (level 5) => Speed+18 to new heights; Power+24; Skill Pts+21; Energy-21; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out
+  E The Witch => Wit+5
+T64 1228/738/916/311/601 hp95/108 mot5 sp1020 fans137691 -> 1233/738/916/311/633 hp105 sp1036
+  C SpeedL5 f0% s+8,p+6,sp+6,hp-25 | StaminaL5 f0% t+22,g+11,sp+8,hp-26 w[Mejiro Ramonu] | PowerL5 f0% t+11,p+21,sp+7,hp-26 w[Kitasan Black] | GutsL5 f0% s+2,p+5,g+19,sp+7,hp-26 w[Eishin Flash] | WitL5 f0% hp+10,s+4,w+27,sp+9 w[Agnes Tachyon, Nice Nature]
+  E Training: SeaTraining5 (level 5) => Speed+4 to new heights; Wit+26; Skill Pts+19; Energy recovered by 8; bond Mejiro Ramonu is maxed out
+T65 1233/738/921/316/638 hp105/108 mot5 sp1036 fans137691 -> 1233/773/921/331/638 hp87 sp1051
+  C SpdL5 f0% s+12,p+8,sp+10,hp-25 w[Mejiro Ramonu, Nice Nature, Etsuko Otonashi] | StaL3 f0% t+21,g+9,sp+8,hp-22 w[Kitasan Black, Agnes Tachyon] | PowL4 f0% t+7,p+14,sp+6,hp-24 | GutL3 f0% s+1,p+3,g+13,sp+6,hp-22 | WitL3 f0% s+1,w+12,sp+6,hp+5
+  E Training: SeaTraining5 (level 5) => Speed+5 to new heights; Wit+32; Skill Pts+16; Energy recovered by 10; bond Agnes Tachyon is maxed out; bond Nice Nature is maxed out
+  E Summer Camp (Year 3) Ends [opts:I don't understand...] => Power+5; Guts+5; Wit+5
+  E Training: Pool (level 3) => Stamina+35; Guts+15; Skill Pts+15; Energy-18; bond Kitasan Black is maxed out; bond Agnes Tachyon is maxed out
+T66 1233/773/921/331/638 hp87/108 mot5 sp1051 fans137691 -> 1238/773/921/331/668 hp108 sp1071
+  C SpdL5 f0% s+13,p+11,sp+9,hp-25 w[Kitasan Black, Etsuko Otonashi] | StaL3 f0% t+15,g+7,sp+6,hp-22 | PowL4 f0% t+9,p+17,sp+8,hp-24 w[Mejiro Ramonu!, Director Akikawa] | GutL3 f0% s+1,p+3,g+13,sp+6,hp-22 | WitL3 f0% s+4,w+25,sp+12,hp+10 w[Agnes Tachyon, Progenitors and Guides, Nice Nature]
+  E The Strength to Believe
+  E Giving up Candy's No Big Deal [opts:I'll help.|You had plans?|Sorry, I already have plans. Maybe next time!] => Energy recovered by 21; hint+2 Passing Pro; bond Mejiro Palmer didn't go up
+  E Training: Study (level 3) => Speed+5 to new heights; Wit+30; Skill Pts+20; Energy is full; bond Agnes Tachyon is maxed out; bond Progenitors and Guides is maxed out; bond Nice Nature is maxed out
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Acquired Pure Passion: Progenitors and Guides; bond Progenitors and Guides is maxed out
+T67 1238/777/921/331/668 hp108/108 mot5 sp1071 fans137691 -> 1243/808/970/331/668 hp88 sp1098
+  C SpdL5 f0% s+12,p+9,sp+9,hp-25 w[Progenitors and Guides] | StaL3 f0% t+19,g+9,sp+7,hp-22 w[Kitasan Black] | PowL4 f0% t+10,p+19,sp+7,hp-24 w[Agnes Tachyon, Nice Nature!, Director Akikawa] | GutL3 f0% s+1,p+4,g+16,sp+8,hp-22 w[Mejiro Ramonu, Etsuko Otonashi] | WitL3 f0% s+1,w+12,sp+6,hp+5
+  E Training Level Up => Wit training leveled up
+  E Paying It Forward [opts:Cooling patches?|Let me help you carry all that.|I'll put the get-well-soon gifts over here.|Bounce back even better than before!] => Speed+5 to new heights; Already learned Straightaway Adept; bond Kitasan Black is maxed out
+  E Divine Wisdom => Divine Wisdom absorbed; Byerley Turk's Insight Lvl+1!; For 1 turn(s), Friendship Training triggers in all Training types!
+  E Training: Dirt (level 4) => Stamina+31; Power+49; Skill Pts+22; Energy-20; bond Agnes Tachyon is maxed out; bond Nice Nature is maxed out; bond Director Akikawa is maxed out
+  E A Hint for Growth => hint+2 Corner Acceleration ○; bond Nice Nature is maxed out
+  E Director's Appraisal => Skill Pts+5; bond Director Akikawa is maxed out
+T68 1243/808/970/331/668 hp88/108 mot5 sp1098 fans137691 -> 1254/808/982/331/695 hp94 sp1112
+  C SpdL5 f0% s+15,p+10,sp+12,hp-25 w[Mejiro Ramonu, Eishin Flash, Director Akikawa] | StaL3 f0% t+18,g+8,sp+7,hp-22 w[Nice Nature!] | PowL4 f0% t+7,p+14,sp+6,hp-24 w[Etsuko Otonashi] | GutL3 f0% s+1,p+3,g+13,sp+6,hp-22 | WitL4 f0% s+4,w+22,sp+12,hp+6 w[Kitasan Black, Progenitors and Guides]
+  E Invitation to the SWBC
+  E We Walk Together [opts:I'll try looking outside.|Don't you need to prepare for the race?|The race is about to start!|All right, but next time I say you need to go,
+<i>you need to go!</i>|There's no time left to waste!|Heave-ho!] => Speed+6 to new heights; Power+12; hint+3 Professor of Curvature; bond Kitasan Black is maxed out
+  E Training: Study (level 4) => Speed+5 to new heights; Wit+27; Skill Pts+14; Energy recovered by 6; bond Kitasan Black is maxed out; bond Progenitors and Guides is maxed out; Obtained Wit Fragment; Obtained Wit Fragment; Obtained Wit Crystal
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Skill Pts+4; bond Progenitors and Guides is maxed out; Obtained Wit Fragment
+T69 1254/812/982/331/695 hp94/108 mot5 sp1116 fans137691 -> 1260/822/982/331/738 hp102 sp1135
+  C SpdL5 f0% s+12,p+9,sp+9,hp-25 w[Progenitors and Guides] | StaL3 f0% t+18,g+8,sp+7,hp-22 w[Nice Nature] | PowL4 f0% t+7,p+14,sp+6,hp-24 | GutL3 f0% s+1,p+3,g+14,sp+6,hp-22 w[Agnes Tachyon, Director Akikawa] | WitL4 f0% s+5,w+30,sp+16,hp+8 w[Mejiro Ramonu, Kitasan Black, Eishin Flash, Etsuko Otonashi]
+  E Dance Lesson [opts:Let's try switching to a ballad.|Huh? Where... am I?] => Stamina+10
+  E Training: Study (level 4) => Speed+6 to new heights; Wit+43; Skill Pts+19; Energy recovered by 8; bond Etsuko Otonashi+2; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out; bond Eishin Flash is maxed out; Obtained Wit Fragment; Obtained Wit Fragment; Obtained Wit Crystal; Obtained Wit Crystal
+T70 1260/822/982/331/741 hp102/108 mot5 sp1135 fans137691 -> 1261/825/985/334/744 hp102 sp1192
+  E Reporter's Appraisal => Wit+3; bond Etsuko Otonashi+7
+  E Taking a Break => Pure Passion: Progenitors and Guides lost. Friendship Training with Progenitors and Guides can no longer be triggered
+  E Before the Japan Cup
+  E Run in Japan C. (G1) => Competed as the number 1 favorite and won; Zenno Rob Roy placed 3rd
+  E After the Japan C.: Revival => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+57; bond Director Akikawa is maxed out
+T71 1261/825/985/334/744 hp102/108 mot5 sp1192 fans183387 -> 1261/825/985/334/744 hp102 sp1192
+  C SpdL5 f0% s+21,p+17,sp+14,hp-25 w[Kitasan Black, Agnes Tachyon, Etsuko Otonashi] | StaL3 f0% t+22,g+9,sp+9,hp-22 w[Progenitors and Guides, Nice Nature] | PowL4 f0% t+7,p+14,sp+6,hp-24 w[Director Akikawa] | GutL3 f0% s+1,p+3,g+13,sp+6,hp-22 | WitL4 f0% s+4,w+24,sp+13,hp+8 w[Mejiro Ramonu, Eishin Flash]
+  E Embraced in a Sea of Insight => Obtained Guts Fragment; Obtained Wit Crystal
+  E Training Level Up => Guts training leveled up
+T72 1266/825/985/334/791 hp108/108 mot5 sp1208 fans183387 -> 1267/840/988/337/794 hp108 sp1265
+  E Training: Study (level 4) => Speed+5 to new heights; Wit+47; Skill Pts+16; Energy recovered by 6; bond Mejiro Ramonu is maxed out; bond Eishin Flash is maxed out; Obtained Skill Pts Fragment; Obtained Guts Crystal; Obtained Wit Crystal; Obtained Byerley Turk's Wisdom
+  E Holiday Season [opts:...|This feels surprisingly... normal?|But you realize it's mostly dirt in America
+though, right?|Yeah!|You want to go celebrity spotting?|...I know.] => Chasing After You leveled up
+  E Training Level Up => Wit training leveled up
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; Agnes Tachyon placed 3rd
+  E After the Arima Kinen: Skyscrapers => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+57; bond Director Akikawa is maxed out
+  E The Tireless Wonder [opts:Your nails?] => Stamina+12; hint+1 Long Straightaways ○
+  E Before the SWBC
+  E Run in SWBC (EX) => Competed as the number 1 favorite and won
+T73 1279/877/1025/362/831 hp108/108 mot5 sp1353 fans257643 -> 1279/877/1025/362/831 hp108 sp1353
+  C SpdL5 f0% s+9,p+7,sp+7,hp-25 w[Progenitors and Guides] | StaL3 f0% t+19,g+8,sp+7,hp-22 w[Eishin Flash, Director Akikawa] | PowL4 f0% t+9,p+17,sp+7,hp-24 w[Nice Nature, Etsuko Otonashi] | GutL4 f0% s+3,p+4,g+19,sp+9,hp-24 w[Mejiro Ramonu, Agnes Tachyon] | WitL5 f0% s+2,w+14,sp+6,hp+5
+  E After the SWBC: Victory => Speed+12 to new heights; Stamina+37; Power+37; Guts+25; Wit+37; Skill Pts+88; hint+1 In Body and Mind; bond Director Akikawa is maxed out
+  E Training Level Up => Stamina training leveled up; Power training leveled up
+  E All Set for the Grandmasters!
+T74 1281/877/1025/362/869 hp108/108 mot5 sp1361 fans257643 -> 1281/877/1025/362/869 hp108 sp1361
+  C SpdL5 f0% s+10,p+7,sp+8,hp-25 w[Mejiro Ramonu] | StaL4 f0% t+27,g+12,sp+10,hp-24 w[Kitasan Black, Agnes Tachyon, Progenitors and Guides] | PowL5 f0% t+11,p+18,sp+7,hp-26 w[Nice Nature, Etsuko Otonashi] | GutL4 f0% s+1,p+3,g+14,sp+6,hp-24 w[Director Akikawa] | WitL5 f0% s+2,w+14,sp+6,hp+5
+  E Training: Study (level 5) => Speed+2 to new heights; Wit+38; Skill Pts+8; Energy is full
+  E Divine Wisdom => Divine Wisdom absorbed; Byerley Turk's Insight Lvl+1!; For 1 turn(s), Friendship Training triggers in all Training types!
+T75 1281/953/1025/402/869 hp88/108 mot5 sp1391 fans257643 -> 1289/953/1025/402/920 hp101 sp1416
+  C SpdL5 f0% s+13,p+11,sp+9,hp-25 w[Kitasan Black] | StaL4 f0% t+17,g+8,sp+6,hp-24 | PowL5 f0% t+9,p+15,sp+6,hp-26 w[Etsuko Otonashi] | GutL4 f0% s+4,p+4,g+19,sp+8,hp-24 w[Eishin Flash, Agnes Tachyon] | WitL5 f0% s+7,w+41,sp+20,hp+13 w[Mejiro Ramonu, Progenitors and Guides, Nice Nature!]
+  E Training: Pool (level 4) => Stamina+76; Guts+40; Skill Pts+30; Energy-20; bond Kitasan Black is maxed out; bond Agnes Tachyon is maxed out; bond Progenitors and Guides is maxed out
+  E Training: Study (level 5) => Speed+8 to new heights; Wit+51; Skill Pts+25; Energy recovered by 13; bond Mejiro Ramonu is maxed out; bond Progenitors and Guides is maxed out; bond Nice Nature is maxed out; Obtained Wit Fragment; Obtained Wit Fragment; Obtained Wit Crystal
+  E A Hint for Growth => hint+2 Corner Acceleration ○; bond Nice Nature is maxed out
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Acquired Pure Passion: Progenitors and Guides; bond Progenitors and Guides is maxed out; Obtained Speed Fragment
+T76 1289/957/1025/402/920 hp101/108 mot5 sp1416 fans257643 -> 1297/957/1025/402/967 hp108 sp1433
+  C SpdL5 f0% s+13,p+9,sp+9,hp-25 w[Agnes Tachyon, Director Akikawa] | StaL4 f0% t+17,g+8,sp+6,hp-24 | PowL5 f0% t+11,p+19,sp+7,hp-26 w[Eishin Flash!] | GutL4 f0% s+2,p+4,g+17,sp+8,hp-24 w[Mejiro Ramonu, Etsuko Otonashi] | WitL5 f0% s+6,w+34,sp+14,hp+11 w[Progenitors and Guides, Nice Nature!]
+  E Training: Study (level 5) => Speed+8 to new heights; Wit+47; Skill Pts+17; Energy recovered by 7; bond Progenitors and Guides is maxed out; bond Nice Nature is maxed out; Obtained Wit Fragment; Obtained Wit Fragment; Obtained Speed Crystal; Obtained Speed Crystal
+  E A Hint for Growth => hint+2 Kokura Racecourse ○; bond Nice Nature is maxed out
+  E A Change of Pace with the Goddesses [opts:Sure, I'm in!|Dungeon Exploration!] => Stamina+4; Skill Pts+4; bond Progenitors and Guides is maxed out; Obtained Wit Fragment; Obtained Wit Crystal
+T77 1297/961/1025/402/967 hp108/108 mot5 sp1437 fans257643 -> 1337/961/1053/402/967 hp87 sp1465
+  C SpdL5 f0% s+29,p+23,sp+23,hp-25 w[Mejiro Ramonu, Kitasan Black, Agnes Tachyon!, Nice Nature] | StaL4 f0% t+17,g+8,sp+6,hp-24 w[Etsuko Otonashi] | PowL5 f0% t+14,p+23,sp+9,hp-26 w[Progenitors and Guides] | GutL4 f0% s+1,p+3,g+14,sp+6,hp-24 | WitL5 f0% s+3,w+17,sp+7,hp+5 w[Eishin Flash]
+  E Training: Turf (level 5) => Speed+40 to new heights; Power+28; Skill Pts+28; Energy-21; bond Mejiro Ramonu is maxed out; bond Kitasan Black is maxed out; bond Agnes Tachyon is maxed out; bond Nice Nature is maxed out; Obtained Power Fragment; Obtained Power Fragment; Obtained Power Crystal; Obtained Wit Crystal; Obtained Byerley Turk's Wisdom
+  E A Hint for Growth => hint+3 Head-On; bond Agnes Tachyon is maxed out
+  E Those Who Ran Before [opts:Byerley Turk] => Speed+5 to new heights; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+40; hint+1 Wisdom of the Earth
+T78 1342/971/1063/412/977 hp87/108 mot5 sp1505 fans257643 -> 1370/1029/1121/470/1035 hp87 sp45
+  E Divine Wisdom => Divine Wisdom absorbed; Byerley Turk's Insight Lvl+1!; For 1 turn(s), Friendship Training triggers in all Training types!
+  E The Grandmasters Begins!
+  E Run in Grandmasters (EX) => Competed as the number 1 favorite and won
+  E The Grandmasters: Victory => Speed+12 to new heights; Stamina+25; Power+25; Guts+25; Wit+25; Skill Pts+101
+  E Twinkle Monthly Special Issue [opts:I'm here!|You're right about that.|A few pages?|I don't know what to say.] => Skill Pts+10
+  E To the Runners of Tomorrow => Speed+10 to new heights; Stamina+20; Power+20; Guts+20; Wit+20; Skill Pts+60
+  E To You Buds Yet to Bloom [opts:Okay everybody, say hi.] => Speed+4 to new heights; Stamina+8; Power+8; Guts+8; Wit+8
+  E Silent Successor [opts:Is this for the younger students?|Hey, where's your friend right now?|Cafe, you are... the Umamusume...] => Speed+2 to new heights; Stamina+5; Power+5; Guts+5; Wit+5; Skill Pts+20

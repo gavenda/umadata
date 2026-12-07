@@ -1,0 +1,5 @@
+# Raw / reference data stays local; only token-optimized digests are pushed.
+/master.mdb.gz
+career_data/*/turns/
+career_data/*/log.json
+career_data/*/events.json

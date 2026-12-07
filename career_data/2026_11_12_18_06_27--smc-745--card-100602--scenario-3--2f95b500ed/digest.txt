@@ -1,0 +1,412 @@
+# [Ashen Miracle] Oguri Cap | scenario 3 | stats s/t/p/g/w
+# deck: 1=[Q≠0] Agnes Tachyon LB1, 2=[Fire at My Heels] Kitasan Black LB4, 3=[Lamplit Training of a Witch-to-Be] Sweep Tosho LB4, 4=[Bobbing with the Waves] Seiun Sky LB3, 5=[The Ghost Finds Halloween Magic] Mihono Bourbon LB4, 6=[From the Ground Up] Light Hello LB4
+# C rows: training L<level> f<fail%> gains w[partners] (! = hint partner)
+T0 (pre-existing, turn unknown)
+  E Prologue
+  E Spark of Inspiration => Speed cap+32; Speed+42; Stamina cap+48; Stamina+63; Power cap+16; Power+21; Front Runner Aptitude went up; hint+1 A Kiss for Courage; hint+1 Angling and Scheming
+T1 213/154/132/106/108 hp100/100 mot3 sp0 fans1 -> 213/154/132/106/108 hp100 sp120
+  C SpdL1 f0% s+9,p+4,sp+4,hp-19 | StaL1 f0% t+12,g+8,sp+5,hp-20 w[Kitasan Black, Seiun Sky] | PowL1 f0% t+5,p+9,sp+4,hp-20 w[Agnes Tachyon] | GutL1 f0% s+2,p+2,g+8,sp+5,hp-20 w[Sweep Tosho] | WitL1 f0% s+3,w+6,sp+5,hp+5 w[Mihono Bourbon]
+  E Introducing Oguri Cap! => Skill Pts+120
+  E Tazuna's Training Tips
+T2 213/171/132/114/108 hp75/100 mot3 sp125 fans1 -> 218/171/132/114/108 hp75 sp135
+  C SpdL1 f0% s+10,p+4,sp+4,hp-19 w[Seiun Sky] | StaL1 f0% t+9,g+6,sp+4,hp-20 | PowL1 f0% t+6,p+13,sp+5,hp-20 w[Agnes Tachyon, Kitasan Black] | GutL1 f0% s+4,p+2,g+8,sp+6,hp-20 w[Sweep Tosho, Mihono Bourbon] | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Training: Pool (level 1) => Stamina+12; Guts+8; Skill Pts+5; Energy-20; bond Kitasan Black+7; bond Seiun Sky+7
+  E Extra Training [opts:Where's this coming from?|That's the spirit!|Extra training!] => Energy-5; Stamina+5; bond Director Akikawa+5
+  E Some Very Green Friends [opts:I think you should eat your vegetables.] => Speed+5; Skill Pts+10; hint+1 Lucky Seven; bond Sweep Tosho+5
+T3 218/177/145/114/108 hp55/100 mot3 sp140 fans1 -> 218/177/145/114/113 hp65 sp140
+  C SpdL1 f0% s+13,p+5,sp+5,hp-19 w[Agnes Tachyon, Seiun Sky] | StaL1 f0% t+10,g+6,sp+5,hp-20 w[Sweep Tosho] | PowL1 f0% t+4,p+9,sp+4,hp-20 | GutL1 f0% s+3,p+2,g+7,sp+4,hp-20 w[Mihono Bourbon] | WitL1 f0% s+2,w+7,sp+6,hp+5 w[Kitasan Black]
+  E Training: Dirt (level 1) => Stamina+6; Power+13; Skill Pts+5; Energy-20; bond Agnes Tachyon+7; bond Kitasan Black+7
+  E Where No Spotlight Shines
+  E Do No Harm [opts:What are those?|They're kind of noisy for this late at night...] => Energy recovered by 10; Wit+5; bond Mihono Bourbon+5
+T4 231/177/155/114/118 hp46/100 mot3 sp145 fans1 -> 231/177/155/124/118 hp96 sp155
+  C SpdL1 f9% s+12,p+6,sp+6,hp-19 w[Kitasan Black, Sweep Tosho] | StaL1 f7% t+9,g+6,sp+4,hp-20 | PowL1 f8% t+5,p+10,sp+4,hp-20 w[Seiun Sky] | GutL1 f10% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+6,sp+5,hp+5 w[Mihono Bourbon]
+  E Training: Turf (level 1) => Speed+13; Power+5; Skill Pts+5; Energy-19; bond Agnes Tachyon+7; bond Seiun Sky+7
+  E The Correlation between Sleep and
+Efficiency [opts:Right now?!|You're just going to power through it?] => Power+5; Wit+5; bond Agnes Tachyon+5
+  E Rest
+  E All Refreshed => Energy recovered by 50
+  E Bring Back the Grand Concert! => Guts+10; Skill Pts+10; New supporters joined!; Oguri Cap joined your cause!; Smart Falcon joined your cause!; Learned the song "Make Debut!"; Hype Level went up; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10; Light Hello will now appear in training; Director Akikawa will now appear in training
+T5 231/177/155/124/118 hp96/100 mot3 sp155 fans1 -> 231/183/166/124/118 hp78 sp161
+  C SpdL1 f0% s+10,p+4,sp+4,hp-19 w[Seiun Sky] | StaL1 f0% t+10,g+6,sp+4,hp-20 w[Mihono Bourbon, Director Akikawa] | PowL1 f0% t+6,p+11,sp+6,hp-18 w[Sweep Tosho, Light Hello] | GutL1 f0% s+3,p+2,g+7,sp+4,hp-20 w[Agnes Tachyon] | WitL1 f0% s+2,w+7,sp+6,hp+5 w[Kitasan Black]
+  E From Training Partners to Supporters! => New supporters joined!; Kitasan Black joined your cause!; Sweep Tosho joined your cause!; Seiun Sky joined your cause!
+  E Tutorial [opts:No, I think I'm okay.]
+T6 244/183/166/137/118 hp78/100 mot4 sp161 fans1
+  C SpdL1 f0% s+14,p+8,sp+8,hp-19 w[Kitasan Black, Sweep Tosho, Director Akikawa] | StaL1 f0% t+12,g+8,sp+5,hp-20 w[Agnes Tachyon, Mihono Bourbon] | PowL1 f0% t+5,p+10,sp+4,hp-20 w[1046] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+2,w+7,sp+6,hp+5 w[Light Hello]
+  E Training: Dirt (level 1) => Stamina+6; Power+11; Skill Pts+6; Vocals+15; Energy-18; bond Sweep Tosho+7; bond Light Hello+4
+  E Light Hello, the Event Planner [opts:I didn't expect to see you here.] => Mood went up; Speed+13; Guts+13; bond Light Hello+10
+T7 258/183/174/137/118 hp59/100 mot4 sp171 fans1 -> 258/183/174/137/118 hp59 sp171
+  C SpdL1 f0% s+15,p+5,sp+5,hp-17 w[Agnes Tachyon, Light Hello, 1046] | StaL1 f0% t+12,g+8,sp+5,hp-20 w[Kitasan Black] | PowL1 f0% t+6,p+13,sp+6,hp-20 w[Seiun Sky, Mihono Bourbon] | GutL1 f0% s+3,p+2,g+9,sp+6,hp-20 w[Sweep Tosho] | WitL1 f0% s+2,w+6,sp+5,hp+5 w[Director Akikawa]
+  E Training: Turf (level 1) => Speed+14; Power+8; Skill Pts+8; Dance+13; Energy-19; bond Kitasan Black+7; bond Sweep Tosho+7; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+  E A "Good Singer" [opts:"Make Debut"?|You're a good singer.|Sounds like she was a strict judge.|Really?] => Vocals+20
+T8 283/183/179/141/118 hp42/100 mot4 sp200 fans1 -> 283/191/195/141/118 hp22 sp209
+  C SpdL1 f15% s+12,p+4,sp+4,hp-19 w[Agnes Tachyon, Director Akikawa] | StaL1 f13% t+12,g+8,sp+5,hp-20 w[Kitasan Black] | PowL1 f14% t+8,p+16,sp+9,hp-20 w[Sweep Tosho, Seiun Sky!, Mihono Bourbon, 1046] | GutL1 f17% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+2,w+7,sp+6,hp+5 w[Light Hello]
+  E Training: Turf (level 1) => Speed+15; Power+5; Skill Pts+5; Dance+21; Energy-17; bond Agnes Tachyon+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Composure+20; bond Light Hello+7
+  E Premeditated Mischief [opts:You only had Fuji Kiseki's best intentions in
+mind, right?!] => Speed+10; Skill Pts+20; hint+1 Levelheaded; bond Sweep Tosho+5
+  E Training: Dirt (level 1) => Stamina+8; Power+16; Skill Pts+9; Vocals+19; Energy-20; bond Sweep Tosho+7; bond Seiun Sky+7; bond Mihono Bourbon+7
+  E A Hint for Growth => hint+3 Front Runner Savvy ○; bond Seiun Sky+5
+T9 283/191/195/141/118 hp22/100 mot4 sp209 fans1 -> 283/191/195/141/118 hp22 sp209
+  C SpdL1 f59% s+10,p+4,sp+4,hp-19 | StaL1 f40% t+15,g+10,sp+8,hp-18 w[Sweep Tosho, Mihono Bourbon, Light Hello] | PowL1 f58% t+5,p+10,sp+4,hp-20 w[Agnes Tachyon] | GutL1 f61% s+3,p+4,g+10,sp+5,hp-20 w[Kitasan Black, Director Akikawa, 1046] | WitL1 f20% s+2,w+6,sp+5,hp+5
+  E Rest
+  E Well-Rested! [opts:You seem rather lively.] => Energy recovered by 70
+T10 283/191/195/141/118 hp92/100 mot4 sp209 fans1 -> 293/191/195/141/118 hp92 sp209
+  C SpdL1 f0% s+12,p+6,sp+5,hp-19 w[Kitasan Black] | StaL1 f0% t+15,g+9,sp+6,hp-18 w[Agnes Tachyon, Seiun Sky, Light Hello] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[Mihono Bourbon] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+8,sp+8,hp+5 w[Sweep Tosho, 1046]
+  E Status—Boring? [opts:Did she get the wrong idea?|So you had a good time?|I'm sure the misunderstanding will work itself
+out soon.|No, it's nothing...|I think you're fine just as you are!] => Speed+10; hint+1 Moxie; bond Mihono Bourbon+5
+T11 293/206/195/150/118 hp74/100 mot4 sp215 fans1 -> 293/206/195/150/118 hp84 sp215
+  C SpdL1 f0% s+12,p+4,sp+4,hp-19 w[Agnes Tachyon] | StaL1 f0% t+17,g+11,sp+9,hp-20 w[Kitasan Black!, Sweep Tosho, Mihono Bourbon, 1046] | PowL1 f0% t+5,p+11,sp+5,hp-18 w[Light Hello] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+7,sp+6,hp+5 w[Seiun Sky]
+  E Training: Pool (level 1) => Stamina+15; Guts+9; Skill Pts+6; Vocals+19; Energy-18; bond Agnes Tachyon+7; bond Seiun Sky+7; bond Light Hello+4
+  E Researching the Limits of Running:
+Rapport [opts:What are you up to?|Do you not like cookies?|Why do something like this?|(Wh-what's going on?!)|No, that was just a coincidence!] => Energy recovered by 10; Mood went up; bond Agnes Tachyon+5
+T12 295/226/197/163/120 hp64/100 mot5 sp226 fans1 -> 300/226/197/163/120 hp64 sp231
+  E Training: Pool (level 1) => Stamina+20; Guts+13; Skill Pts+11; Passion+19; Energy-20; bond Kitasan Black+7; bond Sweep Tosho+7; bond Mihono Bourbon+7
+  E A Hint for Growth => hint+3 Dodging Danger; bond Kitasan Black+5
+  E Chasing Brilliance [opts:All good. You're really getting into this.|Satono Diamond's?|Why not get some advice?] => Mood remains Great; Speed+2; Power+2; Wit+2; bond Kitasan Black+5
+  E Lessons => Learned Watch an Up-and-Coming Idol's Concert; Skill Pts+5; Learned the song "Believe in Miracles!"; Hype Level went up; Wit Bonus+1; Learned Dance Step Basics; Speed+5
+  E Before the Debut
+  E Run in Junior Make Debut => Competed as the number 1 favorite and won
+T15 318/229/208/157/123 hp47/100 mot4 sp278 fans1114
+  C SpdL2 f10% s+13,p+5,sp+6,hp-20 w[Sweep Tosho, Director Akikawa] | StaL1 f7% t+13,g+9,sp+6,hp-20 w[Agnes Tachyon, Seiun Sky, 1046] | PowL1 f9% t+5,p+11,sp+5,hp-20 w[Mihono Bourbon, Etsuko Otonashi] | GutL1 f11% s+3,p+4,g+9,sp+5,hp-20 w[Kitasan Black] | WitL1 f2% s+2,w+6,sp+5,hp+5
+  E After the Debut: Toward the Skies of
+Kasamatsu => Speed+3; Stamina+3; Wit+3; Skill Pts+37; bond Director Akikawa+4
+  E That's Why I'll Win => Power+5
+  E Training: Turf (level 1) => Speed+15; Power+6; Skill Pts+6; Dance+17; Energy-17; bond Agnes Tachyon+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Visuals+20; bond Light Hello+7
+  E Training Level Up => Speed training leveled up
+  E A Quirky Correspondent? [opts:Excuse me, can I help you with something?|No, we were just wrapping up.|We'd love that.|I put a lot of thought into what my trainee's
+goals are and how I can help her reach them.|To help my trainee achieve her dreams!|Um...|(I don't remember saying that!)] => Etsuko Otonashi will now appear in training
+  E Training: Slope (level 1) => Failed training
+  E Get Well Soon! [opts:Are you sure?|What is it?] => Mood went down; Guts-10; Afflicted with Practice Poor
+T16 318/242/208/166/123 hp27/100 mot4 sp314 fans1114
+  C SpdL2 f49% s+13,p+5,sp+5,hp-20 w[Seiun Sky!] | StaL2 f46% t+12,g+7,sp+4,hp-21 w[Agnes Tachyon, Etsuko Otonashi] | PowL1 f47% t+6,p+13,sp+5,hp-20 w[Kitasan Black] | GutL1 f36% s+2,p+2,g+8,sp+5,hp-18 w[Light Hello] | WitL1 f12% s+5,w+8,sp+8,hp+5 w[Sweep Tosho, Mihono Bourbon, Director Akikawa]
+  E Training: Pool (level 1) => Stamina+13; Guts+9; Skill Pts+6; Passion+17; Energy-20; bond Agnes Tachyon+7; bond Seiun Sky+7
+  E Training Level Up => Stamina training leveled up
+  E Dashing through the Snow [opts:To a snowcapped mountain?!|But... for what purpose?|With... With Santa's reindeer?!|(There's not a hint of doubt in her eyes...)|All right... Time to run like the reindeer!|That only means you need to train your lower
+body as well.|Take care not to slip.|Me?!|I think you're running well!|You're getting faster!|But where will you race them?] => Skill Pts+30
+T17 318/242/208/166/123 hp77/100 mot4 sp314 fans1114 -> 327/242/208/175/123 hp100 sp314
+  C SpdL2 f2% s+14,p+7,sp+5,hp-20 w[Kitasan Black, 1046] | StaL2 f2% t+14,g+8,sp+5,hp-21 w[Agnes Tachyon, Mihono Bourbon, Etsuko Otonashi] | PowL1 f2% t+5,p+9,sp+4,hp-20 | GutL1 f2% s+2,p+2,g+8,sp+5,hp-18 w[Light Hello] | WitL1 f2% s+3,w+9,sp+9,hp+5 w[Sweep Tosho, Seiun Sky]
+  E Rest
+  E All Refreshed => Energy recovered by 50
+  E Embrace Those Emotions! [opts:Huh?|I'd be glad to!|Our seats were quite far back though...|That was really informative.|I'd like that!] => Energy recovered by 23; Mood went up; Speed+9; Guts+9; bond Light Hello+5; Unlocked recreation with Light Hello
+T18 331/242/208/175/134 hp100/100 mot5 sp324 fans1114 -> 344/242/208/175/143 hp100 sp330
+  C SpdL2 f2% s+12,p+4,sp+4,hp-20 | StaL2 f2% t+16,g+9,sp+6,hp-21 w[Kitasan Black, 1046] | PowL1 f2% t+6,p+12,sp+5,hp-20 w[Mihono Bourbon] | GutL1 f2% s+4,p+2,g+9,sp+5,hp-20 w[Agnes Tachyon, Director Akikawa] | WitL1 f2% s+3,w+8,sp+6,hp+5 w[Light Hello]
+  E Training: Study (level 1) => Speed+4; Wit+11; Skill Pts+10; Composure+7; Energy is full; bond Sweep Tosho+7; bond Seiun Sky+7
+  E Paying It Forward [opts:Cooling patches?|Let me help you carry all that.|I'll put the get-well-soon gifts over here.|Bounce back even better than before!] => Speed+10; hint+3 Straightaway Adept; bond Kitasan Black+5
+T19 344/242/208/180/143 hp100/100 mot5 sp330 fans1114
+  C SpdL2 f2% s+12,p+4,sp+4,hp-20 | StaL2 f2% t+15,g+8,sp+7,hp-21 w[Sweep Tosho, Etsuko Otonashi] | PowL1 f2% t+11,p+25,sp+10,hp-18 w[Kitasan Black, Seiun Sky, Mihono Bourbon, Light Hello, 1046] | GutL1 f2% s+2,p+2,g+8,sp+4,hp-20 w[Director Akikawa] | WitL1 f2% s+2,w+7,sp+6,hp+5
+  E Training: Study (level 1) => Speed+3; Wit+9; Skill Pts+6; Passion+8; Energy is full; bond Light Hello+4
+  E Not an Order
+  E Spread the Word => Guts+5
+T20 344/253/233/180/143 hp82/100 mot5 sp340 fans1114 -> 344/263/233/180/143 hp82 sp340
+  C SpdL2 f2% s+12,p+4,sp+4,hp-20 w[Director Akikawa] | StaL2 f2% t+17,g+10,sp+6,hp-21 w[Seiun Sky!, Mihono Bourbon] | PowL2 f2% t+5,p+12,sp+4,hp-21 w[Etsuko Otonashi] | GutL1 f2% s+4,p+2,g+9,sp+5,hp-20 w[Agnes Tachyon, 1046] | WitL1 f2% s+3,w+8,sp+6,hp+5 w[Light Hello]
+  E Training: Dirt (level 1) => Stamina+11; Power+25; Skill Pts+10; Vocals+24; Energy-18; bond Kitasan Black+7; bond Seiun Sky+7; bond Mihono Bourbon+7; bond Light Hello+4
+  E Training Level Up => Power training leveled up
+  E After the Fishing Trip... [opts:What? Why?] => Stamina+10; hint+1 Hesitant Late Surgers; bond Seiun Sky+5
+T21 348/263/235/189/143 hp62/100 mot5 sp375 fans1114
+  C SpdL2 f2% s+19,p+9,sp+7,hp-20 w[Kitasan Black] | StaL2 f2% t+19,g+11,sp+9,hp-18 w[Agnes Tachyon, Sweep Tosho, Light Hello] | PowL2 f2% t+5,p+12,sp+4,hp-21 w[Director Akikawa] | GutL1 f2% s+5,p+3,g+12,sp+6,hp-20 w[Seiun Sky, Mihono Bourbon] | WitL1 f2% s+2,w+7,sp+6,hp+5 w[Etsuko Otonashi, 1046]
+  E Training: Slope (level 1) => Speed+4; Power+2; Guts+9; Skill Pts+5; Visuals+15; Energy-20; bond Agnes Tachyon+7
+  E Fan Letter => Mood remains Great; Skill Pts+30
+T22 367/263/244/189/143 hp42/100 mot5 sp382 fans1114 -> 367/263/254/189/143 hp42 sp382
+  C SpdL2 f18% s+19,p+9,sp+7,hp-20 w[Kitasan Black] | StaL2 f16% t+15,g+8,sp+5,hp-21 w[Seiun Sky] | PowL2 f17% t+7,p+16,sp+8,hp-21 w[Agnes Tachyon, Sweep Tosho, Director Akikawa] | GutL1 f19% s+2,p+2,g+8,sp+4,hp-20 | WitL1 f2% s+4,w+8,sp+7,hp+5 w[Mihono Bourbon!, Etsuko Otonashi]
+  E Training: Turf (level 2) => Speed+19; Power+9; Skill Pts+7; Dance+12; Composure+12; Energy-20; bond Kitasan Black+7
+  E Dance Lesson [opts:What's wrong?|Great, but lacking in Oguri-ness.|Do you have a favorite dance move?|Is this it?|Why not incorporate a few of its elements?|Their forceful steps.] => Power+10
+T23 386/263/263/189/143 hp22/100 mot5 sp389 fans1114 -> 386/263/263/189/143 hp22 sp389
+  C SpdL2 f62% s+15,p+5,sp+5,hp-20 w[Seiun Sky] | StaL2 f42% t+14,g+8,sp+5,hp-18 w[Light Hello] | PowL2 f61% t+6,p+16,sp+6,hp-21 w[Kitasan Black, Director Akikawa] | GutL1 f63% s+2,p+2,g+8,sp+4,hp-20 | WitL1 f22% s+9,w+11,sp+11,hp+5 w[Agnes Tachyon, Sweep Tosho, Mihono Bourbon, Etsuko Otonashi, 1046]
+  E Training: Turf (level 2) => Speed+19; Power+9; Skill Pts+7; Dance+12; Visuals+12; Energy-20; bond Kitasan Black+7
+  E Run in Asahi Hai F.S. (G1) => Competed as the number 1 favorite and placed 2nd
+T24 386/263/273/189/143 hp12/100 mot5 sp445 fans5692 -> 399/291/318/207/156 hp72 sp647
+  C SpdL2 f65% s+14,p+5,sp+5,hp-18 w[Light Hello] | StaL2 f89% t+15,g+9,sp+6,hp-21 w[Kitasan Black] | PowL2 f90% t+5,p+12,sp+4,hp-21 | GutL1 f93% s+4,p+3,g+12,sp+9,hp-20 w[Sweep Tosho, Seiun Sky] | WitL1 f46% s+2,w+7,sp+6,hp+5 w[Director Akikawa]
+  E Solid Showing [opts:You've got my full support!] => Energy-10; Power+10; Skill Pts+56
+  E Go for recreation with Light Hello
+  E Repose in the Lunar Mare [opts:How about we get something to eat first?|You shouldn't push yourself.|Was that your go-to pick?|Sound like those desserts were really popular.|Is something wrong?|You should eat first!|Let's hang out again when you're free.|I also find it hard to take breaks.] => Max Energy increased by 4; Energy recovered by 40; Mood remains Great; bond Light Hello+5
+  E Goal Achieved: Powerful Pulse => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+25; bond Director Akikawa+4
+  E The First Concert Begins!
+  E Lessons => Learned Audience Involvement Basics; Stamina+5; Learned the song "Run n' Run!"; Hype Level went up; Hype Level is maxed out; Skill Pts+22; Learned Facial-Slimming Massage; Energy recovered by 20; Learned Vocal Training Basics; Power+5; Learned Audience Involvement Basics; Stamina+5; Learned the song "Here Comes Our Time"; Hype Level is maxed out; Power+22; Learned Watch an Up-and-Coming Idol's Concert; Skill Pts+5; Learned Audience Involvement Basics; Stamina+5; Learned Makeup Basics; Guts+5; Learned Vocal Training Basics; Power+5; Learned the song "Zero Is Where the Center Stands!"; Hype Level is maxed out; Speed Bonus+1
+  E 1st Concert Results
+  E The First Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+150; Gained 1000 fans
+T25 412/291/318/207/166 hp92/104 mot5 sp657 fans6692
+  C SpdL2 f2% s+16,p+6,sp+6,hp-20 w[Seiun Sky, Etsuko Otonashi, 1014] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[1002] | PowL2 f2% t+7,p+15,sp+6,hp-18 w[Agnes Tachyon, Light Hello, 1063] | GutL1 f2% s+6,p+3,g+12,sp+8,hp-20 w[Sweep Tosho, Mihono Bourbon, 1070] | WitL1 f2% s+2,w+7,sp+6,hp+5 w[1046]
+  E After the First Concert => Wit+10; Skill Pts+10; New supporters joined!; Agnes Tachyon joined your cause!; Silence Suzuka joined your cause!
+  E New Supporters! => New supporters joined!; Curren Chan joined your cause!; Sirius Symboli joined your cause!; El Condor Pasa joined your cause!; Ikuno Dictus joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E New Year's Resolutions [opts:Same to you!|Do you have any New Year's resolutions?|Why don't we start with your strongest
+distance?|Let's show everyone just how great you are.|Let's eat a big meal to start the year on a
+healthy note!|Y-yeah...] => Energy recovered by 20
+  E Bonding with Light Hello: Letting Loose [opts:Someone's in high spirits.|And you had a little too much to drink?|...What?|I think we should head home...|...Just one song.] => Mood remains Great; Speed+13; hint+1 Front Runner Savvy ○; hint+1 Pace Chaser Savvy ○; bond Light Hello+5
+  E Concert Fever
+T26 412/298/333/207/166 hp74/104 mot5 sp663 fans6692 -> 412/298/333/207/166 hp84 sp678
+  C SpdL2 f2% s+13,p+5,sp+5,hp-20 w[Etsuko Otonashi, 1038] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[Director Akikawa, 1014, 1063] | PowL2 f2% t+7,p+18,sp+6,hp-21 w[Agnes Tachyon, Kitasan Black] | GutL1 f2% s+6,p+3,g+13,sp+9,hp-20 w[Sweep Tosho, Mihono Bourbon, 1002, 1070] | WitL1 f2% s+4,w+12,sp+10,hp+8 w[Seiun Sky, Light Hello]
+  E Training: Dirt (level 2) => Stamina+7; Power+15; Skill Pts+6; Vocals+20; Energy-18; bond Agnes Tachyon+7; bond Light Hello+4
+  E Running on Full [opts:You can buy a real rice ball inside, you know.|Let's take a look around the shops until the race
+starts.|We should go now to make sure we get a good
+spot.|Oguri? Oguri?] => Energy recovered by 10; Skill Pts+15
+T27 448/293/345/207/180 hp72/104 mot4 sp699 fans6692
+  C SpdL2 f2% s+26,p+11,sp+9,hp-20 w[Agnes Tachyon, Kitasan Black, Director Akikawa, 1070] | StaL2 f2% t+11,g+6,sp+4,hp-21 w[1014] | PowL2 f2% t+6,p+13,sp+6,hp-21 w[Sweep Tosho] | GutL1 f2% s+4,p+2,g+9,sp+5,hp-20 w[Mihono Bourbon, 1002, 1063] | WitL1 f2% s+3,w+7,sp+6,hp+5 w[Light Hello, 1046]
+  E Training: Study (level 1) => Speed+6; Wit+14; Skill Pts+11; Visuals+9; Composure+9; Energy recovered by 8; bond Seiun Sky+7; bond Light Hello+3
+  E Familiar Faces in the Clouds [opts:What are you doing up here?] => Mood went down; Stamina-5
+T28 448/293/355/207/180 hp72/104 mot4 sp701 fans6692
+  C SpdL2 f2% s+14,p+5,sp+6,hp-20 w[Sweep Tosho, 1070] | StaL2 f2% t+11,g+6,sp+4,hp-21 w[1046] | PowL2 f2% t+5,p+12,sp+5,hp-18 w[Light Hello] | GutL1 f2% s+2,p+2,g+8,sp+4,hp-20 w[1038] | WitL1 f2% s+5,w+10,sp+8,hp+5 w[Kitasan Black, Mihono Bourbon, Director Akikawa, 1002, 1014]
+  E Training: Turf (level 2) => Speed+30; Power+12; Skill Pts+10; Passion+18; Visuals+18; Energy-20; bond Agnes Tachyon+7; bond Kitasan Black+1; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+  E Field Workout [opts:Are you going to train together?|Do you want me to lend a hand too?|Let's till the soil.|I think you got the message across.] => Power+10
+T29 454/293/355/207/191 hp77/104 mot4 sp711 fans6692 -> 470/298/361/207/191 hp57 sp718
+  C SpdL2 f2% s+15,p+6,sp+7,hp-20 w[Sweep Tosho, 1002, 1014, 1046] | StaL2 f2% t+12,g+7,sp+4,hp-21 w[Agnes Tachyon] | PowL2 f2% t+6,p+13,sp+5,hp-21 w[Seiun Sky, Etsuko Otonashi] | GutL1 f2% s+3,p+4,g+10,sp+5,hp-20 w[Kitasan Black, Director Akikawa, 1070] | WitL2 f2% s+5,w+11,sp+7,hp+5 w[Mihono Bourbon, Light Hello, 1038, 1063]
+  E Training: Study (level 1) => Speed+6; Wit+11; Skill Pts+8; Composure+12; Energy recovered by 5; bond Mihono Bourbon+7; bond Director Akikawa+2; bond Kitasan Black is maxed out
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+  E Training Level Up => Wit training leveled up
+  E A Gathering of Greats => Stamina+5
+T30 470/298/361/207/191 hp57/104 mot4 sp718 fans6692 -> 499/298/369/207/191 hp46 sp728
+  C SpdL3 f2% s+16,p+5,sp+7,hp-21 w[Sweep Tosho, 1038, 1046] | StaL2 f2% t+15,g+8,sp+5,hp-21 w[Agnes Tachyon, Kitasan Black!, Etsuko Otonashi] | PowL2 f2% t+6,p+13,sp+5,hp-18 w[Light Hello, 1063] | GutL1 f2% s+3,p+2,g+9,sp+5,hp-20 w[Seiun Sky] | WitL2 f2% s+4,w+9,sp+6,hp+5 w[Mihono Bourbon, 1002, 1070]
+  E Training: Turf (level 2) => Speed+16; Power+6; Skill Pts+7; Dance+18; Energy-20; bond Sweep Tosho+7
+  E Training Level Up => Speed training leveled up
+  E Miracle ☆ Escape! [opts:What's this about extra classes?|Just admit defeat already.|What are you—?!] => Energy recovered by 10; Speed+5; bond Sweep Tosho+5
+T31 499/298/369/207/191 hp46/104 mot4 sp728 fans6692 -> 596/373/403/237/191 hp25 sp739
+  C SpdL3 f12% s+25,p+8,sp+10,hp-21 w[Sweep Tosho, Mihono Bourbon, Etsuko Otonashi, 1046] | StaL2 f9% t+14,g+8,sp+5,hp-21 w[Kitasan Black, Director Akikawa, 1014] | PowL2 f8% t+6,p+13,sp+5,hp-18 w[Light Hello, 1070] | GutL1 f12% s+3,p+2,g+9,sp+5,hp-20 w[Seiun Sky, 1002] | WitL2 f2% s+4,w+8,sp+6,hp+5 w[Agnes Tachyon, 1038]
+  E Training: Turf (level 3) => Speed+24; Power+8; Skill Pts+10; Dance+18; Passion+18; Energy-21; bond Sweep Tosho+7
+  E Whose Wish?
+  E Inspiration
+  E Spark of Inspiration => Speed cap+5; Speed+68; Stamina cap+9; Stamina+75; Power cap+3; Power+25; Guts+30; hint+2 On the Way to Our Dream
+  E Inspiration
+T32 598/373/403/237/191 hp25/104 mot4 sp739 fans6692
+  C SpdL3 f55% s+19,p+6,sp+6,hp-21 w[Agnes Tachyon, 1038, 1063] | StaL2 f51% t+13,g+7,sp+5,hp-21 w[Director Akikawa, 1002, 1014, 1046] | PowL2 f53% t+7,p+17,sp+6,hp-21 w[Kitasan Black, Mihono Bourbon, 1070] | GutL1 f40% s+3,p+3,g+10,sp+7,hp-18 w[Sweep Tosho, Light Hello] | WitL2 f16% s+3,w+11,sp+7,hp+8 w[Seiun Sky, Etsuko Otonashi]
+  E Training: Turf (level 3) => Speed+29; Power+9; Skill Pts+11; Visuals+20; Composure+20; Energy-21; bond Sweep Tosho+7; bond Mihono Bourbon+7; bond Etsuko Otonashi+2
+  E Reporter's Appraisal => Speed+2; bond Etsuko Otonashi+7
+T33 598/373/403/250/191 hp65/104 mot5 sp739 fans6692 -> 598/373/411/254/191 hp104 sp751
+  E Go for recreation with Light Hello
+  E Tycho's Radiance [opts:Anything catch your eye in particular?|...The flow?|That's a unique way of looking at it.|I think that drive in itself is a talent.|It's a little rough.|Th-thank you very much.|You're exaggerating!|I think your piece is amazing.|But you've depicted the foliage very well.|The use of color here is excellent.|See? What did I tell you?] => Energy recovered by 40; Mood went up; Guts+13; bond Light Hello is maxed out
+  E Lessons => Learned Group Lesson Basics; hint+1 Acceleration; Learned Vocal Training Intermediate Class; Power+8; Learned the song "Go This Way"; Hype Level went up; Power Bonus+1; Learned Facial-Slimming Massage; Energy recovered by 20; Learned Watch a Mid-Career Idol's Concert; Skill Pts+8; Learned the song "Run for Our Dream!"; Hype Level went up; Skill Pts Bonus+2; Learned Visuals Research Basics; Guts+4; Skill Pts+4; Learned Facial-Slimming Massage; Energy recovered by 19
+  E Before the NHK Mile C.
+T34 601/376/414/257/194 hp104/104 mot5 sp807 fans22442
+  C SpdL3 f2% s+47,p+18,sp+18,hp-21 w[Kitasan Black, Sweep Tosho, Mihono Bourbon, 1002, 1014] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[Director Akikawa, 1070] | PowL2 f2% t+6,p+15,sp+6,hp-18 w[Light Hello, 1038, 1063] | GutL1 f2% s+3,p+2,g+10,sp+5,hp-20 w[Seiun Sky!] | WitL2 f2% s+4,w+9,sp+6,hp+5 w[Agnes Tachyon, 1046]
+  E Run in NHK Mile C. (G1) => Competed as the number 1 favorite and won
+  E After the NHK Mile C.: Aiming for the
+Top => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+T35 654/376/435/257/194 hp83/104 mot5 sp829 fans22442 -> 682/376/445/257/194 hp62 sp842
+  C SpdL3 f2% s+24,p+8,sp+10,hp-21 w[Sweep Tosho, 1002, 1038] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[1014, 1070] | PowL2 f2% t+7,p+17,sp+6,hp-21 w[Kitasan Black, Director Akikawa, 1046] | GutL1 f2% s+3,p+3,g+10,sp+6,hp-20 w[Seiun Sky, 1063] | WitL2 f2% s+4,w+9,sp+6,hp+5 w[Agnes Tachyon]
+  E Training: Turf (level 3) => Speed+53; Power+21; Skill Pts+22; Dance+26; Visuals+26; Energy-21; bond Sweep Tosho+4; bond Mihono Bourbon+7; bond Kitasan Black is maxed out
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+  E Lessons => Learned the song "Hey, Guess What!"; Hype Level went up; Hype Level is maxed out; Guts Bonus+2
+T36 687/381/445/257/199 hp62/104 mot5 sp852 fans22442 -> 697/391/479/267/209 hp104 sp985
+  C SpdL4 f2% s+19,p+7,sp+6,hp-20 w[Light Hello, 1014, 1070] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[Etsuko Otonashi, 1002] | PowL2 f2% t+6,p+13,sp+5,hp-21 w[Agnes Tachyon] | GutL1 f2% s+5,p+7,g+16,sp+12,hp-20 w[Kitasan Black, Sweep Tosho, Seiun Sky, 1038, 1046] | WitL2 f2% s+2,w+8,sp+6,hp+5 w[1063]
+  E Training: Turf (level 3) => Speed+28; Power+10; Skill Pts+13; Dance+18; Passion+18; Energy-21; bond Sweep Tosho is maxed out
+  E Training Level Up => Speed training leveled up
+  E Researching the Limits of Running:
+Dreams [opts:I have been feeling worn down lately...|Great job, Oguri Cap!|I had a wonderful dream...|Did I say anything strange in my sleep?|What about your own desires?] => Speed+5; Stamina+5; Wit+5; Skill Pts+10; bond Agnes Tachyon+5
+  E Rest
+  E Well-Rested! [opts:You seem rather lively.] => Energy recovered by 42
+  E The Second Concert Begins!
+  E Lessons => Learned Watch a Mid-Career Idol's Concert; Skill Pts+8; Learned Vocal Training Intermediate Class; Power+8; Learned Vocal Training Intermediate Class; Power+8; Learned Vocal Training Intermediate Class; Power+8
+  E 2nd Concert Results
+  E The Second Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+125; Gained 2000 fans
+T37 697/391/479/277/209 hp104/104 mot5 sp995 fans24442
+  C SpeedL5 f2% s+27,p+12,sp+10,hp-25 w[Sweep Tosho, 1046] | StaminaL5 f2% t+18,g+10,sp+5,hp-26 w[1014, 1035] | PowerL5 f2% t+12,p+23,sp+7,hp-26 w[Seiun Sky, Mihono Bourbon!, 1056] | GutsL5 f2% s+5,p+6,g+18,sp+6,hp-26 w[Kitasan Black, 1002, 1070] | WitL5 f2% hp+5,s+9,w+15,sp+7 w[Agnes Tachyon, Light Hello, 1038]
+  E Movements of the Heart => Guts+10; Skill Pts+10; New supporters joined!; Mihono Bourbon joined your cause!
+  E New Supporters! => New supporters joined!; Matikanefukukitaru joined your cause!; Winning Ticket joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 2) Begins!
+T39 740/391/498/277/233 hp87/104 mot5 sp1025 fans24442
+  C SpeedL5 f2% s+20,p+8,sp+5,hp-22 w[Light Hello, 1002] | StaminaL5 f2% t+17,g+10,sp+5,hp-26 w[1063] | PowerL5 f2% t+9,p+17,sp+5,hp-26 w[1046, 1056] | GutsL5 f2% s+10,p+9,g+25,sp+9,hp-26 w[Kitasan Black!, Seiun Sky!, Mihono Bourbon, 1014, 1070] | WitL5 f2% hp+5,s+7,w+16,sp+9 w[Sweep Tosho, 1035, 1038]
+  E Training: SeaTraining1 (level 5) => Speed+31; Power+14; Skill Pts+13; Dance+18; Vocals+18; Energy-25; bond Sweep Tosho is maxed out
+  E Training: SeaTraining5 (level 5) => Speed+12; Wit+24; Skill Pts+17; Passion+13; Composure+13; Energy recovered by 8; bond Seiun Sky+6; bond Sweep Tosho is maxed out
+  E Like a River => Power+5
+T40 751/391/518/304/233 hp61/104 mot5 sp1036 fans24442 -> 780/391/530/304/233 hp36 sp1045
+  C SpeedL5 f2% s+25,p+10,sp+6,hp-25 w[Agnes Tachyon, 1002, 1014] | StaminaL5 f2% t+20,g+11,sp+5,hp-23 w[Light Hello, 1056] | PowerL5 f2% t+8,p+16,sp+5,hp-26 w[1070] | GutsL5 f2% s+5,p+6,g+16,sp+6,hp-26 w[Kitasan Black] | WitL5 f2% hp+5,s+10,w+18,sp+11 w[Sweep Tosho, Mihono Bourbon, 1035, 1063]
+  E Training: SeaTraining4 (level 5) => Speed+11; Power+10; Guts+27; Skill Pts+11; Visuals+30; Energy-26; bond Mihono Bourbon+7; bond Kitasan Black is maxed out; bond Seiun Sky is maxed out
+  E A Hint for Growth => hint+3 Straightaway Recovery; bond Kitasan Black is maxed out
+  E At Summer Camp (Year 2) [opts:Tamamo Cross? What's up?|What?!|Thank you!|...?|Oguri!|It was a tie...|So that's what's going on.|Well, she <i>is</i> your rival.|You've made plenty of progress already.|You didn't give in—even after Creek caught up
+to you.|You can do it!|Let's take things slow and steady.|You need to build more power!] => Power+10
+T41 785/396/530/309/233 hp36/104 mot5 sp1045 fans24442 -> 791/396/540/309/250 hp44 sp1058
+  C SpdL4 f30% s+27,p+10,sp+8,hp-23 w[Agnes Tachyon, 1002, 1063] | StaL2 f27% t+16,g+9,sp+6,hp-21 w[Kitasan Black, Etsuko Otonashi, 1046] | PowL2 f28% t+7,p+15,sp+6,hp-21 w[Mihono Bourbon, 1014, 1038] | GutL1 f30% s+2,p+2,g+8,sp+4,hp-20 w[Director Akikawa] | WitL2 f2% s+4,w+14,sp+10,hp+8 w[Seiun Sky!, 1035, 1056, 1070]
+  E Training: SeaTraining1 (level 5) => Speed+29; Power+12; Skill Pts+9; Vocals+23; Composure+23; Energy-25; bond Agnes Tachyon+6
+  E Summer Camp (Year 2) Ends [opts:Missing it already?] => Speed+5; Stamina+5; Guts+5
+  E Master Trainer [opts:What was that about?] => Power+10
+  E Training: Study (level 2) => Speed+6; Wit+17; Skill Pts+13; Passion+11; Composure+11; Energy recovered by 8; bond Seiun Sky is maxed out
+T42 791/396/540/309/250 hp44/104 mot5 sp1058 fans24442 -> 832/406/552/309/250 hp21 sp1069
+  C SpdL4 f15% s+27,p+10,sp+8,hp-23 w[Agnes Tachyon, 1035, 1070] | StaL2 f12% t+14,g+8,sp+5,hp-21 w[1046, 1056, 1063] | PowL2 f14% t+8,p+18,sp+9,hp-21 w[Sweep Tosho, Seiun Sky] | GutL1 f15% s+5,p+2,g+10,sp+5,hp-20 w[Mihono Bourbon, 1002] | WitL2 f2% s+3,w+11,sp+7,hp+5 w[Kitasan Black, Director Akikawa, 1038]
+  E A Hint for Growth => hint+3 Groundwork; bond Seiun Sky is maxed out
+  E Tickezo☆Expedition! [opts:A snake?! No...|Why are you looking for a white snake anyway?|You didn't tell her the details?|She sounds like an incredible woman.|You're heading back already?|It's not real.] => Speed+10; Stamina+10; hint+1 Triple 7s; bond Winning Ticket didn't go up
+T43 832/406/552/309/250 hp21/104 mot5 sp1069 fans24442 -> 832/406/562/314/250 hp21 sp1069
+  C SpdL4 f66% s+19,p+7,sp+6,hp-23 w[Seiun Sky, 1056] | StaL2 f44% t+18,g+10,sp+7,hp-18 w[Mihono Bourbon, Light Hello, 1038, 1046] | PowL2 f64% t+7,p+16,sp+8,hp-21 w[Sweep Tosho, 1002, 1063] | GutL1 f66% s+2,p+2,g+8,sp+5,hp-20 w[1014] | WitL2 f24% s+5,w+12,sp+8,hp+5 w[Agnes Tachyon, Kitasan Black, 1035]
+  E Training: Turf (level 4) => Speed+31; Power+12; Skill Pts+11; Passion+21; Visuals+21; Energy-23; bond Agnes Tachyon is maxed out
+  E How to Get Across to You
+  E Everyone's Oguri Cap [opts:That's not the case at all.|Looks like you're shining a little <i>too</i> brightly.|Me?|I don't have a lot of experience, but I'll do my
+best.] => Power+10; Guts+5
+  E Go for recreation with Light Hello
+  E Hidden Beneath the Regolith [opts:I bet it'll give you some inspiration.|Uh, I see...|I see you're a fan.|But why?|There's nothing to be embarrassed about.|It's good to have your passions.|Y-you really think so?] => Energy recovered by 80; Mood remains Great; bond Light Hello is maxed out
+T44 832/406/562/314/250 hp101/104 mot5 sp1069 fans24442 -> 863/406/574/314/250 hp78 sp1080
+  C SpdL4 f2% s+27,p+10,sp+8,hp-23 w[Agnes Tachyon, Director Akikawa, 1063, 1070] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[1014, 1056] | PowL2 f2% t+7,p+17,sp+8,hp-21 w[Sweep Tosho, Mihono Bourbon] | GutL1 f2% s+5,p+6,g+15,sp+9,hp-18 w[Kitasan Black!, Seiun Sky, Light Hello, 1038, 1046] | WitL2 f2% s+2,w+8,sp+6,hp+5 w[Etsuko Otonashi, 1002]
+T45 863/406/574/314/250 hp78/104 mot5 sp1083 fans24442
+  C SpdL4 f2% s+26,p+10,sp+10,hp-23 w[Sweep Tosho, 1014, 1070] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[Etsuko Otonashi, 1002, 1046] | PowL2 f2% t+6,p+13,sp+5,hp-21 w[Agnes Tachyon, 1038] | GutL1 f2% s+3,p+4,g+11,sp+6,hp-20 w[Kitasan Black, Director Akikawa, 1063] | WitL2 f2% s+5,w+10,sp+7,hp+5 w[Mihono Bourbon, 1056]
+  E Training: Turf (level 4) => Speed+31; Power+12; Skill Pts+11; Dance+21; Vocals+21; Energy-23; bond Director Akikawa+2; bond Agnes Tachyon is maxed out
+  E Director's Appraisal => Skill Pts+3; bond Director Akikawa+5
+T46 893/406/586/314/250 hp55/104 mot5 sp1096 fans24442 -> 901/406/594/314/258 hp55 sp1096
+  E Training: Turf (level 4) => Speed+30; Power+12; Skill Pts+13; Dance+19; Passion+19; Energy-23; bond Sweep Tosho is maxed out
+  E Lessons => Learned the song "Our Blue Bird Days"; Hype Level went up; Speed Bonus+2; Learned Vocal Training Intermediate Class; Power+8; Learned the song "Sunbeam Cheer"; Hype Level went up; Wit Bonus+2; Learned Isolation Basics; Speed+4; Wit+4; Learned Isolation Basics; Speed+4; Wit+4
+  E Before the Mile Ch.
+T48 912/409/597/317/280 hp63/104 mot5 sp1165 fans40942 -> 955/430/618/330/293 hp83 sp1364
+  E Run in Mile Ch. (G1) => Competed as the number 1 favorite and won
+  E After the Mile Ch.: Chilly Wind, Fiery
+Heart => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+  E Training: Study (level 2) => Speed+8; Wit+19; Skill Pts+13; Visuals+11; Composure+11; Energy recovered by 8; bond Seiun Sky is maxed out
+  E A Grown-Up Present [opts:Well, I <i>am</i> a grown-up.|Wait, is that your racewear?|What?|You like crab?|Can't argue with that. Some crab hot pot would
+really hit the spot right now.|Head over where?|What are we doing?|They sure do.|I had lots of fun.|Your light-bulb moment?|Today was the best present I could ask for.] => Energy recovered by 20; Mood remains Great; hint+2 Winter Runner ○
+  E Lessons => Learned the song "Seven Colors Scenery"; Hype Level went up; Hype Level is maxed out; Power Bonus+2; Learned Dance Step Intermediate Class; Speed+8; Learned Watch a Mid-Career Idol's Concert; Skill Pts+8; Learned the song "Full Speed Ahead! Umadol Power☆"; Hype Level is maxed out; Speed+22; Learned Audience Involvement Intermediate Class; Stamina+8; Learned Vocal Training Intermediate Class; Power+8
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; Super Creek placed 2nd
+  E After the Arima Kinen: Lightning Strikes => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+  E The Third Concert Begins!
+  E 3rd Concert Results
+  E The Third Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+135; Gained 5500 fans
+T49 955/430/618/330/293 hp104/104 mot5 sp1364 fans94142 -> 1007/430/639/330/293 hp81 sp1384
+  C SpdL4 f2% s+42,p+15,sp+15,hp-23 w[Agnes Tachyon!, Sweep Tosho, 1014] | StaL2 f2% t+17,g+9,sp+6,hp-21 w[Kitasan Black!, Etsuko Otonashi, 1035, 1046] | PowL2 f2% t+7,p+16,sp+6,hp-21 w[Seiun Sky!, 1070, 1087] | GutL1 f2% s+5,p+3,g+11,sp+6,hp-18 w[Mihono Bourbon, Light Hello, 1056] | WitL2 f2% s+3,w+10,sp+7,hp+5 w[Director Akikawa, 1002, 1022, 1051, 1063]
+  E New Supporters! => New supporters joined!; Aston Machan joined your cause!; Fine Motion joined your cause!; Nishino Flower joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E New Year's Shrine Visit [opts:Something on your mind?|Super Creek will be there too.|Should we pray for that?|Wish for good health and to avoid getting
+injured.|...Aren't you going to chase after her?|You have to clear up this misunderstanding.] => Energy recovered by 21
+  E Training: Turf (level 4) => Speed+52; Power+21; Skill Pts+20; Dance+21; Passion+21; Energy-23; bond Agnes Tachyon is maxed out; bond Sweep Tosho is maxed out
+  E A Hint for Growth => hint+3 Pace Chaser Savvy ○; bond Agnes Tachyon is maxed out
+T50 1007/435/639/330/303 hp101/104 mot5 sp1384 fans94142 -> 1016/435/639/330/325 hp104 sp1399
+  C SpdL5 f2% s+21,p+8,sp+5,hp-25 w[Mihono Bourbon] | StaL2 f2% t+17,g+10,sp+6,hp-21 w[Kitasan Black, Etsuko Otonashi, 1002, 1063, 1087] | PowL2 f2% t+7,p+16,sp+8,hp-21 w[Sweep Tosho, 1022, 1035] | GutL1 f2% s+4,p+2,g+10,sp+5,hp-20 w[Agnes Tachyon, 1038, 1056] | WitL2 f2% s+5,w+16,sp+11,hp+8 w[Seiun Sky, Light Hello, 1014, 1046, 1051]
+  E Training Level Up => Speed training leveled up
+  E Raffle Time! [opts:Of course!|Wait, we have to get a raffle ticket first!|We have to buy something.|Are you okay?] => Energy recovered by 20
+  E Status—As I Am [opts:Why don't you think of a different costume?|Um...|Something's off...|...A carrot?|Hmm...|Isn't there anything you'd like to be? You don't
+have to overthink it.] => Stamina+5; Wit+10
+T51 1016/435/639/334/325 hp104/104 mot5 sp1403 fans94142 -> 1052/435/659/334/325 hp79 sp1415
+  C SpdL5 f2% s+28,p+14,sp+8,hp-25 w[Kitasan Black, Etsuko Otonashi, 1022, 1035] | StaL2 f2% t+18,g+10,sp+7,hp-21 w[Seiun Sky, Mihono Bourbon!, Director Akikawa, 1063] | PowL2 f2% t+6,p+14,sp+5,hp-21 w[Agnes Tachyon, 1038, 1070] | GutL1 f2% s+3,p+3,g+10,sp+6,hp-20 w[1002, 1014, 1046, 1051, 1087] | WitL2 f2% s+3,w+11,sp+10,hp+5 w[Sweep Tosho, Light Hello]
+  E Training: Study (level 2) => Speed+9; Wit+22; Skill Pts+15; Visuals+16; Composure+16; Energy recovered by 3; bond Seiun Sky is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E Can You Sing?
+  E Valentine's Day [opts:You made these yourself?|Thank you!|But why behind the school building?|What's wrong?] => Festive Miracle leveled up
+T52 1054/435/659/334/325 hp89/104 mot5 sp1445 fans94142 -> 1054/440/659/334/325 hp89 sp1445
+  C SpdL5 f2% s+30,p+12,sp+8,hp-25 w[Agnes Tachyon, 1002, 1022] | StaL2 f2% t+19,g+11,sp+9,hp-21 w[Sweep Tosho, Seiun Sky, Director Akikawa, 1056] | PowL2 f2% t+6,p+13,sp+5,hp-21 w[1014, 1046, 1070] | GutL1 f2% s+6,p+3,g+12,sp+7,hp-18 w[Mihono Bourbon, Light Hello, 1035, 1051] | WitL2 f2% s+3,w+12,sp+8,hp+5 w[Kitasan Black!, 1038, 1063, 1087]
+  E Training: Turf (level 5) => Speed+36; Power+20; Skill Pts+12; Dance+21; Composure+21; Energy-25; bond Etsuko Otonashi+2; bond Kitasan Black is maxed out
+  E Reporter's Appraisal => Speed+2; bond Etsuko Otonashi+7
+  E Past Regret
+  E Researching the Limits of Running:
+Velocity [opts:That was Agnes Tachyon?!|What happened to you?|But did you really need that device?] => Energy recovered by 10; Skill Pts+30; hint+3 Unstoppable
+  E Ready for a Challenge => Stamina+5
+T55 1107/440/679/356/325 hp24/104 mot5 sp1573 fans122147 -> 1148/500/701/356/325 hp19 sp1598
+  C SpdL5 f59% s+45,p+21,sp+12,hp-25 w[Agnes Tachyon, Kitasan Black, 1014] | StaL2 f54% t+13,g+7,sp+5,hp-21 w[1022, 1046] | PowL2 f40% t+9,p+21,sp+10,hp-18 w[Sweep Tosho, Mihono Bourbon, Light Hello, 1038, 1070] | GutL1 f58% s+3,p+2,g+9,sp+5,hp-20 w[Director Akikawa, 1051, 1063] | WitL2 f18% s+4,w+14,sp+10,hp+8 w[Seiun Sky, Etsuko Otonashi, 1002, 1035, 1056]
+  E Run in February S. (G1) => Competed as the number 1 favorite and placed 2nd
+  E Solid Showing [opts:You've got my full support!] => Energy-30; Guts+10; Skill Pts+56
+  E The Road Ahead => Speed+5
+  E Training: Turf (level 5) => Speed+43; Power+20; Skill Pts+16; Dance+30; Passion+30; Energy-15; bond Sweep Tosho is maxed out; bond Light Hello is maxed out
+  E Ready for a Challenge => Speed+5
+  E Run in Osaka Hai (G1) => Competed as the number 1 favorite and won; Super Creek placed 2nd
+  E Victory! [opts:Keep up the good work!] => Energy-20; Guts+12; Skill Pts+56
+  E A Stage Where You Shine
+  E Inspiration
+  E Spark of Inspiration => Speed cap+7; Speed+41; Stamina cap+9; Stamina+60; Power cap+3; Power+22; Wit cap+3; Front Runner Aptitude went up; hint+4 Moxie; hint+1 Groundwork; hint+2 A Kiss for Courage; hint+4 Fall Runner ○; hint+2 Firm Resolve
+  E Inspiration
+  E Fan Fest [opts:Are you okay?|Because the parts we eat are called florets.] => Energy-5; Skill Pts+25
+T56 1148/500/701/369/325 hp67/104 mot5 sp1598 fans122147 -> 1187/500/722/369/325 hp42 sp1611
+  C SpdL5 f2% s+31,p+15,sp+9,hp-25 w[Kitasan Black, 1002, 1035, 1038, 1063] | StaL2 f2% t+15,g+9,sp+6,hp-21 w[Mihono Bourbon, Director Akikawa, 1056, 1070] | PowL2 f2% t+5,p+12,sp+5,hp-21 w[1087] | GutL1 f2% s+4,p+3,g+13,sp+9,hp-20 w[Sweep Tosho, Seiun Sky, Etsuko Otonashi, 1014, 1022] | WitL2 f2% s+5,w+11,sp+7,hp+5 w[Agnes Tachyon, Light Hello, 1046]
+  E Go for recreation with Light Hello
+  E Scaling Mons Huygens [opts:Thanks for inviting me out today.|A friend of yours?|After meeting me?|Huh?|Light Hello...|S-sorry about that!] => Energy recovered by 48; Mood remains Great; Guts+13; bond Light Hello is maxed out
+  E We Are... [opts:Whose voice is that?|What the—|Huh? Wait...|It was just a dream!|It's the Runaway Sisters!] => Mood remains Great
+T57 1187/505/722/369/335 hp42/104 mot5 sp1611 fans122147
+  C SpdL5 f14% s+21,p+13,sp+10,hp-15 w[Sweep Tosho, Light Hello] | StaL2 f16% t+15,g+9,sp+6,hp-21 w[Agnes Tachyon!, Director Akikawa, 1002, 1051, 1056] | PowL2 f17% t+6,p+13,sp+5,hp-21 w[1063, 1070, 1087] | GutL1 f19% s+7,p+6,g+15,sp+8,hp-20 w[Kitasan Black!, Seiun Sky, Mihono Bourbon, Etsuko Otonashi, 1035] | WitL2 f2% s+2,w+8,sp+6,hp+5 w[1022]
+  E Training: Turf (level 5) => Speed+39; Power+21; Skill Pts+13; Vocals+28; Visuals+28; Energy-25; bond Kitasan Black is maxed out
+  E At the Tenno Sho (Spring) => Mood remains Great
+  E Status—Fun! [opts:How about adding some accessories?|No sweat!] => Stamina+5; Wit+10; hint+1 Taking the Lead
+T58 1193/505/722/375/335 hp74/104 mot5 sp1611 fans122147 -> 1204/520/722/375/335 hp74 sp1611
+  C SpdL5 f2% s+25,p+21,sp+15,hp-25 w[Kitasan Black, Sweep Tosho, 1035] | StaL2 f2% t+16,g+9,sp+6,hp-21 w[Agnes Tachyon, 1002, 1046, 1056, 1063] | PowL2 f2% t+6,p+14,sp+5,hp-18 w[Light Hello, 1022] | GutL1 f2% s+3,p+2,g+9,sp+5,hp-20 w[1038, 1087] | WitL2 f2% s+7,w+15,sp+11,hp+8 w[Seiun Sky, Mihono Bourbon, 1051, 1070]
+  E Go for recreation with Light Hello
+  E At Rainbow Cove [opts:It really is a lovely spot.|But I'm very happy to hear that!|I should have a towel in here somewhere...|Huh?!|Don't mind if I do!] => Energy recovered by 32; Mood remains Great; Speed+6; Guts+6; hint+1 See Ya Later!; bond Light Hello is maxed out
+  E A Stage Where We Shine
+  E Let's Go Fishing Again [opts:Please be careful while you're out there.|Huh? What do you mean?] => Speed+11 to new heights; Stamina+15; bond Seiun Sky is maxed out
+T59 1230/520/750/375/335 hp49/104 mot5 sp1631 fans122147 -> 1238/520/750/375/360 hp57 sp1653
+  C SpdL5 f8% s+10,p+9,sp+6,hp-25 w[1014, 1035, 1038, 1051, 1070] | StaL2 f4% t+20,g+11,sp+7,hp-18 w[Kitasan Black, Light Hello, 1002, 1022, 1046] | PowL2 f6% t+5,p+12,sp+4,hp-21 | GutL1 f8% s+1,p+2,g+9,sp+5,hp-20 w[Director Akikawa, 1063, 1087] | WitL2 f2% s+6,w+19,sp+17,hp+8 w[Agnes Tachyon, Sweep Tosho, Seiun Sky, Mihono Bourbon, 1056]
+  E Training: Turf (level 5) => Speed+26 to new heights; Power+28; Skill Pts+20; Dance+21; Composure+21; Energy-25; bond Kitasan Black is maxed out; bond Sweep Tosho is maxed out
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+T60 1238/520/750/375/360 hp57/104 mot5 sp1653 fans122147 -> 1294/545/807/394/401 hp92 sp1825
+  C SpdL5 f2% s+31,p+25,sp+20,hp-15 w[Agnes Tachyon, Sweep Tosho, Seiun Sky, Light Hello, 1046] | StaL2 f2% t+13,g+7,sp+5,hp-21 w[Director Akikawa, 1014] | PowL2 f2% t+7,p+16,sp+6,hp-21 w[Mihono Bourbon, 1022, 1051, 1070, 1087] | GutL1 f2% s+1,p+2,g+9,sp+5,hp-20 w[1056, 1063] | WitL3 f2% s+1,w+12,sp+7,hp+5 w[Kitasan Black]
+  E Training: Study (level 2) => Speed+8 to new heights; Wit+25; Skill Pts+22; Passion+18; Composure+18; Energy recovered by 8; bond Mihono Bourbon+7; bond Agnes Tachyon is maxed out; bond Sweep Tosho is maxed out; bond Seiun Sky is maxed out
+  E Training Level Up => Wit training leveled up
+  E Training: Turf (level 5) => Speed+37 to new heights; Power+32; Skill Pts+25; Dance+32; Vocals+32; Energy-15; bond Agnes Tachyon is maxed out; bond Sweep Tosho is maxed out; bond Seiun Sky is maxed out; bond Light Hello is maxed out
+  E Goal Achieved: Ogurin?! => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+25; bond Director Akikawa+4
+  E The Fourth Concert Begins!
+  E Lessons => Learned Relaxing Body Massage; Energy recovered by 30; Learned Vocal Training Advanced Class; Power+12; Learned the song "Grow Up and Shine!"; Hype Level went up; Skill Pts Bonus+3; Learned Group Lesson Basics; hint+1 Acceleration; Learned Facial-Slimming Massage; Energy recovered by 20; Learned the song "Dream Sky"; Hype Level went up; Wit+22; Learned Audience Involvement Advanced Class; Stamina+12; Learned Visuals Research Intermediate Class; Guts+6; Skill Pts+6; Learned the song "Precious Treasure Box"; Hype Level went up; Hype Level is maxed out; Speed+13 to new heights; Learned Idol History Intermediate Class; Wit+6; Skill Pts+6
+  E 4th Concert Results
+  E The Fourth Concert Ends! => Speed+5 to new heights; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+110; Gained 6500 fans
+T61 1294/545/807/394/401 hp92/104 mot5 sp1825 fans128647 -> 1294/545/807/394/401 hp92 sp1825
+  C SpeedL5 f2% s+8,p+7,sp+5,hp-25 w[1022] | StaminaL5 f2% t+28,g+16,sp+10,hp-23 w[Sweep Tosho, Mihono Bourbon!, Light Hello, 1056] | PowerL5 f2% t+9,p+17,sp+5,hp-26 w[1046, 1051] | GutsL5 f2% s+3,p+7,g+19,sp+7,hp-26 w[Kitasan Black, 1014, 1035, 1063, 1087] | WitL5 f2% hp+8,s+4,w+19,sp+9 w[Seiun Sky, 1002, 1038]
+  E New Supporters! => New supporters joined!; King Halo joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 3) Begins!
+T62 1301/545/807/394/430 hp100/104 mot5 sp1843 fans128647
+  C SpeedL5 f2% s+11,p+8,sp+5,hp-25 w[Mihono Bourbon!, 1002] | StaminaL5 f2% t+26,g+15,sp+7,hp-26 w[Agnes Tachyon, Kitasan Black, 1046, 1051, 1070] | PowerL5 f2% t+11,p+21,sp+8,hp-26 w[Sweep Tosho, 1022, 1056, 1063] | GutsL5 f2% s+2,p+3,g+13,sp+5,hp-26 w[1061] | WitL5 f2% hp+5,s+3,w+13,sp+6 w[1035, 1038, 1087]
+  E Training: SeaTraining5 (level 5) => Speed+7 to new heights; Wit+29; Skill Pts+18; Vocals+15; Composure+15; Energy recovered by 8; bond Seiun Sky is maxed out
+T64 1335/545/840/394/446 hp79/104 mot5 sp1881 fans128647
+  C SpeedL5 f2% s+13,p+11,sp+7,hp-25 w[Agnes Tachyon] | StaminaL5 f2% t+27,g+15,sp+7,hp-23 w[Kitasan Black, Light Hello, 1046, 1063, 1070] | PowerL5 f2% t+11,p+21,sp+8,hp-26 w[Sweep Tosho, 1002, 1056] | GutsL5 f2% s+4,p+5,g+21,sp+7,hp-26 w[Seiun Sky, Mihono Bourbon, 1014, 1022, 1087] | WitL5 f2% hp+5,s+3,w+13,sp+6 w[1035, 1038, 1061]
+  E Training: SeaTraining5 (level 5) => Speed+4 to new heights; Wit+16; Skill Pts+11; Passion+15; Energy recovered by 4
+  E Training: SeaTraining1 (level 5) => Speed+30 to new heights; Power+33; Skill Pts+27; Dance+23; Composure+23; Energy-25; bond Kitasan Black is maxed out; bond Sweep Tosho is maxed out
+T66 1389/550/887/399/446 hp29/104 mot4 sp1924 fans128647
+  C SpdL5 f46% s+23,p+22,sp+12,hp-25 w[Agnes Tachyon, Kitasan Black, Seiun Sky, Etsuko Otonashi, 1014] | StaL2 f42% t+11,g+6,sp+4,hp-21 w[1035] | PowL2 f43% t+6,p+14,sp+7,hp-21 w[Sweep Tosho, 1070, 1087] | GutL1 f45% s+1,p+2,g+8,sp+4,hp-20 w[1022, 1051] | WitL3 f8% s+2,w+13,sp+8,hp+10 w[Mihono Bourbon, Director Akikawa, 1038, 1056, 1063]
+  E Training: SeaTraining1 (level 5) => Speed+19 to new heights; Power+18; Skill Pts+16; Passion+17; Visuals+17; Energy-25; bond Agnes Tachyon is maxed out
+  E Summer Camp (Year 3) Ends [opts:What's wrong?|Let's show them what you've learned during
+summer camp!] => Speed+2 to new heights; Stamina+5; Guts+5
+  E City Shock [opts:Are you okay?] => Energy-10; Mood went down
+  E Training: Turf (level 5) => Speed+33 to new heights; Power+29; Skill Pts+27; Visuals+32; Composure+32; Energy-15; bond Agnes Tachyon is maxed out; bond Sweep Tosho is maxed out; bond Light Hello is maxed out
+  E What We Want
+T67 1394/550/897/399/446 hp34/104 mot4 sp1924 fans128647 -> 1400/550/897/399/473 hp44 sp1947
+  C SpdL5 f25% s+9,p+8,sp+5,hp-22 w[Light Hello, 1063, 1087] | StaL2 f31% t+12,g+7,sp+4,hp-21 w[Director Akikawa, 1022, 1061] | PowL2 f32% t+6,p+15,sp+6,hp-21 w[Seiun Sky, 1002, 1014, 1038] | GutL1 f34% s+2,p+2,g+8,sp+5,hp-20 w[Agnes Tachyon, Etsuko Otonashi, 1035] | WitL3 f2% s+3,w+18,sp+13,hp+10 w[Kitasan Black, Sweep Tosho, Mihono Bourbon, 1046]
+  E Training: Study (level 3) => Failed training; Energy recovered by 5
+  E Endeavor Together
+  E We Walk Together [opts:I'll try looking outside.|Don't you need to prepare for the race?|The race is about to start!|All right, but next time I say you need to go,
+<i>you need to go!</i>|There's no time left to waste!|Heave-ho!] => Speed+5 to new heights; Power+10; hint+3 Professor of Curvature; bond Kitasan Black is maxed out
+T68 1400/550/897/399/473 hp44/104 mot4 sp1947 fans128647 -> 1418/578/931/437/485 hp44 sp1953
+  E Training: Study (level 3) => Speed+6 to new heights; Wit+27; Skill Pts+23; Dance+15; Passion+15; Energy recovered by 10; bond Mihono Bourbon+7; bond Kitasan Black is maxed out; bond Sweep Tosho is maxed out
+  E In Pursuit of Big Dreams
+  E Lessons => Learned Flexibility Intermediate Class; Guts+6; Wit+6; Learned Dance Step Advanced Class; Speed+6 to new heights; Learned the song "Present March♪"; Hype Level went up; Power+22; Learned Dance Step Advanced Class; Speed+6 to new heights; Learned Vocal Expression Intermediate Class; Stamina+6; Power+6; Learned the song "Fanfare for the Future!"; Hype Level went up; Guts+26; Learned Group Lesson Basics; hint+1 Mile Corners ○; Learned Group Lesson Basics; hint+1 Productive Plan; Learned the song "The World's at Our Whim"; Hype Level went up; Hype Level is maxed out; Stamina+22; Learned Dance Step Advanced Class; Speed+6 to new heights; Learned Flexibility Intermediate Class; Guts+6; Wit+6; Learned Vocal Theory Intermediate Class; Power+6; Skill Pts+6
+  E Before the Tenno Sho (Autumn)
+T69 1419/581/934/440/488 hp44/104 mot4 sp2009 fans153172 -> 1419/581/934/440/488 hp54 sp2009
+  C SpdL5 f16% s+14,p+12,sp+10,hp-25 w[Sweep Tosho!, Seiun Sky!, Director Akikawa, 1035] | StaL2 f12% t+13,g+7,sp+5,hp-21 w[Etsuko Otonashi, 1014, 1051, 1056] | PowL2 f10% t+6,p+14,sp+5,hp-18 w[Light Hello, 1002, 1070, 1087] | GutL1 f15% s+1,p+2,g+8,sp+5,hp-20 w[1038, 1046, 1061] | WitL3 f2% s+4,w+16,sp+10,hp+10 w[Agnes Tachyon, Kitasan Black, Mihono Bourbon]
+  E Run in Tenno Sho (Autumn) (G1) => Competed as the number 1 favorite and won; Inari One placed 7th; Tamamo Cross placed 2nd
+  E After the Tenno Sho (Autumn): The
+Decisive Match => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; hint+1 Thunderbolt Step; bond Director Akikawa+4
+  E Dream Feast [opts:What happened?] => Mood went down
+  E Shrine Visit => Energy recovered by 10; Mood went up
+  E Praying at the Shrine! [opts:Why did you want to come to a shrine?|I'll pray with you.] => Recovered from Practice Poor
+  E Closer Together [opts:"Gratitude towards the fans, without whom I
+would not be running"...] => hint+1 Concentration
+T70 1419/581/934/440/488 hp54/104 mot4 sp2009 fans153172
+  C SpdL5 f0% s+25,p+20,sp+16,hp-25 w[Agnes Tachyon, Sweep Tosho, Seiun Sky, 1002, 1014] | StaL2 f0% t+16,g+9,sp+6,hp-21 w[Kitasan Black, 1046, 1061, 1070, 1087] | PowL2 f0% t+6,p+13,sp+5,hp-21 w[Etsuko Otonashi, 1022, 1035, 1038, 1063] | GutL1 f0% s+1,p+2,g+9,sp+5,hp-18 w[Light Hello, 1056] | WitL3 f0% s+2,w+12,sp+7,hp+10 w[Mihono Bourbon]
+T71 1453/581/964/440/488 hp29/104 mot4 sp2036 fans153172 -> 1453/581/964/440/488 hp39 sp2036
+  C SpdL5 f44% s+13,p+10,sp+7,hp-25 w[Agnes Tachyon, Etsuko Otonashi, 1038] | StaL2 f40% t+14,g+8,sp+5,hp-21 w[Mihono Bourbon, 1014, 1022, 1046] | PowL2 f41% t+5,p+12,sp+4,hp-21 w[1002, 1070] | GutL1 f31% s+2,p+3,g+13,sp+9,hp-18 w[Sweep Tosho, Seiun Sky, Light Hello, 1056, 1087] | WitL3 f6% s+1,w+11,sp+7,hp+5 w[Kitasan Black, 1063]
+  E Training: Turf (level 5) => Speed+34 to new heights; Power+30; Skill Pts+27; Dance+30; Vocals+30; Energy-25; bond Agnes Tachyon is maxed out; bond Sweep Tosho is maxed out; bond Seiun Sky is maxed out
+  E Shrine Visit => Energy recovered by 10; Mood went up
+T72 1458/591/974/450/498 hp39/104 mot5 sp2086 fans153172 -> 1458/591/980/450/504 hp39 sp2086
+  E Our Song => Speed+5 to new heights; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+50; Learned the song "Girls' Legend U"; The next concert is shaping up to be a special one
+  E Holiday Season [opts:Oguri?! What are you doing here?|What about your party?|Oguri...|How does tonight compare?|Let's take all our cherished memories out there
+with us!] => Festive Miracle leveled up
+  E Lessons => Learned Rap Intermediate Class; Power+6; Wit+6
+  E Before the Arima Kinen
+T73 1466/609/998/468/522 hp39/104 mot5 sp2267 fans211222 -> 1494/609/1030/468/522 hp24 sp2289
+  C SpdL5 f16% s+16,p+17,sp+9,hp-15 w[Kitasan Black, Light Hello, 1014, 1046, 1051] | StaL2 f19% t+19,g+11,sp+9,hp-21 w[Agnes Tachyon, Sweep Tosho, Mihono Bourbon] | PowL2 f20% t+6,p+13,sp+5,hp-21 w[1035, 1061] | GutL1 f22% s+1,p+3,g+11,sp+6,hp-20 w[Seiun Sky, Director Akikawa, 1002, 1056, 1087] | WitL3 f0% s+1,w+10,sp+6,hp+5 w[Etsuko Otonashi, 1022, 1038]
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; Super Creek placed 5th; Inari One placed 2nd; Tamamo Cross placed 3rd
+  E After the Arima Kinen: The Beast
+Awakens => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; hint+1 Winter Runner ○; bond Director Akikawa+4
+  E The Grand Concert Begins!
+  E Grand Concert Results
+  E Grand Finale => Speed+7 to new heights; Stamina+15; Power+15; Guts+15; Wit+15; Skill Pts+125; Gained 9000 fans; hint+1 I Wanna Win with You
+T77 1515/633/1054/496/575 hp34/104 mot5 sp2440 fans238492 -> 1521/645/1060/496/581 hp34 sp2440
+  C SpdL5 f33% s+23,p+22,sp+12,hp-25 w[Agnes Tachyon, Kitasan Black, 1022, 1056] | StaL2 f29% t+14,g+8,sp+5,hp-21 w[Director Akikawa, 1035, 1046, 1061, 1070] | PowL2 f30% t+8,p+17,sp+8,hp-21 w[Sweep Tosho!, Mihono Bourbon, 1014] | GutL1 f32% s+1,p+2,g+9,sp+5,hp-20 w[Etsuko Otonashi, 1051, 1087] | WitL3 f0% s+2,w+17,sp+11,hp+8 w[Seiun Sky, Light Hello, 1038, 1063]
+  E Training: Turf (level 5) => Speed+28 to new heights; Power+32; Skill Pts+22; Dance+30; Passion+30; Energy-15; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Composure+20; bond Light Hello is maxed out
+  E Before the URA Finale Qualifier [opts:We'll make it one for the history books!]
+  E Run in URA Finale Qualifier (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Qualifier [opts:We'll win it no problem!] => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+50
+  E Training: Study (level 3) => Speed+9 to new heights; Wit+29; Skill Pts+22; Visuals+16; Composure+16; Energy recovered by 10; bond Mihono Bourbon+7; bond Agnes Tachyon is maxed out
+  E Before the URA Finale Semifinal [opts:I believe she's going to win.]
+  E Run in URA Finale Semifinal (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Semifinal [opts:The finals.] => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+75
+  E Lessons => Learned the song "Getaway! Fallin' Love"; Guts Bonus+1; Learned Isolation Intermediate Class; Speed+3 to new heights; Wit+6; Learned Dancing and Singing Intermediate Class; Speed+3 to new heights; Power+6; Learned Audience Involvement Advanced Class; Stamina+12
+  E Training: Turf (level 5) => Failed training
+  E Get Well Soon! [opts:You need to rest up.|If you don't take care, it may come back to
+haunt you later.] => Mood went down; Speed-5
+T78 1537/662/1077/540/598 hp34/104 mot4 sp2605 fans285292 -> 1537/662/1077/540/598 hp34 sp37
+  E Before the URA Finale Finals [opts:I will!]
+  E Run in URA Finale Finals (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Finals => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+100
+  E Twinkle Monthly Special Issue [opts:I'm here!|You're right about that.|The right side?|I don't know what to say.] => Skill Pts+5
+  E Dawn Under the Waning Moon [opts:Light Hello, is that you?|You're starting to achieve great things.|Your ideal is getting away?] => Speed+13 to new heights; Guts+27; Skill Pts+40
+  E Let's Give a Big Wave [opts:You can open them now.|All these people have come here to see you.|This event is all for you!|Absolutely!|Of course!] => Speed+2 to new heights; Stamina+5; Power+5; Guts+5; Wit+5; Skill Pts+20

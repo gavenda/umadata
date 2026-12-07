@@ -26,3 +26,12 @@ rsync "${RSYNC_OPTS[@]}" \
   "$SRC/" "$DEST/"
 
 echo "Synced from $SRC"
+
+# Build token-optimized digests (raw turns/log/events are gitignored).
+if [[ "${1:-}" != "-n" && "${1:-}" != "--dry-run" ]]; then
+  for dir in "$DEST"/career_data/*/; do
+    [[ -d "$dir/turns" && -f "$dir/events.json" ]] || continue
+    python3 -I "$DEST/tools/digest.py" "$dir" > "$dir/digest.txt.tmp" && mv "$dir/digest.txt.tmp" "$dir/digest.txt"
+  done
+  echo "Digests written to career_data/*/digest.txt"
+fi

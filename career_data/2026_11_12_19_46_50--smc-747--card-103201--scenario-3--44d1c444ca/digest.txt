@@ -1,0 +1,412 @@
+# [Tach-nology] Agnes Tachyon | scenario 3 | stats s/t/p/g/w
+# deck: 1=[A Marvelous ☆ Plan] Marvelous Sunday LB4, 2=[Messing Around] Nice Nature LB4, 3=[Tracen Academy] Symboli Rudolf LB4, 4=[Run(my)way] Gold City LB0, 5=[The Will to Overtake] Satono Diamond LB2, 6=[From the Ground Up] Light Hello LB4
+# C rows: training L<level> f<fail%> gains w[partners] (! = hint partner)
+T0 (pre-existing, turn unknown)
+  E Prologue
+  E Spark of Inspiration => Speed cap+16; Speed+21; Stamina cap+25; Stamina+33; Power cap+4; Power+5; Wit cap+32; Wit+42; Dirt Aptitude went up; Mile Aptitude went up; Long Aptitude went up; hint+1 Victory Cheer!; hint+2 Snow Bright, Snow Flight
+T1 183/155/109/138/244 hp100/100 mot3 sp0 fans1 -> 183/155/109/138/244 hp100 sp120
+  C SpdL1 f0% s+9,p+4,sp+4,hp-19 | StaL1 f0% t+8,g+7,sp+4,hp-20 w[Gold City] | PowL1 f0% t+4,p+10,sp+4,hp-20 w[Nice Nature] | GutL1 f0% s+3,p+2,g+8,sp+4,hp-20 w[Marvelous Sunday, Symboli Rudolf] | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Introducing Agnes Tachyon! => Skill Pts+120
+  E Tazuna's Training Tips
+T2 186/155/111/146/244 hp80/100 mot3 sp124 fans1 -> 186/163/111/154/244 hp60 sp128
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 w[Symboli Rudolf] | StaL1 f0% t+8,g+8,sp+4,hp-20 w[Marvelous Sunday!, Satono Diamond] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[Nice Nature, Gold City] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Training: Slope (level 1) => Speed+3; Power+2; Guts+8; Skill Pts+4; Energy-20; bond Marvelous Sunday+7; bond Symboli Rudolf+7
+  E Training: Pool (level 1) => Stamina+8; Guts+8; Skill Pts+4; Energy-20; bond Marvelous Sunday+7; bond Satono Diamond+7
+  E A Hint for Growth => hint+3 Straightaway Adept; bond Marvelous Sunday+5
+  E Extra Training [opts:Humor her a little, will you?] => Energy-5; Stamina+5; bond Director Akikawa+5
+T3 186/168/111/154/244 hp55/100 mot3 sp128 fans1
+  C SpdL1 f0% s+12,p+5,sp+5,hp-19 w[Marvelous Sunday, Nice Nature] | StaL1 f0% t+9,g+9,sp+4,hp-20 w[Symboli Rudolf, Gold City, Satono Diamond] | PowL1 f0% t+4,p+9,sp+4,hp-20 | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Where No Spotlight Shines
+T4 186/179/111/165/246 hp45/100 mot3 sp132 fans1 -> 186/179/111/175/246 hp45 sp142
+  C SpdL1 f10% s+10,p+4,sp+4,hp-19 w[Marvelous Sunday] | StaL1 f8% t+8,g+8,sp+4,hp-20 w[Satono Diamond!] | PowL1 f10% t+4,p+9,sp+4,hp-20 w[Symboli Rudolf] | GutL1 f12% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+6,sp+5,hp+5 w[Gold City]
+  E Training: Pool (level 1) => Stamina+9; Guts+9; Skill Pts+4; Energy-20; bond Symboli Rudolf+7; bond Gold City+7; bond Satono Diamond+7
+  E Hope Bearer => Energy recovered by 10; Stamina+2; Guts+2; Wit+2; hint+2 All I've Got
+  E Karaoke Outing => Mood went up
+  E Bring Back the Grand Concert! => Guts+10; Skill Pts+10; New supporters joined!; Smart Falcon joined your cause!; Learned the song "Make Debut!"; Hype Level went up; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10; Light Hello will now appear in training; Director Akikawa will now appear in training
+T5 186/179/111/175/246 hp45/100 mot5 sp142 fans1
+  C SpdL1 f10% s+16,p+5,sp+5,hp-19 w[Marvelous Sunday, Symboli Rudolf] | StaL1 f8% t+11,g+11,sp+5,hp-20 w[Satono Diamond, 1046] | PowL1 f10% t+6,p+15,sp+6,hp-20 w[Nice Nature, Gold City] | GutL1 f12% s+2,p+2,g+9,sp+4,hp-20 | WitL1 f0% s+2,w+7,sp+6,hp+5
+  E From Training Partners to Supporters! => New supporters joined!; Marvelous Sunday joined your cause!; Nice Nature joined your cause!; Symboli Rudolf joined your cause!; Gold City joined your cause!; Satono Diamond joined your cause!
+  E Tutorial [opts:No, I think I'm okay.]
+T6 202/179/116/175/246 hp26/100 mot5 sp147 fans1 -> 202/179/116/175/246 hp16 sp177
+  C SpdL1 f49% s+11,p+4,sp+4,hp-19 | StaL1 f46% t+11,g+9,sp+5,hp-20 w[Gold City, 1046] | PowL1 f48% t+5,p+12,sp+5,hp-20 w[Satono Diamond] | GutL1 f36% s+3,p+2,g+10,sp+5,hp-18 w[Light Hello] | WitL1 f12% s+6,w+15,sp+9,hp+5 w[Marvelous Sunday, Nice Nature, Symboli Rudolf]
+  E Training: Turf (level 1) => Speed+16; Power+5; Skill Pts+5; Dance+13; Energy-19; bond Marvelous Sunday+7; bond Symboli Rudolf+7
+  E The Emperor's Encouragement [opts:I'm just feeling nervous, that's all...|We're training hard to prepare for the worst
+case scenario.] => Energy-10; Skill Pts+30; bond Symboli Rudolf+5
+  E Rest
+  E All Refreshed [opts:Looks like you rested well.] => Energy recovered by 50
+T7 202/179/116/175/246 hp66/100 mot5 sp177 fans1 -> 205/179/116/175/257 hp71 sp185
+  C SpdL1 f0% s+16,p+6,sp+6,hp-17 w[Symboli Rudolf, Light Hello] | StaL1 f0% t+9,g+7,sp+4,hp-20 | PowL1 f0% t+6,p+13,sp+6,hp-20 w[Nice Nature] | GutL1 f0% s+4,p+2,g+10,sp+5,hp-20 w[Gold City] | WitL1 f0% s+3,w+11,sp+8,hp+5 w[Marvelous Sunday, Satono Diamond, Director Akikawa, 1046]
+T8 205/179/116/175/257 hp71/100 mot5 sp187 fans1
+  C SpdL1 f0% s+17,p+5,sp+5,hp-19 w[Symboli Rudolf, Gold City] | StaL1 f0% t+9,g+7,sp+4,hp-20 | PowL1 f0% t+6,p+15,sp+6,hp-20 w[Marvelous Sunday, Nice Nature] | GutL1 f0% s+3,p+3,g+13,sp+6,hp-18 w[Satono Diamond, Light Hello] | WitL1 f0% s+3,w+7,sp+6,hp+5 w[Director Akikawa, 1046]
+  E Training: Study (level 1) => Speed+3; Wit+11; Skill Pts+8; Passion+9; Energy recovered by 5; bond Marvelous Sunday+7; bond Satono Diamond+7; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+T9 222/179/121/175/257 hp52/100 mot5 sp192 fans1 -> 227/189/124/187/257 hp59 sp198
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 | StaL1 f0% t+10,g+8,sp+5,hp-20 w[1046] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[Symboli Rudolf] | GutL1 f2% s+5,p+3,g+12,sp+6,hp-18 w[Gold City, Light Hello] | WitL1 f0% s+2,w+7,sp+6,hp+5
+  E Training: Turf (level 1) => Speed+17; Power+5; Skill Pts+5; Composure+13; Energy-19; bond Symboli Rudolf+7; bond Gold City+7
+  E Diamond Fixation [opts:(The "cursed ice cream"?)|What?!|Let's go test our luck!|Uh, let's stay on academy grounds!] => Energy recovered by 25; Stamina+10; bond Satono Diamond+5
+T10 240/189/124/200/257 hp59/100 mot5 sp198 fans1 -> 240/229/124/200/257 hp49 sp198
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 w[Director Akikawa] | StaL1 f0% t+13,g+11,sp+6,hp-20 w[Nice Nature, Gold City] | PowL1 f0% t+5,p+12,sp+5,hp-20 w[Satono Diamond] | GutL1 f0% s+2,p+2,g+9,sp+4,hp-20 | WitL1 f0% s+3,w+11,sp+8,hp+5 w[Marvelous Sunday!, Light Hello, 1046]
+  E Training: Slope (level 1) => Speed+5; Power+3; Guts+12; Skill Pts+6; Visuals+15; Energy-18; bond Gold City+7; bond Light Hello+4
+  E Light Hello, the Event Planner [opts:I didn't expect to see you here.] => Mood remains Great; Speed+13; Guts+13; bond Light Hello+10
+  E Only for You [opts:Satono Diamond?|You have time. But aren't you pushing yourself
+too hard?|Do you mean Kitasan Black?|Stay with her until lights out.] => Energy-10; Stamina+40; hint+2 Iron Will; bond Satono Diamond+5
+T11 243/229/124/200/268 hp54/100 mot5 sp206 fans1 -> 243/256/124/211/268 hp34 sp212
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 | StaL1 f0% t+12,g+11,sp+6,hp-20 w[Gold City, Satono Diamond!] | PowL1 f0% t+6,p+13,sp+6,hp-20 w[Nice Nature] | GutL1 f0% s+3,p+2,g+11,sp+5,hp-20 w[Marvelous Sunday, 1046] | WitL1 f0% s+4,w+7,sp+6,hp+5 w[Symboli Rudolf]
+  E Training: Study (level 1) => Speed+3; Wit+11; Skill Pts+8; Passion+11; Energy recovered by 5; bond Marvelous Sunday+7; bond Light Hello+4
+  E A Hint for Growth => hint+2 Straightaway Adept; bond Marvelous Sunday+5
+  E The Student Council President's
+Thoughtfulness [opts:Why towels?|It must be tough always looking out for the
+school.] => Stamina+15; bond Symboli Rudolf+5
+  E Training: Pool (level 1) => Stamina+12; Guts+11; Skill Pts+6; Passion+13; Energy-20; bond Gold City+7; bond Satono Diamond+7
+  E A Hint for Growth => hint+1 Medium Corners ○; bond Satono Diamond+5
+T12 243/256/124/211/268 hp34/100 mot5 sp212 fans1 -> 243/261/124/211/273 hp64 sp212
+  E Lessons => Learned Audience Involvement Basics; Stamina+5; Learned the song "Zero Is Where the Center Stands!"; Hype Level went up; Speed Bonus+1; Learned Relaxing Body Massage; Energy recovered by 30; Learned Composure Training Basics; Wit+5
+  E Before the Debut
+  E Run in Junior Make Debut => Competed as the number 1 favorite and won
+T15 267/283/136/235/276 hp33/100 mot5 sp269 fans1289 -> 272/283/141/235/276 hp33 sp269
+  C SpdL1 f32% s+17,p+6,sp+6,hp-19 w[Marvelous Sunday, Gold City, 1046] | StaL2 f31% t+10,g+7,sp+4,hp-21 w[Etsuko Otonashi] | PowL1 f32% t+6,p+13,sp+6,hp-20 w[Nice Nature] | GutL1 f24% s+3,p+3,g+13,sp+6,hp-18 w[Satono Diamond, Light Hello] | WitL1 f0% s+4,w+7,sp+6,hp+5 w[Symboli Rudolf, Director Akikawa]
+  E After the Debut: Beyond My
+Calculations => Speed+3; Guts+3; Wit+3; Skill Pts+39; bond Director Akikawa+4
+  E Report: Uncertain Promises => Power+5
+  E Training: Turf (level 1) => Speed+21; Power+7; Skill Pts+7; Visuals+15; Energy-19; bond Nice Nature+7; bond Gold City+7; bond Satono Diamond+7
+  E A Hint for Growth => hint+1 Studious; bond Satono Diamond+5
+  E A Quirky Correspondent? [opts:Excuse me, can I help you with something?|No, we were just wrapping up.|We'd love that.|I put a lot of thought into what my trainee's
+goals are and how I can help her reach them.|To help my trainee achieve her dreams!|Um...|(I don't remember saying that!)] => Etsuko Otonashi will now appear in training
+  E Training: Pool (level 1) => Stamina+22; Guts+21; Skill Pts+11; Dance+22; Passion+22; Energy-12; bond Nice Nature+7; bond Symboli Rudolf+7; bond Gold City+7; bond Satono Diamond+7; bond Light Hello+4
+  E Training Level Up => Stamina training leveled up
+  E At Tachyon's Pace [opts:What's this about?|Tachyon?!|Is everything okay?!|I'll prepare something right away!] => Speed+5; Power+5
+T16 272/283/141/235/276 hp63/100 mot5 sp269 fans1289
+  C SpdL1 f0% s+14,p+5,sp+5,hp-19 w[Symboli Rudolf] | StaL2 f0% t+16,g+14,sp+7,hp-13 w[Satono Diamond, Light Hello] | PowL1 f0% t+4,p+10,sp+4,hp-20 | GutL1 f0% s+3,p+3,g+11,sp+6,hp-20 w[Nice Nature, Etsuko Otonashi] | WitL1 f0% s+5,w+11,sp+8,hp+5 w[Marvelous Sunday, Gold City, 1046]
+  E Rest
+  E Sleep Deprived [opts:You look sleepy.] => Energy recovered by 30; Afflicted with Night Owl
+T17 278/283/141/235/287 hp68/100 mot5 sp277 fans1289 -> 283/283/141/235/300 hp88 sp285
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 | StaL2 f0% t+10,g+7,sp+4,hp-21 w[Director Akikawa] | PowL1 f0% t+6,p+14,sp+6,hp-20 w[Marvelous Sunday, Symboli Rudolf, 1046] | GutL1 f0% s+4,p+2,g+10,sp+5,hp-20 w[Gold City, Etsuko Otonashi] | WitL1 f0% s+4,w+12,sp+8,hp+5 w[Nice Nature, Light Hello]
+  E Training: Study (level 1) => Speed+6; Wit+11; Skill Pts+8; Composure+11; Energy recovered by 5; bond Marvelous Sunday+7; bond Gold City+7
+  E Tracen Idol [opts:What's going on here?|Hold up, I'm not—|Sing a soothing lullaby.] => Energy recovered by 15
+  E Lessons => Learned the song "Believe in Miracles!"; Hype Level went up; Hype Level is maxed out; Wit Bonus+1
+T18 283/283/141/239/300 hp88/100 mot5 sp289 fans1289 -> 288/283/141/239/316 hp93 sp297
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 | StaL2 f0% t+12,g+9,sp+5,hp-21 w[Gold City, 1046] | PowL1 f0% t+5,p+12,sp+5,hp-18 w[Light Hello] | GutL1 f0% s+5,p+2,g+13,sp+5,hp-20 w[Symboli Rudolf, Satono Diamond] | WitL2 f0% s+4,w+15,sp+8,hp+5 w[Marvelous Sunday, Nice Nature!, Etsuko Otonashi]
+  E Training: Study (level 1) => Speed+5; Wit+13; Skill Pts+8; Passion+9; Energy recovered by 5; bond Nice Nature+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Composure+20; bond Light Hello+7
+  E Training Level Up => Wit training leveled up
+T19 288/283/141/239/324 hp93/100 mot5 sp302 fans1289 -> 288/283/141/239/324 hp100 sp307
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 | StaL2 f0% t+16,g+14,sp+7,hp-21 w[Marvelous Sunday, Satono Diamond!] | PowL1 f0% t+6,p+15,sp+6,hp-20 w[Nice Nature, Gold City] | GutL1 f0% s+3,p+2,g+9,sp+5,hp-20 w[1046] | WitL2 f0% s+5,w+10,sp+7,hp+5 w[Symboli Rudolf, Light Hello]
+  E Training: Study (level 2) => Speed+5; Wit+16; Skill Pts+8; Composure+9; Energy recovered by 5; bond Marvelous Sunday+7; bond Nice Nature+7; bond Etsuko Otonashi+2
+  E A Hint for Growth => Wit+6; Skill Pts+5; bond Nice Nature+5
+  E Reporter's Appraisal => Wit+2; bond Etsuko Otonashi+7
+  E Not an Order
+  E Hamburger Helper! [opts:We'll pass.] => Energy recovered by 7; Skill Pts+5
+T20 294/283/141/239/335 hp100/100 mot5 sp314 fans1289
+  C SpdL1 f0% s+16,p+5,sp+5,hp-19 w[Symboli Rudolf, Satono Diamond, Director Akikawa] | StaL2 f0% t+12,g+9,sp+5,hp-21 w[Marvelous Sunday] | PowL1 f0% t+4,p+10,sp+4,hp-20 | GutL1 f0% s+3,p+3,g+12,sp+6,hp-20 w[Nice Nature, Etsuko Otonashi, 1046] | WitL2 f0% s+5,w+10,sp+7,hp+5 w[Gold City, Light Hello]
+  E Training: Study (level 2) => Speed+6; Wit+11; Skill Pts+7; Composure+11; Energy is full; bond Symboli Rudolf+7; bond Light Hello+4
+T21 300/283/141/239/346 hp100/100 mot5 sp321 fans1289 -> 309/283/141/239/367 hp100 sp332
+  C SpdL1 f0% s+11,p+4,sp+4,hp-19 w[Director Akikawa] | StaL2 f0% t+10,g+7,sp+4,hp-21 | PowL1 f0% t+5,p+13,sp+5,hp-18 w[Light Hello, 1046] | GutL1 f0% s+5,p+3,g+13,sp+6,hp-20 w[Gold City, Satono Diamond] | WitL2 f0% s+8,w+20,sp+11,hp+9 w[Marvelous Sunday, Nice Nature, Symboli Rudolf]
+  E Training: Study (level 2) => Speed+6; Wit+11; Skill Pts+7; Vocals+11; Energy is full; bond Gold City+7; bond Light Hello+4
+  E Pride => Energy is full; Mood remains Great; hint+1 Go with the Flow; bond Gold City+5
+T22 309/283/141/239/367 hp100/100 mot5 sp332 fans1289 -> 326/283/146/239/367 hp81 sp337
+  C SpdL1 f0% s+16,p+5,sp+5,hp-19 w[Symboli Rudolf, Satono Diamond!, Director Akikawa] | StaL2 f0% t+14,g+10,sp+6,hp-21 w[Marvelous Sunday, Gold City, Etsuko Otonashi] | PowL1 f0% t+5,p+12,sp+5,hp-18 w[Light Hello] | GutL1 f0% s+3,p+3,g+12,sp+6,hp-20 w[Nice Nature, 1046] | WitL3 f0% s+2,w+9,sp+6,hp+5
+  E Training: Study (level 2) => Speed+9; Wit+21; Skill Pts+11; Passion+10; Composure+10; Energy is full; bond Marvelous Sunday+7; bond Nice Nature+7; bond Symboli Rudolf+7
+  E Training Level Up => Wit training leveled up
+  E Chasing Their Backs [opts:Out shopping with your little sister?|You're still young yourself.|I'm pumped now too!|You betcha!] => bond Nice Nature+20
+  E Training: Turf (level 1) => Speed+17; Power+5; Skill Pts+5; Dance+13; Energy-19; bond Symboli Rudolf+7; bond Director Akikawa+2; bond Satono Diamond is maxed out
+  E A Hint for Growth => hint+1 Medium Corners ○; bond Satono Diamond is maxed out
+T23 326/283/146/239/367 hp81/100 mot5 sp339 fans1289
+  C SpdL2 f0% s+12,p+4,sp+4,hp-20 w[Etsuko Otonashi] | StaL2 f0% t+10,g+7,sp+4,hp-21 | PowL1 f0% t+5,p+12,sp+5,hp-18 w[Light Hello] | GutL1 f0% s+3,p+2,g+11,sp+5,hp-20 w[Marvelous Sunday, 1046] | WitL3 f0% s+8,w+13,sp+8,hp+8 w[Symboli Rudolf, Gold City]
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+  E Training Level Up => Speed training leveled up
+T24 335/283/146/239/381 hp89/100 mot5 sp347 fans1289 -> 412/298/163/263/401 hp88 sp509
+  C SpdL2 f0% s+25,p+7,sp+7,hp-12 w[Symboli Rudolf, Gold City, Light Hello] | StaL2 f0% t+10,g+7,sp+4,hp-21 | PowL1 f0% t+5,p+12,sp+5,hp-20 w[Satono Diamond] | GutL1 f0% s+3,p+2,g+9,sp+5,hp-20 w[1046] | WitL3 f0% s+5,w+24,sp+12,hp+12 w[Marvelous Sunday, Nice Nature, Director Akikawa]
+  E Training: Study (level 3) => Speed+9; Wit+14; Skill Pts+8; Visuals+10; Composure+10; Energy recovered by 8; bond Symboli Rudolf+7; bond Gold City+7
+  E Embrace Those Emotions! [opts:Huh?|I'd be glad to!|Our seats were quite far back though...|That was really informative.|I'd like that!] => Energy recovered by 11; Mood remains Great; Speed+9; Guts+9; bond Light Hello+5; Unlocked recreation with Light Hello
+  E Training: Turf (level 2) => Speed+26; Power+7; Skill Pts+7; Dance+18; Vocals+18; Energy-12; bond Symboli Rudolf+7; bond Gold City+7; bond Light Hello+4
+  E The First Concert Begins!
+  E Lessons => Learned Composure Training Basics; Wit+5; Learned Dance Step Basics; Speed+5; Learned Composure Training Basics; Wit+5; Learned the song "Go This Way"; Hype Level is maxed out; Power Bonus+1; Learned Audience Involvement Basics; Stamina+5; Learned Watch an Up-and-Coming Idol's Concert; Skill Pts+5; Learned Dance Step Basics; Speed+5; Learned Makeup Basics; Guts+5; Learned the song "Full Speed Ahead! Umadol Power☆"; Hype Level is maxed out; Speed+22
+  E 1st Concert Results
+  E The First Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+150; Gained 1000 fans; Dance+5; Vocals+5; Passion+5; Visuals+5; Composure+5
+T25 412/298/163/263/411 hp78/100 mot4 sp519 fans2289 -> 425/298/163/263/411 hp98 sp519
+  C SpdL2 f0% s+19,p+6,sp+6,hp-20 w[Gold City, Satono Diamond, 1058] | StaL2 f0% t+11,g+8,sp+4,hp-21 w[Symboli Rudolf, Etsuko Otonashi, 1002] | PowL1 f0% t+4,p+9,sp+4,hp-20 | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[1015] | WitL3 f0% s+3,w+14,sp+7,hp+9 w[Marvelous Sunday, Director Akikawa, 1046, 1048]
+  E After the First Concert => Wit+10; Skill Pts+10; New supporters joined!; Agnes Tachyon joined your cause!; Silence Suzuka joined your cause!
+  E New Supporters! => New supporters joined!; Meisho Doto joined your cause!; T.M. Opera O joined your cause!; Tosen Jordan joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Night Owl [opts:Hear back? About what?] => Energy-10; Mood went down
+  E New Year's Resolutions [opts:(I'm sure entering races will help her improve
+even more!)|It's our goal for this year.|(I really want to respect her position, but at the
+same time...)|(I have to convince her!)|But races are also the perfect place for data
+collection!|You will?!|(She's actually expressing interest in something
+besides research!)|Let's celebrate with some mochi!|Just this once won't hurt!] => Energy recovered by 20
+  E Bonding with Light Hello: Letting Loose [opts:Someone's in high spirits.|And you had a little too much to drink?|...What?|I think we should head home...|...Just one song.] => Mood went up; Speed+13; hint+1 Front Runner Savvy ○; hint+1 Pace Chaser Savvy ○; bond Light Hello+5
+  E Concert Fever
+T27 453/298/171/263/427 hp87/100 mot5 sp534 fans2289 -> 453/298/171/263/427 hp77 sp534
+  C SpdL2 f0% s+13,p+5,sp+5,hp-20 w[Director Akikawa, 1046] | StaL2 f0% t+16,g+14,sp+7,hp-21 w[Gold City, Satono Diamond] | PowL1 f0% t+6,p+15,sp+6,hp-20 w[Nice Nature, Etsuko Otonashi, 1002, 1015, 1058] | GutL1 f0% s+3,p+2,g+9,sp+5,hp-20 w[1048] | WitL3 f0% s+7,w+18,sp+10,hp+12 w[Marvelous Sunday, Symboli Rudolf]
+  E Training: Turf (level 2) => Speed+24; Power+8; Skill Pts+7; Dance+16; Visuals+16; Energy-20; bond Gold City+5; bond Satono Diamond is maxed out
+  E Training: Study (level 3) => Speed+4; Wit+16; Skill Pts+8; Passion+8; Composure+8; Energy recovered by 9; bond Marvelous Sunday+7
+  E Night Owl [opts:Hear back? About what?] => Energy-10
+  E Expression of Conviction [opts:Something like the power of dreams?|How about you, Tachyon?|Your dedication to research?|I'll support you however I can!] => Stamina+20
+T28 461/318/171/263/447 hp89/100 mot5 sp545 fans2289
+  C SpdL2 f0% s+15,p+5,sp+5,hp-20 w[Director Akikawa, 1015, 1046, 1048, 1058] | StaL2 f0% t+18,g+16,sp+8,hp-13 w[Gold City!, Satono Diamond, Light Hello] | PowL1 f0% t+6,p+14,sp+6,hp-20 w[Nice Nature, Symboli Rudolf, Etsuko Otonashi] | GutL1 f0% s+2,p+2,g+9,sp+4,hp-20 | WitL3 f0% s+4,w+15,sp+8,hp+9 w[Marvelous Sunday, 1002]
+  E Training: Study (level 3) => Speed+8; Wit+20; Skill Pts+11; Passion+10; Composure+10; Energy recovered by 12; bond Marvelous Sunday+2; bond Symboli Rudolf is maxed out
+T29 461/337/171/284/472 hp51/100 mot5 sp557 fans2289 -> 461/342/187/284/480 hp51 sp557
+  E Training: Pool (level 2) => Stamina+19; Guts+17; Skill Pts+8; Passion+18; Vocals+18; Energy-13; bond Light Hello+4; bond Gold City is maxed out; bond Satono Diamond is maxed out
+  E A Hint for Growth => hint+3 Sapporo Racecourse ○; bond Gold City is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Dance+20; bond Light Hello+7
+  E Night Owl [opts:Hear back? About what?] => Energy-10
+  E Energetic Brain Cells [opts:You have to take the quizzes too!|Like your research?|Does your body feel any different?] => Energy-15; Wit+25
+  E Lessons => Learned Audience Involvement Basics; Stamina+5; Learned Vocal Training Intermediate Class; Power+8; Learned the song "Hey, Guess What!"; Hype Level went up; Guts Bonus+2; Learned Composure Training Intermediate Class; Wit+8; Learned Vocal Training Intermediate Class; Power+8
+  E Before the Yayoi Sho
+T30 464/345/190/287/480 hp51/100 mot5 sp603 fans12229 -> 464/345/190/287/480 hp41 sp603
+  C SpdL2 f2% s+17,p+6,sp+6,hp-20 w[Nice Nature, 1058] | StaL2 f1% t+11,g+8,sp+5,hp-21 w[1002, 1046] | PowL1 f1% t+5,p+12,sp+5,hp-20 w[Marvelous Sunday] | GutL1 f3% s+5,p+3,g+14,sp+6,hp-20 w[Gold City!, Satono Diamond, Director Akikawa, 1015] | WitL3 f0% s+3,w+10,sp+6,hp+5 w[Etsuko Otonashi, 1048]
+  E Run in Yayoi Sho (G2) => Competed as the number 1 favorite and won; Manhattan Cafe placed 13th
+  E After the Yayoi Sho: Time is Money => Speed+3; Stamina+3; Power+3; Guts+3; Skill Pts+46; bond Director Akikawa+4
+  E Night Owl [opts:Hear back? About what?] => Energy-10
+T31 464/345/190/287/480 hp81/104 mot5 sp603 fans12229
+  E Go for recreation with Light Hello
+  E Repose in the Lunar Mare [opts:How about we get something to eat first?|You shouldn't push yourself.|Was that your go-to pick?|Sound like those desserts were really popular.|Is something wrong?|You should eat first!|Let's hang out again when you're free.|I also find it hard to take breaks.] => Max Energy increased by 4; Energy recovered by 40; Mood remains Great; bond Light Hello+4
+  E Whose Wish?
+  E Inspiration
+T32 486/383/194/299/526 hp81/104 mot5 sp662 fans32867
+  C SpdL2 f0% s+19,p+6,sp+6,hp-20 w[Gold City!, Director Akikawa, 1015] | StaL2 f0% t+18,g+15,sp+8,hp-21 w[Nice Nature, Satono Diamond] | PowL1 f0% t+5,p+12,sp+5,hp-18 w[Light Hello] | GutL1 f0% s+3,p+2,g+10,sp+5,hp-20 w[1002, 1046] | WitL3 f0% s+4,w+16,sp+9,hp+9 w[Marvelous Sunday!, 1048, 1058]
+  E Spark of Inspiration => Speed cap+11; Speed+19; Stamina cap+8; Stamina+35; Power cap+1; Power+1; Guts cap+4; Guts+9; Wit cap+10; Wit+38; hint+2 Snow Bright, Snow Flight; hint+1 Victory Cheer!; hint+2 Moving Past, and Beyond; hint+2 Victoria por plancha ☆; hint+1 Festive Miracle; hint+1 Glittering Star; hint+5 Nimble Navigator; hint+2 Pace Chaser Corners ○; hint+1 Tokyo Racecourse ○; hint+1 Non-Standard Distance ○
+  E Inspiration
+  E Before the Satsuki Sho
+  E Run in Satsuki Sho (G1) => Competed as the number 1 favorite and won
+  E After the Satsuki Sho: Dark Clouds => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; hint+1 Murmur; bond Director Akikawa+4
+  E Report: A Clear Gaze => Wit+5
+T33 507/383/201/304/531 hp61/104 mot5 sp670 fans32867 -> 507/383/209/304/539 hp61 sp670
+  C SpdL2 f0% s+15,p+5,sp+5,hp-20 w[Symboli Rudolf] | StaL2 f0% t+16,g+14,sp+7,hp-21 w[Satono Diamond, 1015, 1046, 1048] | PowL1 f0% t+7,p+16,sp+7,hp-18 w[Nice Nature, Light Hello, 1002] | GutL1 f0% s+2,p+2,g+9,sp+4,hp-20 w[Director Akikawa] | WitL3 f0% s+3,w+10,sp+6,hp+5 w[Etsuko Otonashi, 1058]
+  E Training: Turf (level 2) => Speed+21; Power+7; Skill Pts+6; Dance+14; Visuals+14; Energy-20; bond Director Akikawa+2; bond Gold City is maxed out
+  E A Hint for Growth => hint+2 Sapporo Racecourse ○; bond Gold City is maxed out
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+  E Marvelous World Plan ☆ => Guts+5; Wit+5
+  E Lessons => Learned the song "Run for Our Dream!"; Hype Level went up; Skill Pts Bonus+2; Learned Composure Training Intermediate Class; Wit+8; Learned Vocal Training Intermediate Class; Power+8
+T36 534/413/214/324/573 hp69/104 mot5 sp773 fans69683 -> 555/439/232/338/603 hp77 sp913
+  C SpdL2 f0% s+20,p+6,sp+6,hp-20 w[Gold City, 1002, 1048] | StaL2 f0% t+18,g+16,sp+8,hp-13 w[Symboli Rudolf, Satono Diamond, Light Hello, 1046] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[Etsuko Otonashi, 1015, 1058] | GutL1 f0% s+3,p+2,g+10,sp+5,hp-20 w[Marvelous Sunday] | WitL4 f0% s+6,w+18,sp+9,hp+8 w[Nice Nature, Director Akikawa]
+  E Training: Pool (level 2) => Stamina+17; Guts+17; Skill Pts+9; Passion+18; Vocals+18; Energy-21; bond Satono Diamond is maxed out
+  E Struggle => Energy recovered by 20; Speed+10; Stamina+10; bond Gold City is maxed out
+  E Before the Japanese Derby
+  E Run in Japanese Derby (G1) => Competed as the number 1 favorite and won
+  E After the Japanese Derby: Unexpected
+Uncertainty => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; bond Director Akikawa+4
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+  E Report: Will => Wit+5
+  E Training: Study (level 3) => Speed+8; Wit+21; Skill Pts+13; Visuals+14; Composure+14; Energy recovered by 9; bond Marvelous Sunday is maxed out; bond Gold City is maxed out; bond Light Hello is maxed out
+  E A Hint for Growth => Speed+6; Power+2; bond Gold City is maxed out
+  E Training Level Up => Wit training leveled up
+  E Report: Change of Course => Wit+5
+  E Lessons => Learned the song "Run n' Run!"; Hype Level went up; Hype Level is maxed out; Skill Pts+22; Learned Jazz Dance Basics; Speed+4; Guts+4; Learned Audience Involvement Intermediate Class; Stamina+8; Learned Audience Involvement Intermediate Class; Stamina+8; Learned Vocal Training Intermediate Class; Power+8
+  E Training: Study (level 4) => Speed+7; Wit+20; Skill Pts+12; Vocals+9; Composure+9; Energy recovered by 8; bond Nice Nature+7; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+3; bond Director Akikawa+5
+  E The Second Concert Begins!
+  E 2nd Concert Results
+  E The Second Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+125; Gained 2000 fans; Dance+5; Vocals+5; Passion+5; Visuals+5; Composure+5
+T37 555/439/232/338/603 hp77/104 mot5 sp913 fans71683
+  C SpeedL5 f0% s+25,p+10,sp+7,hp-25 w[Marvelous Sunday, Satono Diamond, 1002, 1026, 1046] | StaminaL5 f0% t+16,g+12,sp+5,hp-23 w[Light Hello] | PowerL5 f0% t+9,p+21,sp+6,hp-26 w[Symboli Rudolf, Gold City, 1015, 1058] | GutsL5 f0% s+5,p+4,g+19,sp+6,hp-26 w[Nice Nature, 1048] | WitL5 f0% hp+5,s+6,w+13,sp+6 w[1005, 1053]
+  E Movements of the Heart => New supporters joined!; Mihono Bourbon joined your cause!
+  E New Supporters! => New supporters joined!; Bamboo Memory joined your cause!; Fuji Kiseki joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 2) Begins!
+T39 583/439/232/338/654 hp93/104 mot5 sp940 fans71683
+  C SpeedL5 f0% s+23,p+9,sp+6,hp-25 w[Nice Nature, 1026, 1053] | StaminaL5 f0% t+16,g+12,sp+5,hp-26 w[1005, 1015, 1058] | PowerL5 f0% t+9,p+20,sp+6,hp-23 w[Gold City!, Light Hello] | GutsL5 f0% s+4,p+3,g+15,sp+5,hp-26 w[1002] | WitL5 f0% hp+12,s+14,w+26,sp+12 w[Marvelous Sunday, Symboli Rudolf, Satono Diamond, 1046]
+  E Training: SeaTraining5 (level 5) => Speed+7; Wit+14; Skill Pts+8; Composure+13; Energy recovered by 5
+T40 597/439/242/338/679 hp95/104 mot4 sp953 fans71683
+  C SpeedL5 f0% s+18,p+7,sp+5,hp-25 w[Satono Diamond, 1058] | StaminaL5 f0% t+15,g+11,sp+5,hp-26 w[Gold City, 1005] | PowerL5 f0% t+8,p+18,sp+5,hp-23 w[Light Hello, 1015, 1026] | GutsL5 f0% s+6,p+3,g+15,sp+5,hp-26 w[Symboli Rudolf, 1046, 1053] | WitL5 f0% hp+5,s+5,w+12,sp+6 w[1002, 1048]
+  E Training: SeaTraining5 (level 5) => Speed+21; Wit+37; Skill Pts+19; Passion+22; Visuals+22; Energy recovered by 11; bond Nice Nature+3; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out; bond Light Hello is maxed out
+  E Night Owl => Energy-10; Mood went down
+  E Training: SeaTraining5 (level 5) => Speed+14; Wit+25; Skill Pts+13; Dance+17; Composure+17; Energy recovered by 12; bond Marvelous Sunday is maxed out; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out
+  E At Summer Camp (Year 2) [opts:(Why... me?!)|...!|You need to go through the academy first if you
+want to have an interview.|As I just said, you will have to make a formal
+application in order to conduct an interview...|(Tachyon!)|Why did you withdraw from the race?|I'm worried about you.|(There's so much I'm in the dark about...)|(I believe in her.)|More experiments?!|Strength training, please.|Wait, <i>you're</i> the one doing it?!] => Power+10
+T41 607/462/266/343/679 hp82/104 mot4 sp960 fans71683
+  C SpdL2 f0% s+17,p+5,sp+5,hp-20 w[Gold City, 1026] | StaL2 f0% t+14,g+12,sp+6,hp-21 w[Satono Diamond, 1002, 1015, 1058] | PowL1 f0% t+4,p+11,sp+4,hp-20 w[Symboli Rudolf, 1005] | GutL1 f0% s+3,p+2,g+11,sp+5,hp-18 w[Light Hello, 1046, 1048, 1053] | WitL4 f0% s+7,w+23,sp+10,hp+12 w[Marvelous Sunday, Nice Nature]
+  E Training: SeaTraining3 (level 5) => Stamina+8; Power+19; Skill Pts+7; Vocals+23; Energy-23; bond Light Hello is maxed out
+  E Summer Camp (Year 2) Ends [opts:(What is this Plan A she keeps talking about?)] => Stamina+5; Power+5; Guts+5
+  E One Step => Energy recovered by 10; Speed+10; Stamina+10; hint+2 Keen Eye; bond Gold City is maxed out
+T42 616/462/266/358/720 hp94/104 mot4 sp973 fans71683 -> 616/468/281/358/720 hp76 sp981
+  C SpdL2 f0% s+11,p+4,sp+4,hp-20 | StaL2 f0% t+10,g+7,sp+4,hp-21 w[1005, 1048] | PowL1 f0% t+6,p+14,sp+6,hp-18 w[Satono Diamond, Light Hello, 1015, 1026, 1058] | GutL1 f0% s+4,p+2,g+9,sp+5,hp-20 w[Marvelous Sunday, Symboli Rudolf] | WitL4 f0% s+4,w+10,sp+6,hp+5 w[Etsuko Otonashi, 1002, 1053]
+  E Training: Study (level 4) => Speed+9; Wit+26; Skill Pts+13; Passion+11; Composure+11; Energy recovered by 12; bond Marvelous Sunday is maxed out; bond Nice Nature is maxed out
+  E Marvelously Marvelous ☆ => Guts+15; Wit+15
+  E Training: Dirt (level 1) => Stamina+6; Power+15; Skill Pts+8; Vocals+22; Energy-18; bond Satono Diamond is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Dance+20; bond Light Hello is maxed out
+T43 616/468/281/362/720 hp76/104 mot4 sp985 fans71683 -> 638/468/289/362/720 hp56 sp994
+  C SpdL2 f0% s+19,p+6,sp+6,hp-20 w[Gold City, 1002, 1015, 1026] | StaL2 f0% t+14,g+12,sp+6,hp-21 w[Marvelous Sunday, Satono Diamond, Director Akikawa] | PowL1 f0% t+6,p+13,sp+6,hp-18 w[Nice Nature, Light Hello] | GutL1 f0% s+3,p+2,g+9,sp+5,hp-20 w[1005, 1046, 1048] | WitL4 f0% s+7,w+13,sp+7,hp+8 w[Symboli Rudolf, Etsuko Otonashi, 1053, 1058]
+  E How to Get Across to You
+T44 638/468/289/362/720 hp76/104 mot4 sp994 fans71683 -> 650/468/297/362/720 hp104 sp998
+  E Training: Turf (level 2) => Speed+22; Power+8; Skill Pts+9; Dance+18; Visuals+18; Energy-20; bond Gold City is maxed out
+  E Training Level Up => Speed training leveled up
+  E Lessons => Learned the song "Our Blue Bird Days"; Hype Level went up; Speed Bonus+2; Learned Facial-Slimming Massage; Energy recovered by 20; Learned the song "Hoppity Sunny Days♪"; Hype Level went up; Stamina Bonus+2; Learned Vocal Training Intermediate Class; Power+8; Learned Relaxing Body Massage; Energy recovered by 28; Learned the song "Grow Up and Shine!"; Hype Level went up; Hype Level is maxed out; Skill Pts Bonus+3; Learned Formation Basics; Speed+4; Skill Pts+4; Learned Dance Step Intermediate Class; Speed+8
+  E Before the Kikuka Sho
+  E Run in Kikuka Sho (G1) => Competed as the number 1 favorite and won; Manhattan Cafe placed 3rd
+T45 656/474/308/368/726 hp104/104 mot4 sp1070 fans95259
+  C SpdL3 f0% s+18,p+6,sp+6,hp-21 w[Nice Nature, Director Akikawa, 1005, 1046, 1048] | StaL2 f0% t+9,g+7,sp+4,hp-21 | PowL1 f0% t+6,p+13,sp+6,hp-18 w[Marvelous Sunday, Light Hello, 1002, 1053] | GutL1 f0% s+2,p+2,g+9,sp+4,hp-20 w[1026, 1058] | WitL4 f0% s+6,w+12,sp+7,hp+5 w[Gold City, Satono Diamond, 1015]
+  E After the Kikuka Sho: Setting Sail => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; bond Director Akikawa+4
+  E Report: Confession => Power+5
+  E The Triple Crown Champion That Was [opts:...Most importantly?|I will continue to believe in Tachyon!|(The most important thing?)|...?!] => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+13; hint+2 Tactical Tweak
+T46 656/474/333/368/726 hp104/104 mot3 sp1070 fans95259
+  C SpdL3 f0% s+15,p+5,sp+5,hp-18 w[Marvelous Sunday!, Light Hello, 1002] | StaL2 f0% t+9,g+7,sp+4,hp-21 w[1015, 1048] | PowL1 f0% t+4,p+10,sp+4,hp-20 w[1005, 1026, 1046, 1058] | GutL1 f0% s+4,p+2,g+10,sp+5,hp-20 w[Nice Nature, Gold City] | WitL4 f0% s+6,w+11,sp+6,hp+8 w[Symboli Rudolf, Director Akikawa, 1053]
+  E Infirmary
+  E At the Infirmary [opts:Get some rest.] => Energy is full; Recovered from Night Owl
+  E Midnight Pool [opts:Why at this hour?|You help too, Tachyon.] => Mood went down; Power+25
+T47 674/474/339/368/726 hp86/104 mot3 sp1080 fans95259 -> 684/474/339/368/766 hp94 sp1094
+  C SpdL3 f0% s+12,p+4,sp+4,hp-21 | StaL2 f0% t+13,g+11,sp+5,hp-21 w[Gold City, Satono Diamond, Etsuko Otonashi, 1005, 1046] | PowL1 f0% t+4,p+9,sp+4,hp-20 w[Director Akikawa, 1026, 1048] | GutL1 f0% s+4,p+2,g+8,sp+4,hp-20 w[Marvelous Sunday, Symboli Rudolf, 1015] | WitL4 f0% s+6,w+17,sp+8,hp+8 w[Nice Nature, Light Hello, 1058]
+  E Training: Turf (level 3) => Speed+18; Power+6; Skill Pts+10; Dance+20; Energy-18; bond Marvelous Sunday is maxed out; bond Light Hello is maxed out
+  E A Hint for Growth => hint+3 Tail Held High; bond Marvelous Sunday is maxed out
+  E Tachyon the Spoiled Child [opts:Hold on just a—|(I'd best leave her be...)] => Wit+20
+T48 684/474/339/372/771 hp104/104 mot3 sp1098 fans95259 -> 717/484/356/382/781 hp83 sp1212
+  C SpdL3 f0% s+18,p+5,sp+5,hp-21 w[Marvelous Sunday, Gold City, Director Akikawa, 1002] | StaL2 f0% t+11,g+8,sp+5,hp-21 w[Nice Nature, 1015] | PowL1 f0% t+4,p+9,sp+4,hp-20 w[Etsuko Otonashi, 1058] | GutL1 f0% s+2,p+2,g+9,sp+4,hp-18 w[Light Hello, 1026] | WitL4 f0% s+6,w+12,sp+6,hp+8 w[Symboli Rudolf, Satono Diamond, 1046, 1048]
+  E Training: Study (level 4) => Speed+10; Wit+20; Skill Pts+14; Dance+15; Visuals+15; Energy recovered by 8; bond Nice Nature is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Composure+20; bond Light Hello is maxed out
+  E Wind at My Back [opts:You two sure are working hard.|"Go Nature" party?|You've got some great friends.] => Energy recovered by 10; Wit+5; hint+3 Long Shot ○; bond Nice Nature is maxed out
+  E Training: Turf (level 3) => Speed+23; Power+7; Skill Pts+11; Dance+18; Passion+18; Energy-21; bond Director Akikawa+2; bond Marvelous Sunday is maxed out; bond Gold City is maxed out
+  E Director's Appraisal => Skill Pts+3; bond Director Akikawa+5
+  E The Third Concert Begins!
+  E 3rd Concert Results
+  E The Third Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+100; Gained 5500 fans; Dance+5; Vocals+5; Passion+5; Visuals+5; Composure+5
+T49 717/484/356/382/781 hp104/104 mot3 sp1212 fans100759 -> 723/502/356/404/781 hp104 sp1212
+  C SpdL3 f0% s+16,p+5,sp+5,hp-18 w[Light Hello, 1005, 1015, 1026, 1028] | StaL2 f0% t+10,g+7,sp+4,hp-21 w[Symboli Rudolf, 1046, 1065] | PowL1 f0% t+4,p+9,sp+4,hp-20 w[Marvelous Sunday!, Etsuko Otonashi, 1053] | GutL1 f0% s+4,p+2,g+9,sp+4,hp-20 w[Gold City, 1048, 1058] | WitL4 f0% s+5,w+15,sp+7,hp+8 w[Nice Nature, Satono Diamond]
+  E New Supporters! => New supporters joined!; Tanino Gimlet joined your cause!; Daitaku Helios joined your cause!; Hishi Akebono joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E New Year's Shrine Visit [opts:(Maybe this way I can help her in surpassing her
+limits!)|(She won't refuse, will she?)|You've changed.|Yeah... It was rough.|You have experiments to do?|What?!|Today's a holiday, we should take it easy.|A hammock?] => Energy recovered by 21
+  E Lessons => Learned the song "Seven Colors Scenery"; Hype Level went up; Power Bonus+2; Learned Audience Involvement Advanced Class; Stamina+12; Learned the song "Sky-Blue Spring"; Hype Level went up; Guts+22; Learned Expression Intermediate Class; Speed+6; Stamina+6
+T50 752/512/374/414/791 hp104/104 mot5 sp1222 fans100759 -> 752/512/394/414/791 hp104 sp1222
+  C SpdL3 f0% s+21,p+7,sp+7,hp-21 w[Nice Nature, 1005, 1026, 1028, 1065] | StaL2 f0% t+11,g+8,sp+5,hp-21 w[1058, 1084] | PowL1 f0% t+6,p+13,sp+6,hp-20 w[Marvelous Sunday, Director Akikawa, 1046, 1053] | GutL1 f0% s+5,p+3,g+11,sp+6,hp-18 w[Symboli Rudolf!, Light Hello] | WitL4 f0% s+7,w+14,sp+8,hp+5 w[Gold City, Satono Diamond, Etsuko Otonashi, 1015]
+  E Training: Turf (level 3) => Speed+19; Power+8; Skill Pts+10; Visuals+26; Energy-18; bond Light Hello is maxed out
+  E Raffle Time! [opts:You don't want to give it a go?|What's this about?] => Energy recovered by 18; Mood went up; Speed+10; Stamina+10; Power+10; Guts+10; Wit+10
+  E Obtain Data! [opts:That's sort of sudden.|Do you know who you're talking to?|Tachyon?!|Let's throw in the towel.] => Power+20
+T51 752/520/410/414/791 hp84/104 mot5 sp1236 fans100759 -> 765/520/410/414/811 hp92 sp1251
+  C SpdL3 f0% s+17,p+5,sp+5,hp-21 w[Satono Diamond, 1046] | StaL2 f0% t+13,g+9,sp+5,hp-21 w[Gold City, Director Akikawa, 1015, 1048] | PowL1 f0% t+5,p+12,sp+5,hp-20 w[1002, 1005, 1053, 1084] | GutL1 f0% s+4,p+3,g+13,sp+6,hp-20 w[Marvelous Sunday, Nice Nature] | WitL4 f0% s+9,w+17,sp+9,hp+8 w[Symboli Rudolf, Light Hello, 1026, 1028, 1058]
+  E Training: Dirt (level 1) => Stamina+8; Power+16; Skill Pts+11; Vocals+15; Energy-20; bond Director Akikawa+2; bond Marvelous Sunday is maxed out
+  E Director's Appraisal => Skill Pts+3; bond Director Akikawa+5
+  E Can You Sing?
+  E Valentine's Day [opts:D-don't mind if I do...|(Maybe... she actually has no ulterior motive!)|...Wait! Why does it taste like a pork bowl?!|It was indeed delicious, but...|Right now?!|(...Wait, what?)] => U=ma2 leveled up
+T52 765/520/410/418/811 hp92/104 mot5 sp1255 fans100759
+  C SpdL3 f0% s+18,p+5,sp+5,hp-21 w[Symboli Rudolf, Director Akikawa, 1002] | StaL2 f0% t+13,g+9,sp+6,hp-21 w[Marvelous Sunday, 1028, 1065] | PowL1 f0% t+6,p+14,sp+6,hp-18 w[Light Hello, 1046, 1048, 1053] | GutL1 f0% s+3,p+2,g+13,sp+5,hp-20 w[Satono Diamond, Etsuko Otonashi, 1026, 1058] | WitL5 f0% s+14,w+25,sp+11,hp+8 w[Nice Nature, Gold City, 1005, 1015, 1084]
+  E Training: Study (level 4) => Speed+13; Wit+20; Skill Pts+15; Passion+20; Composure+20; Energy recovered by 8; bond Symboli Rudolf is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E Training Level Up => Wit training leveled up
+  E Past Regret
+T53 784/520/410/418/840 hp100/104 mot5 sp1273 fans100759 -> 784/541/410/436/840 hp79 sp1286
+  C SpdL3 f0% s+15,p+5,sp+5,hp-21 w[Director Akikawa, 1084] | StaL2 f0% t+17,g+14,sp+7,hp-21 w[Gold City, Satono Diamond, Etsuko Otonashi, 1053] | PowL1 f0% t+6,p+13,sp+6,hp-18 w[Light Hello, 1015, 1046] | GutL1 f0% s+3,p+2,g+11,sp+5,hp-20 w[1002, 1026, 1028, 1048] | WitL5 f0% s+8,w+19,sp+9,hp+9 w[Marvelous Sunday, 1005, 1058]
+  E Training: Study (level 5) => Speed+19; Wit+29; Skill Pts+18; Passion+20; Composure+20; Energy recovered by 8; bond Nice Nature is maxed out; bond Gold City is maxed out
+T54 784/543/410/436/840 hp79/104 mot5 sp1286 fans100759 -> 799/546/425/445/843 hp79 sp1351
+  E Training: Pool (level 2) => Stamina+21; Guts+18; Skill Pts+13; Passion+16; Visuals+16; Energy-21; bond Etsuko Otonashi+2; bond Gold City is maxed out; bond Satono Diamond is maxed out
+  E Reporter's Appraisal => Stamina+2; bond Etsuko Otonashi+7
+  E Lessons => Learned Vocal Theory Intermediate Class; Power+6; Skill Pts+6; Learned the song "Sunbeam Cheer"; Hype Level went up; Hype Level is maxed out; Wit Bonus+2; Learned Dance Step Advanced Class; Speed+12; Learned Harmony Intermediate Class; Power+6; Guts+6
+  E Before the Osaka Hai
+  E Run in Osaka Hai (G1) => Competed as the number 1 favorite and won
+  E After the Osaka Hai: Spontaneous
+Generation => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; bond Director Akikawa+4
+T55 809/560/432/445/881 hp79/104 mot5 sp1351 fans126566
+  C SpdL3 f0% s+18,p+6,sp+6,hp-18 w[Light Hello, 1028, 1065] | StaL2 f0% t+14,g+10,sp+6,hp-21 w[Nice Nature, 1058] | PowL1 f0% t+5,p+12,sp+5,hp-20 w[1005, 1015, 1026, 1046] | GutL1 f0% s+3,p+2,g+10,sp+5,hp-20 w[Director Akikawa, 1048, 1084] | WitL5 f0% s+9,w+16,sp+8,hp+5 w[Gold City, Satono Diamond, Etsuko Otonashi, 1002]
+  E A Stage Where You Shine
+  E Inspiration
+  E Spark of Inspiration => Speed cap+2; Speed+10; Stamina cap+3; Stamina+14; Power cap+1; Power+7; Wit cap+5; Wit+38; Mile Aptitude went up; Long Aptitude went up; hint+4 Extra Tank; hint+4 Pace Chaser Straightaways ○
+  E Inspiration
+  E Fan Fest [opts:(I bet she's going to turn her down...)|Huh?!|Well, this is new.|(What is she going on about?)|(Is that really Tachyon?!)|You seemed to have been enjoying yourself|...But how did you feel during the photo shoot?|Meaning?] => Mood remains Great; U=ma2 leveled up
+T56 830/560/441/449/881 hp61/104 mot5 sp1366 fans126566 -> 856/560/441/449/893 hp61 sp1366
+  C SpdL4 f0% s+25,p+8,sp+7,hp-23 w[Gold City, Etsuko Otonashi, 1005, 1048, 1053] | StaL2 f0% t+17,g+15,sp+7,hp-21 w[Marvelous Sunday, Satono Diamond, 1002, 1028] | PowL1 f0% t+7,p+16,sp+7,hp-18 w[Nice Nature, Light Hello, 1065] | GutL1 f0% s+3,p+2,g+10,sp+5,hp-20 w[Director Akikawa, 1046, 1058, 1084] | WitL5 f0% s+9,w+16,sp+8,hp+8 w[Symboli Rudolf, 1015, 1026]
+  E Training: Turf (level 3) => Speed+21; Power+9; Skill Pts+11; Dance+20; Energy-18; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Mood remains Great; Guts+4; Skill Pts+4; Composure+20; bond Light Hello is maxed out
+  E Training Level Up => Speed training leveled up
+  E Lessons => Learned the song "Precious Treasure Box"; Hype Level is maxed out; Speed+26; Learned Composure Training Advanced Class; Wit+12
+T57 889/560/453/449/893 hp38/104 mot5 sp1379 fans126566
+  C SpdL4 f24% s+18,p+6,sp+5,hp-23 w[Etsuko Otonashi, 1002, 1048, 1084] | StaL2 f21% t+16,g+14,sp+7,hp-21 w[Satono Diamond, Director Akikawa, 1015, 1026, 1046] | PowL1 f22% t+7,p+15,sp+7,hp-20 w[Marvelous Sunday, Gold City, 1005, 1028, 1058] | GutL1 f17% s+4,p+3,g+13,sp+6,hp-18 w[Nice Nature, Light Hello] | WitL5 f0% s+6,w+13,sp+6,hp+5 w[1053, 1065]
+  E Training: Turf (level 4) => Speed+31; Power+12; Skill Pts+13; Dance+22; Vocals+22; Energy-23; bond Etsuko Otonashi+2; bond Gold City is maxed out
+  E Reporter's Appraisal => Speed+2; bond Etsuko Otonashi+7
+T58 889/560/453/462/893 hp78/104 mot5 sp1379 fans126566
+  C SpdL4 f0% s+22,p+8,sp+6,hp-23 w[Nice Nature, Director Akikawa, 1005, 1026, 1065] | StaL2 f0% t+16,g+14,sp+7,hp-21 w[Symboli Rudolf, Satono Diamond, 1015] | PowL1 f0% t+7,p+16,sp+7,hp-18 w[Gold City, Light Hello, 1002, 1046, 1048] | GutL1 f0% s+3,p+2,g+10,sp+5,hp-20 w[1028, 1053] | WitL5 f0% s+8,w+19,sp+8,hp+9 w[Marvelous Sunday, Etsuko Otonashi, 1058]
+  E Go for recreation with Light Hello
+  E Tycho's Radiance [opts:Anything catch your eye in particular?|...The flow?|That's a unique way of looking at it.|I think that drive in itself is a talent.|It's a little rough.|Th-thank you very much.|You're exaggerating!|I think your piece is amazing.|But you've depicted the foliage very well.|The use of color here is excellent.|See? What did I tell you?] => Energy recovered by 40; Mood remains Great; Guts+13; bond Light Hello is maxed out
+  E A Stage Where We Shine
+T59 901/560/453/462/919 hp87/104 mot5 sp1393 fans126566 -> 901/581/453/480/919 hp66 sp1406
+  C SpdL4 f0% s+19,p+7,sp+5,hp-23 w[1005, 1026, 1048, 1084] | StaL2 f0% t+17,g+14,sp+7,hp-21 w[Symboli Rudolf, Satono Diamond, Etsuko Otonashi, 1015, 1058] | PowL1 f0% t+7,p+17,sp+7,hp-18 w[Nice Nature, Light Hello, 1002, 1028] | GutL1 f0% s+3,p+2,g+11,sp+5,hp-20 w[Marvelous Sunday, Director Akikawa, 1065] | WitL5 f0% s+8,w+14,sp+7,hp+5 w[Gold City, 1046, 1053]
+  E Training: Study (level 5) => Speed+12; Wit+24; Skill Pts+14; Visuals+13; Composure+13; Energy recovered by 9; bond Etsuko Otonashi+2; bond Marvelous Sunday is maxed out
+  E Reporter's Appraisal => Wit+2; bond Etsuko Otonashi+7
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+T60 901/583/453/480/919 hp66/104 mot5 sp1406 fans126566
+  E Training: Pool (level 2) => Stamina+21; Guts+18; Skill Pts+13; Passion+18; Vocals+18; Energy-21; bond Etsuko Otonashi+2; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out
+  E Reporter's Appraisal => Stamina+2; bond Etsuko Otonashi+7
+  E Training Level Up => Stamina training leveled up
+  E Before the Takarazuka Kinen
+T61 926/602/484/493/954 hp66/104 mot5 sp1635 fans162537
+  C SpeedL5 f0% s+26,p+10,sp+7,hp-25 w[Marvelous Sunday, Nice Nature!, 1028] | StaminaL5 f0% t+21,g+17,sp+7,hp-26 w[Satono Diamond, 1046, 1053] | PowerL5 f0% t+9,p+20,sp+6,hp-23 w[Light Hello, 1002, 1005, 1023] | GutsL5 f0% s+4,p+3,g+15,sp+5,hp-26 w[1048, 1084] | WitL5 f0% hp+8,s+14,w+19,sp+9 w[Symboli Rudolf, Gold City, 1015, 1058, 1065]
+  E Run in Takarazuka Kinen (G1) => Competed as the number 1 favorite and won
+  E After the Takarazuka Kinen: The
+Ingredients for Encouragement => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; hint+1 Steadfast; bond Director Akikawa+4
+  E The Fourth Concert Begins!
+  E Lessons => Learned Dance Step Advanced Class; Speed+12; Learned Vocal Training Advanced Class; Power+12; Learned Vocal Expression Intermediate Class; Stamina+6; Power+6; Learned the song "Dream Sky"; Hype Level is maxed out; Wit+22
+  E 4th Concert Results
+  E The Fourth Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+170; Gained 6500 fans; hint+1 On the Way to Our Dream; Dance+5; Vocals+5; Passion+5; Visuals+5; Composure+5
+  E New Supporters! => New supporters joined!; Biwa Hayahide joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 3) Begins!
+T62 948/602/484/493/983 hp74/104 mot5 sp1653 fans162537
+  C SpeedL5 f0% s+17,p+7,sp+4,hp-25 | StaminaL5 f0% t+18,g+13,sp+6,hp-23 w[Light Hello, 1026, 1084] | PowerL5 f0% t+9,p+19,sp+6,hp-26 w[Symboli Rudolf, 1002, 1023, 1053] | GutsL5 f0% s+10,p+6,g+27,sp+8,hp-26 w[Nice Nature, Gold City!, Satono Diamond, 1048, 1058] | WitL5 f0% hp+9,s+9,w+20,sp+9 w[Marvelous Sunday, 1015, 1046, 1065]
+T63 964/602/484/493/1013 hp83/104 mot5 sp1671 fans162537
+  C SpeedL5 f0% s+17,p+7,sp+4,hp-25 | StaminaL5 f0% t+23,g+19,sp+7,hp-26 w[Satono Diamond, 1046, 1048, 1053, 1058] | PowerL5 f0% t+8,p+17,sp+5,hp-26 w[1002, 1028, 1065] | GutsL5 f0% s+7,p+4,g+18,sp+5,hp-26 w[Gold City, 1023, 1084] | WitL5 f0% hp+15,s+20,w+40,sp+16 w[Marvelous Sunday, Nice Nature, Symboli Rudolf, 1015, 1026]
+  E Training: SeaTraining5 (level 5) => Speed+22; Wit+29; Skill Pts+18; Passion+20; Composure+20; Energy recovered by 8; bond Symboli Rudolf is maxed out; bond Gold City is maxed out
+  E Training: SeaTraining5 (level 5) => Speed+16; Wit+30; Skill Pts+18; Dance+17; Composure+17; Energy recovered by 9; bond Marvelous Sunday is maxed out
+T64 994/641/484/526/1069 hp72/104 mot5 sp1716 fans162537
+  C SpeedL5 f0% s+23,p+9,sp+6,hp-25 w[Symboli Rudolf, 1005, 1046, 1084] | StaminaL5 f0% t+28,g+23,sp+9,hp-26 w[Nice Nature, Gold City, Satono Diamond, 1058] | PowerL5 f0% t+8,p+18,sp+5,hp-26 w[1002, 1028, 1048, 1053] | GutsL5 f0% s+4,p+3,g+15,sp+5,hp-26 w[1065] | WitL5 f0% hp+9,s+10,w+23,sp+10 w[Marvelous Sunday, Light Hello, 1015, 1023, 1026]
+  E Training: SeaTraining5 (level 5) => Speed+30; Wit+56; Skill Pts+27; Dance+20; Vocals+20; Energy recovered by 15; bond Marvelous Sunday is maxed out; bond Nice Nature is maxed out; bond Symboli Rudolf is maxed out
+T66 1043/646/500/526/1074 hp49/104 mot5 sp1730 fans162537
+  C SpdL4 f4% s+28,p+9,sp+7,hp-14 w[Gold City, Light Hello, 1005, 1015] | StaL3 f4% t+12,g+8,sp+5,hp-22 w[1065] | PowL1 f4% t+6,p+13,sp+6,hp-20 w[Marvelous Sunday, Etsuko Otonashi, 1058, 1084] | GutL1 f6% s+3,p+2,g+11,sp+5,hp-20 w[Director Akikawa, 1026, 1046, 1048, 1053] | WitL5 f0% s+16,w+29,sp+13,hp+11 w[Nice Nature, Symboli Rudolf, Satono Diamond, 1023]
+  E Training: SeaTraining2 (level 5) => Stamina+39; Guts+33; Skill Pts+18; Passion+23; Visuals+23; Energy-26; bond Nice Nature is maxed out; bond Gold City is maxed out; bond Satono Diamond is maxed out
+  E Summer Camp (Year 3) Ends => Speed+5; Stamina+5; Wit+5
+  E Training: Turf (level 4) => Speed+35; Power+14; Skill Pts+14; Dance+19; Composure+19; Energy-23; bond Etsuko Otonashi+2; bond Gold City is maxed out
+  E A Hint for Growth => Speed+6; Power+2; bond Gold City is maxed out
+  E Reporter's Appraisal => Speed+3; bond Etsuko Otonashi+7
+  E What We Want
+T67 1068/646/500/526/1116 hp60/104 mot5 sp1753 fans162537
+  C SpdL4 f0% s+23,p+8,sp+6,hp-23 w[Gold City!, Etsuko Otonashi, 1084] | StaL3 f0% t+13,g+8,sp+5,hp-22 w[1002, 1065] | PowL1 f0% t+5,p+12,sp+5,hp-20 w[Director Akikawa, 1015, 1023, 1026, 1058] | GutL1 f0% s+4,p+3,g+16,sp+7,hp-18 w[Marvelous Sunday, Satono Diamond!, Light Hello, 1053] | WitL5 f0% s+10,w+23,sp+10,hp+8 w[Nice Nature, 1005, 1028, 1046, 1048]
+  E Training: Study (level 5) => Speed+25; Wit+42; Skill Pts+23; Vocals+17; Composure+17; Energy recovered by 11; bond Nice Nature is maxed out; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out
+  E Endeavor Together
+T68 1085/646/500/526/1150 hp68/104 mot5 sp1773 fans162537 -> 1091/658/534/526/1162 hp68 sp1791
+  E Training: Study (level 5) => Speed+17; Wit+34; Skill Pts+20; Passion+20; Composure+20; Energy recovered by 8; bond Nice Nature is maxed out
+  E In Pursuit of Big Dreams
+  E Lessons => Learned Group Lesson Intermediate; hint+2 Productive Plan; Learned Watch a Top-Tier Idol's Concert; Skill Pts+12; Learned the song "Present March♪"; Hype Level went up; Power+22; Learned Audience Involvement Advanced Class; Stamina+12; Learned Vocal Training Advanced Class; Power+12; Learned the song "Ring Ring Diary"; Hype Level went up; Stamina Bonus+1; Learned Formation Intermediate Class; Speed+6; Skill Pts+6; Learned Composure Training Advanced Class; Wit+12; Learned the song "Getaway! Fallin' Love"; Hype Level went up; Hype Level is maxed out; Guts Bonus+1; Learned Isolation Intermediate Class; Speed+6; Wit+6; Learned Composure Training Advanced Class; Wit+12
+T69 1100/661/537/529/1183 hp68/104 mot5 sp1850 fans191477 -> 1118/661/537/529/1209 hp76 sp1868
+  C SpdL4 f0% s+17,p+6,sp+5,hp-23 w[Director Akikawa, 1046, 1084] | StaL3 f0% t+17,g+11,sp+6,hp-19 w[Gold City, Light Hello, 1005, 1053] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[1015, 1028] | GutL1 f0% s+3,p+2,g+9,sp+5,hp-20 w[Etsuko Otonashi, 1002] | WitL5 f0% s+11,w+18,sp+9,hp+8 w[Symboli Rudolf, Satono Diamond, 1023, 1065]
+  E Before the Tenno Sho (Autumn)
+  E Run in Tenno Sho (Autumn) (G1) => Competed as the number 1 favorite and won
+  E After the Tenno Sho (Autumn): On
+Insufficiency => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+59; bond Director Akikawa+4
+  E Master Trainer [opts:I wanted to help with your research.|Well, um, that would be...] => Wit+10
+  E Training: Study (level 5) => Speed+18; Wit+16 to new heights; Skill Pts+18; Vocals+17; Composure+17; Energy recovered by 8; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out
+  E Closer Together [opts:"The power to achieve a breakthrough"...] => hint+1 Come What May
+T71 1140/661/537/534/1223 hp84/104 mot5 sp1886 fans191477
+  C SpdL4 f0% s+28,p+9,sp+7,hp-14 w[Gold City, Light Hello, 1002, 1048] | StaL3 f0% t+13,g+8,sp+5,hp-22 w[Etsuko Otonashi, 1053, 1065] | PowL1 f0% t+5,p+12,sp+5,hp-20 w[1028, 1046, 1084] | GutL1 f0% s+3,p+3,g+13,sp+6,hp-20 w[Satono Diamond, Director Akikawa, 1005, 1015, 1023] | WitL5 f0% s+7,w+9,sp+8,hp+9 w[Marvelous Sunday]
+  E Training: Study (level 5) => Speed+22; Wit+14 to new heights; Skill Pts+18; Visuals+20; Composure+20; Energy recovered by 8; bond Symboli Rudolf is maxed out; bond Gold City is maxed out
+  E Report: The Final Factor => Guts+5
+T72 1190/671/563/544/1228 hp70/104 mot5 sp1952 fans191477 -> 1193/674/572/547/1229 hp90 sp2017
+  E Training: Turf (level 4) => Speed+40; Power+16; Skill Pts+16; Dance+24; Passion+24; Energy-14; bond Gold City is maxed out; bond Light Hello is maxed out
+  E Our Song => Speed+10; Stamina+10; Power+10; Guts+10; Wit+5 to new heights; Skill Pts+50; Learned the song "Girls' Legend U"; The next concert is shaping up to be a special one
+  E Holiday Season [opts:Tachyon?!|What are you doing here?!|The day of the Arima Kinen.|...|...Thanks for the gift.|It's the thought that counts.|(Tachyon?!)] => U=ma2 leveled up
+  E Lessons => Learned Facial-Slimming Massage; Energy recovered by 20; Learned Vocal Theory Intermediate Class; Power+6; Skill Pts+6
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; Manhattan Cafe placed 5th
+  E After the Arima Kinen: Beyond Limits => Speed+3; Stamina+3; Power+3; Guts+3; Wit+1 to new heights; Skill Pts+59; bond Director Akikawa+4
+  E The Grand Concert Begins!
+  E Grand Concert Results
+T73 1204/689/587/562/1236 hp90/104 mot5 sp2142 fans259418
+  C SpdL4 f0% s+10,p+7,sp+6,hp-23 w[Marvelous Sunday, 1023, 1028, 1084] | StaL3 f0% t+18,g+14,sp+7,hp-22 w[Satono Diamond, Etsuko Otonashi, 1015, 1048, 1053] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[1046, 1065] | GutL1 f0% s+2,p+3,g+12,sp+6,hp-18 w[Gold City, Light Hello, 1058] | WitL5 f0% s+7,w+13,sp+12,hp+11 w[Nice Nature, Symboli Rudolf, Director Akikawa, 1002, 1026]
+  E Grand Finale => Speed+11 to new heights; Stamina+15; Power+15; Guts+15; Wit+7 to new heights; Skill Pts+125; Gained 9000 fans; hint+1 I Wanna Win with You
+T75 1222/702/600/575/1263 hp101/104 mot5 sp2223 fans273171
+  C SpdL4 f0% s+10,p+8,sp+6,hp-20 w[Light Hello, 1002, 1023, 1028, 1048] | StaL3 f0% t+15,g+10,sp+6,hp-22 w[Marvelous Sunday, 1015, 1026, 1046] | PowL1 f0% t+5,p+11,sp+5,hp-20 w[1053] | GutL1 f0% s+2,p+2,g+11,sp+5,hp-20 w[Gold City, Director Akikawa, 1058] | WitL5 f0% s+8,w+14,sp+13,hp+11 w[Nice Nature, Symboli Rudolf, Satono Diamond, Etsuko Otonashi, 1005]
+  E Training: Study (level 5) => Speed+12 to new heights; Wit+21 to new heights; Skill Pts+25; Passion+17; Visuals+17; Energy recovered by 11; bond Director Akikawa+2; bond Nice Nature is maxed out; bond Symboli Rudolf is maxed out
+  E Director's Appraisal => Skill Pts+4; bond Director Akikawa+5
+  E Before the URA Finale Qualifier [opts:We'll make it one for the history books!]
+  E Run in URA Finale Qualifier (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Qualifier [opts:We'll win it no problem!] => Speed+6 to new heights; Stamina+13; Power+13; Guts+13; Wit+6 to new heights; Skill Pts+52
+T76 1236/702/600/575/1286 hp104/104 mot5 sp2249 fans273171
+  E Training: Study (level 5) => Speed+14 to new heights; Wit+22 to new heights; Skill Pts+26; Passion+17; Composure+17; Energy recovered by 3; bond Etsuko Otonashi+2; bond Nice Nature is maxed out; bond Symboli Rudolf is maxed out; bond Satono Diamond is maxed out
+  E Reporter's Appraisal => Wit+1 to new heights; bond Etsuko Otonashi+7
+T77 1242/715/613/588/1292 hp104/104 mot5 sp2328 fans292464
+  C SpdL4 f0% s+10,p+7,sp+6,hp-23 w[Nice Nature, Etsuko Otonashi, 1058] | StaL3 f0% t+14,g+9,sp+5,hp-22 w[Symboli Rudolf, Gold City, Director Akikawa] | PowL1 f0% t+6,p+14,sp+6,hp-20 w[Marvelous Sunday, 1028, 1046, 1048] | GutL1 f0% s+1,p+3,g+12,sp+6,hp-18 w[Light Hello, 1002, 1015, 1026] | WitL5 f0% s+3,w+7,sp+7,hp+5 w[Satono Diamond, 1005, 1065]
+  E Before the URA Finale Semifinal [opts:I believe she's going to win.]
+  E Run in URA Finale Semifinal (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Semifinal [opts:The finals.] => Speed+6 to new heights; Stamina+13; Power+13; Guts+13; Wit+6 to new heights; Skill Pts+79
+T78 1262/733/637/641/1300 hp86/104 mot5 sp2501 fans349812 -> 1262/733/637/641/1300 hp86 sp49
+  E Training: Slope (level 1) => Speed+2 to new heights; Power+6; Guts+15; Skill Pts+11; Visuals+21; Energy-18; bond Light Hello is maxed out
+  E Before the URA Finale Finals [opts:I will!]
+  E Run in URA Finale Finals (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Finals => Speed+6 to new heights; Stamina+13; Power+13; Guts+13; Wit+6 to new heights; Skill Pts+105
+  E Twinkle Monthly Special Issue [opts:I'm here!|You're right about that.|A few pages?|I don't know what to say.] => Skill Pts+10
+  E Until It Shines in Full [opts:I can't wait.|It was amazing!|Still?|What?!|That can't be true.|Make sure to rest up.|Light Hello...|With pleasure!] => Speed+10 to new heights; Guts+20; Skill Pts+27
+  E On the Psychological Effects of Others'
+Emotions [opts:Tachyon?!|So, what are you doing here?|I didn't expect you to choose an aquarium.|Nothing in particular for now...|...I'm being experimented on?|How was I supposed to know?!|I-it was... fun?|It was... refreshing!|I-I'll remember it as a fond memory?|(B-butterflies or a spark?!)|What are you researching this time?|What's gotten you so interested in it?|(In a way, what she says is true...)|You're even more...|You're even more of a fanatic than I thought.|Tachyon!|And I'm happy to be your trainer!|...Huh?!] => Speed+2 to new heights; Stamina+5; Power+5; Guts+5; Wit+2 to new heights; Skill Pts+20

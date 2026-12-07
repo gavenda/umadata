@@ -1,0 +1,421 @@
+# [Creeping Shadow] Manhattan Cafe | scenario 3 | stats s/t/p/g/w
+# deck: 1=[First-Rate Plan] King Halo LB4, 2=[Wave of Gratitude] Fine Motion LB0, 3=[Dear Mr. C.B.] Mr. C.B. LB0, 4=[Lamplit Training of a Witch-to-Be] Sweep Tosho LB4, 5=[Fire at My Heels] Kitasan Black LB4, 6=[From the Ground Up] Light Hello LB4
+# C rows: training L<level> f<fail%> gains w[partners] (! = hint partner)
+T1 151/153/199/135/134 hp100/100 mot3 sp0 fans1 -> 154/153/199/135/140 hp100 sp125
+  C SpdL1 f0% s+9,p+5,sp+4,hp-19 w[King Halo!] | StaL1 f0% t+12,g+6,sp+5,hp-20 w[Sweep Tosho] | PowL1 f0% t+6,p+12,sp+4,hp-20 w[Kitasan Black] | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[Fine Motion!] | WitL1 f0% s+3,w+6,sp+5,hp+5 w[Mr. C.B.!]
+  E Prologue
+  E Spark of Inspiration => Stamina cap+25; Stamina+33; Power cap+64; Power+84; Medium Aptitude went up; End Closer Aptitude went up; hint+2 Eternal Encompassing Shine; hint+1 564 Escapades
+  E Introducing Manhattan Cafe! => Skill Pts+120
+  E Tazuna's Training Tips
+  E Training: Study (level 1) => Speed+3; Wit+6; Skill Pts+5; Energy is full; bond Mr. C.B.+7
+T2 154/153/199/135/140 hp100/100 mot3 sp125 fans1 -> 154/168/199/143/140 hp80 sp130
+  C SpdL1 f0% s+8,p+4,sp+4,hp-19 | StaL1 f0% t+15,g+8,sp+5,hp-20 w[Fine Motion, Mr. C.B., Kitasan Black] | PowL1 f0% t+5,p+9,sp+4,hp-20 | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+7,sp+7,hp+5 w[King Halo, Sweep Tosho]
+  E A Hint for Growth => hint+3 Medium Corners ○; bond Mr. C.B.+5
+  E Training: Pool (level 1) => Stamina+15; Guts+8; Skill Pts+5; Energy-20; bond Fine Motion+7; bond Mr. C.B.+7; bond Kitasan Black+7
+T3 154/168/199/143/140 hp80/100 mot3 sp130 fans1 -> 154/178/199/143/140 hp80 sp130
+  C SpdL1 f0% s+9,p+5,sp+4,hp-19 w[King Halo!] | StaL1 f0% t+12,g+6,sp+4,hp-20 w[Fine Motion] | PowL1 f0% t+5,p+9,sp+4,hp-20 | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+7,sp+6,hp+5 w[Mr. C.B., Kitasan Black]
+  E Where No Spotlight Shines
+  E The Raven-Haired Barista [opts:Hello. What are you two doing?|Something rich and aromatic.] => Stamina+10
+T4 157/178/199/143/147 hp85/100 mot3 sp136 fans1 -> 157/190/199/160/147 hp75 sp160
+  C SpdL1 f0% s+9,p+4,sp+5,hp-19 w[Sweep Tosho] | StaL1 f0% t+12,g+7,sp+4,hp-20 w[King Halo, Mr. C.B.] | PowL1 f0% t+6,p+12,sp+4,hp-20 w[Kitasan Black] | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[Fine Motion] | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Training: Study (level 1) => Speed+3; Wit+7; Skill Pts+6; Energy recovered by 5; bond Mr. C.B.+7; bond Kitasan Black+7
+  E The Paths that Beckon [opts:I should be asking you that.|You do know it's against academy rules to be
+out at this time?|So you've been out all night?!|Persuade her to head back and sleep.] => Energy recovered by 10; Skill Pts+10; bond Mr. C.B.+5
+  E Training: Pool (level 1) => Stamina+12; Guts+7; Skill Pts+4; Energy-20; bond King Halo+7; bond Mr. C.B.+7
+  E Bring Back the Grand Concert! => Guts+10; Skill Pts+10; New supporters joined!; Manhattan Cafe joined your cause!; Smart Falcon joined your cause!; Learned the song "Make Debut!"; Hype Level went up; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10; Light Hello will now appear in training; Director Akikawa will now appear in training
+  E From Training Partners to Supporters! => New supporters joined!; King Halo joined your cause!; Fine Motion joined your cause!; Mr. C.B. joined your cause!; Sweep Tosho joined your cause!; Kitasan Black joined your cause!
+T5 157/190/199/160/147 hp75/100 mot3 sp160 fans1 -> 157/204/199/168/147 hp57 sp165
+  C SpdL1 f0% s+8,p+4,sp+4,hp-19 | StaL1 f0% t+14,g+8,sp+5,hp-18 w[Kitasan Black, Light Hello] | PowL1 f0% t+6,p+10,sp+5,hp-20 w[Sweep Tosho] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 w[Director Akikawa, 1046] | WitL1 f0% s+3,w+7,sp+6,hp+5 w[King Halo, Fine Motion]
+  E Tutorial [opts:No, I think I'm okay.]
+  E Training: Pool (level 1) => Stamina+14; Guts+8; Skill Pts+5; Passion+15; Energy-18; bond Kitasan Black+7; bond Light Hello+4
+T6 170/204/199/181/147 hp57/100 mot4 sp165 fans1 -> 170/222/199/191/147 hp39 sp171
+  C SpdL1 f0% s+8,p+4,sp+4,hp-19 | StaL1 f0% t+18,g+10,sp+6,hp-18 w[King Halo, Kitasan Black, Light Hello] | PowL1 f0% t+6,p+11,sp+6,hp-20 w[Sweep Tosho] | GutL1 f0% s+2,p+2,g+8,sp+5,hp-20 w[Fine Motion, Director Akikawa] | WitL1 f0% s+2,w+6,sp+5,hp+5 w[1046]
+  E Light Hello, the Event Planner [opts:I didn't expect to see you here.] => Mood went up; Speed+13; Guts+13; bond Light Hello+10
+T7 170/222/199/191/147 hp39/100 mot4 sp171 fans1 -> 170/222/199/191/147 hp39 sp171
+  C SpdL1 f20% s+15,p+8,sp+6,hp-19 w[Fine Motion, Mr. C.B., Kitasan Black] | StaL2 f13% t+14,g+7,sp+5,hp-18 w[Light Hello] | PowL1 f20% t+6,p+10,sp+4,hp-20 w[1046] | GutL1 f22% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+2,w+7,sp+7,hp+5 w[Sweep Tosho, Director Akikawa]
+  E Training: Pool (level 1) => Stamina+18; Guts+10; Skill Pts+6; Passion+17; Energy-18; bond King Halo+7; bond Kitasan Black+7; bond Light Hello+4
+  E Training Level Up => Stamina training leveled up
+  E Rest
+  E All Refreshed => Energy recovered by 50
+T8 170/222/199/191/157 hp89/100 mot4 sp181 fans1
+  C SpdL1 f0% s+10,p+6,sp+5,hp-19 w[Kitasan Black] | StaL2 f0% t+15,g+7,sp+6,hp-21 w[Sweep Tosho] | PowL1 f0% t+7,p+14,sp+5,hp-20 w[King Halo, Fine Motion, Director Akikawa] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+3,w+7,sp+6,hp+5 w[Mr. C.B., 1046]
+  E Party Ditcher [opts:Yeah, I'm excited too!|Wait, where are you going?|What?! But your race—|C.B.! We have to go back to the party!|Whoa, that was so cool! I mean, wait!|We have to... go back... to the party...|Thank yo—no, wait! Come back here!|Yeah... This actually... does feel great!|Huh?] => Wit+10; Skill Pts+10; bond Mr. C.B.+5
+T9 173/222/199/191/164 hp94/100 mot4 sp187 fans1 -> 173/222/199/191/164 hp100 sp192
+  C SpdL1 f0% s+13,p+7,sp+5,hp-19 w[Mr. C.B., Kitasan Black] | StaL2 f0% t+14,g+7,sp+5,hp-21 w[Fine Motion] | PowL1 f0% t+6,p+11,sp+6,hp-20 w[Sweep Tosho] | GutL1 f0% s+4,p+4,g+10,sp+5,hp-18 w[King Halo, Light Hello, 1046] | WitL1 f0% s+2,w+6,sp+5,hp+5
+  E Training: Study (level 1) => Speed+3; Wit+7; Skill Pts+6; Composure+7; Energy recovered by 5; bond Mr. C.B.+7
+  E A Hearty Helping of Kindness [opts:What's... going on here?|...Is someone there?|Could you share some with me?|That was quite the balanced meal.] => Energy recovered by 6; Skill Pts+5
+T10 177/222/203/205/164 hp82/100 mot4 sp201 fans1 -> 181/222/203/209/173 hp87 sp214
+  C SpdL1 f0% s+8,p+4,sp+4,hp-19 | StaL2 f0% t+15,g+8,sp+5,hp-21 w[Kitasan Black, Director Akikawa] | PowL1 f0% t+6,p+11,sp+5,hp-20 w[Fine Motion] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 | WitL1 f0% s+4,w+9,sp+9,hp+5 w[Mr. C.B., Sweep Tosho, Light Hello]
+  E Training: Slope (level 1) => Speed+4; Power+4; Guts+10; Skill Pts+5; Dance+17; Energy-18; bond King Halo+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello+7
+  E Training: Study (level 1) => Speed+4; Wit+9; Skill Pts+9; Composure+11; Energy recovered by 5; bond Mr. C.B.+7; bond Sweep Tosho+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Visuals+20; bond Light Hello+7
+  E Training Level Up => Wit training leveled up
+T11 181/222/203/209/173 hp87/100 mot4 sp214 fans1 -> 181/222/203/209/193 hp87 sp214
+  C SpdL1 f0% s+13,p+9,sp+6,hp-19 w[King Halo, Kitasan Black] | StaL2 f0% t+12,g+6,sp+4,hp-21 | PowL1 f0% t+6,p+11,sp+5,hp-20 w[Fine Motion, 1046] | GutL1 f0% s+3,p+2,g+8,sp+4,hp-20 w[Mr. C.B.] | WitL2 f0% s+2,w+7,sp+5,hp+5
+  E One with the Shadows [opts:How did you find this?|I... see?|Do you like it?|Have fun!|It was like you vanished into thin air.|...What do you mean?] => Wit+20
+T12 194/222/212/209/193 hp68/100 mot4 sp220 fans1 -> 194/232/222/214/193 hp68 sp220
+  E Training: Turf (level 1) => Speed+13; Power+9; Skill Pts+6; Visuals+13; Energy-19; bond King Halo+7; bond Kitasan Black+7
+  E Lessons => Learned Audience Involvement Basics; Stamina+5; Learned the song "Getaway! Fallin' Love"; Hype Level went up; Guts Bonus+1; Learned Vocal Training Basics; Power+5; Learned Makeup Basics; Guts+5; Learned the song "Believe in Miracles!"; Hype Level went up; Hype Level is maxed out; Wit Bonus+1; Learned Audience Involvement Basics; Stamina+5; Learned Vocal Training Basics; Power+5
+  E Before the Debut
+  E Run in Junior Make Debut => Competed as the number 1 favorite and won
+T13 194/232/225/217/196 hp68/100 mot4 sp257 fans1225 -> 202/232/225/217/208 hp73 sp276
+  C SpdL1 f0% s+13,p+9,sp+6,hp-19 w[King Halo, Kitasan Black, Director Akikawa] | StaL2 f0% t+14,g+7,sp+5,hp-18 w[Light Hello] | PowL1 f0% t+5,p+9,sp+4,hp-20 | GutL1 f0% s+3,p+2,g+8,sp+4,hp-20 w[Mr. C.B.] | WitL2 f0% s+3,w+11,sp+9,hp+5 w[Fine Motion, Sweep Tosho!, 1046]
+  E After the Debut: Mirage => Power+3; Guts+3; Wit+3; Skill Pts+37; bond Director Akikawa+4
+  E Some Very Green Friends [opts:I think you should eat your vegetables.] => Speed+5; Skill Pts+10; hint+1 Lucky Seven; bond Sweep Tosho+5
+  E Training: Study (level 2) => Speed+3; Wit+12; Skill Pts+9; Composure+10; Energy recovered by 5; bond Fine Motion+7; bond Sweep Tosho+7
+  E A Hint for Growth => Speed+6; Power+2; bond Sweep Tosho+5
+T14 208/232/227/217/208 hp73/100 mot4 sp276 fans1225 -> 217/232/227/226/208 hp97 sp276
+  C SpdL1 f0% s+13,p+7,sp+5,hp-19 w[King Halo, Fine Motion, 1046] | StaL2 f0% t+15,g+7,sp+6,hp-21 w[Sweep Tosho] | PowL1 f0% t+8,p+16,sp+6,hp-18 w[Mr. C.B., Kitasan Black, Light Hello] | GutL1 f0% s+2,p+2,g+7,sp+4,hp-20 w[Director Akikawa] | WitL2 f0% s+2,w+7,sp+5,hp+5 w[Etsuko Otonashi]
+  E A Quirky Correspondent? [opts:Excuse me, can I help you with something?|No, we were just wrapping up.|We'd love that.|I put a lot of thought into what my trainee's
+goals are and how I can help her reach them.|To help my trainee achieve her dreams!|Um...|(I don't remember saying that!)] => Etsuko Otonashi will now appear in training
+  E Embrace Those Emotions! [opts:Huh?|I'd be glad to!|Our seats were quite far back though...|That was really informative.|I'd like that!] => Energy recovered by 24; Mood went up; Speed+9; Guts+9; bond Light Hello+5; Unlocked recreation with Light Hello
+T15 217/241/245/226/208 hp79/100 mot5 sp283 fans1225 -> 236/246/255/226/208 hp62 sp293
+  C SpdL1 f0% s+19,p+10,sp+10,hp-17 w[King Halo, Fine Motion, Sweep Tosho, Light Hello] | StaL2 f0% t+14,g+7,sp+5,hp-21 w[Director Akikawa, 1046] | PowL1 f0% t+6,p+11,sp+5,hp-20 w[Mr. C.B., Etsuko Otonashi] | GutL1 f0% s+3,p+4,g+10,sp+6,hp-20 w[Kitasan Black] | WitL2 f0% s+2,w+8,sp+6,hp+5
+  E Training: Dirt (level 1) => Stamina+9; Power+18; Skill Pts+7; Dance+17; Energy-18; bond Mr. C.B.+7; bond Kitasan Black+7; bond Light Hello+4
+  E Unworldly Ailment => Stamina+5
+T16 236/246/255/230/208 hp62/100 mot5 sp297 fans1225 -> 241/246/255/230/218 hp57 sp303
+  C SpdL1 f0% s+12,p+7,sp+6,hp-19 w[Kitasan Black] | StaL2 f0% t+18,g+9,sp+6,hp-18 w[Fine Motion, Light Hello] | PowL1 f0% t+8,p+13,sp+7,hp-20 w[Sweep Tosho, Director Akikawa, 1046] | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[Etsuko Otonashi] | WitL2 f0% s+6,w+10,sp+7,hp+5 w[King Halo!, Mr. C.B.]
+  E Training: Turf (level 1) => Speed+19; Power+10; Skill Pts+10; Dance+19; Energy-17; bond King Halo+7; bond Fine Motion+7; bond Sweep Tosho+7; bond Light Hello+4
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Passion+20; bond Light Hello+7
+  E Tea Trap => Energy-10; Mood went down
+  E Training: Study (level 2) => Speed+5; Wit+10; Skill Pts+6; Composure+9; Energy recovered by 5; bond King Halo+7; bond Mr. C.B.+7
+  E A Hint for Growth => hint+4 Wait-and-See; bond King Halo+5
+T17 241/246/255/230/218 hp57/100 mot4 sp303 fans1225 -> 251/246/255/230/218 hp57 sp323
+  C SpdL1 f0% s+11,p+6,sp+4,hp-19 w[King Halo] | StaL2 f0% t+17,g+9,sp+7,hp-18 w[Sweep Tosho, Light Hello] | PowL1 f0% t+6,p+10,sp+6,hp-20 w[Mr. C.B., Director Akikawa] | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[1046] | WitL2 f0% s+2,w+8,sp+6,hp+5 w[Fine Motion]
+  E Premeditated Mischief [opts:You only had Fuji Kiseki's best intentions in
+mind, right?!] => Speed+10; Skill Pts+20; hint+1 Levelheaded; bond Sweep Tosho+5
+T18 251/263/255/240/218 hp39/100 mot4 sp330 fans1225 -> 256/263/255/240/236 hp67 sp343
+  C SpdL1 f20% s+13,p+9,sp+6,hp-19 w[King Halo, Kitasan Black, Director Akikawa] | StaL2 f19% t+12,g+6,sp+4,hp-21 | PowL1 f20% t+6,p+11,sp+5,hp-20 w[Fine Motion] | GutL1 f22% s+2,p+2,g+7,sp+4,hp-20 | WitL2 f0% s+5,w+15,sp+13,hp+8 w[Mr. C.B., Sweep Tosho, Etsuko Otonashi, 1046]
+  E Training: Pool (level 2) => Stamina+17; Guts+10; Skill Pts+7; Passion+16; Energy-18; bond Sweep Tosho+7; bond Light Hello+4
+  E Thinking Freely [opts:(Funny seeing those two here.)|(Uh-oh.)|It's impressive how true you are to yourself.|Following your heart is what makes you strong.] => Energy recovered by 20; hint+2 Corner Recovery ○; bond Mr. C.B.+10
+  E Training: Study (level 2) => Speed+5; Wit+16; Skill Pts+13; Vocals+10; Composure+10; Energy recovered by 8; bond Mr. C.B.+4; bond Sweep Tosho+7; bond Etsuko Otonashi+2
+  E Reporter's Appraisal => Wit+2; bond Etsuko Otonashi+7
+T19 256/263/255/240/236 hp67/100 mot4 sp343 fans1225
+  C SpdL1 f0% s+11,p+5,sp+6,hp-19 w[Sweep Tosho, 1046] | StaL2 f0% t+14,g+7,sp+4,hp-21 w[King Halo!] | PowL1 f0% t+8,p+15,sp+6,hp-20 w[Fine Motion, Kitasan Black] | GutL1 f0% s+3,p+2,g+8,sp+6,hp-20 w[Mr. C.B.] | WitL2 f0% s+2,w+7,sp+5,hp+5
+  E Not an Order
+T20 267/263/260/240/236 hp48/100 mot4 sp349 fans1225 -> 267/263/270/240/256 hp48 sp349
+  C SpdL1 f6% s+11,p+6,sp+4,hp-19 w[King Halo, Director Akikawa] | StaL2 f5% t+15,g+7,sp+5,hp-21 w[Fine Motion, 1046] | PowL1 f5% t+6,p+10,sp+6,hp-20 w[Mr. C.B.] | GutL1 f7% s+2,p+2,g+9,sp+6,hp-20 w[Sweep Tosho, Etsuko Otonashi] | WitL2 f0% s+2,w+8,sp+6,hp+5 w[Light Hello]
+  E Training: Turf (level 1) => Speed+11; Power+5; Skill Pts+6; Dance+13; Energy-19; bond Sweep Tosho+7
+  E Overwhelming Freedom [opts:(Sure, the weather puts her at a disadvantage,
+but...)|(It may seem that way for now, but—)|Mr. C.B.!|That's Mr. C.B. for you!] => Power+10; Wit+20; hint+1 Daring Strike; bond Mr. C.B. is maxed out
+T21 267/263/270/240/256 hp88/104 mot5 sp349 fans1225
+  C SpdL1 f0% s+12,p+7,sp+6,hp-19 w[Kitasan Black] | StaL2 f0% t+14,g+7,sp+5,hp-21 w[1046] | PowL1 f0% t+10,p+20,sp+12,hp-18 w[King Halo, Mr. C.B., Sweep Tosho, Light Hello] | GutL1 f0% s+2,p+2,g+9,sp+5,hp-20 w[Fine Motion] | WitL2 f0% s+2,w+8,sp+6,hp+5 w[Director Akikawa]
+  E Go for recreation with Light Hello
+  E Repose in the Lunar Mare [opts:How about we get something to eat first?|You shouldn't push yourself.|Was that your go-to pick?|Sound like those desserts were really popular.|Is something wrong?|You should eat first!|Let's hang out again when you're free.|I also find it hard to take breaks.] => Max Energy increased by 4; Energy recovered by 40; Mood went up; bond Light Hello+5
+T22 267/273/290/240/256 hp70/104 mot5 sp361 fans1225 -> 284/273/298/240/256 hp51 sp371
+  C SpdL1 f0% s+17,p+8,sp+10,hp-19 w[Fine Motion, Sweep Tosho] | StaL2 f0% t+14,g+7,sp+4,hp-21 | PowL1 f0% t+9,p+17,sp+6,hp-18 w[Kitasan Black, Light Hello] | GutL1 f0% s+2,p+2,g+8,sp+4,hp-20 w[Etsuko Otonashi] | WitL2 f0% s+2,w+8,sp+6,hp+5 w[1046]
+  E Training: Dirt (level 1) => Stamina+10; Power+20; Skill Pts+12; Dance+19; Energy-18; bond King Halo+7; bond Sweep Tosho+7; bond Light Hello+1; bond Mr. C.B. is maxed out
+T23 284/273/298/240/256 hp51/104 mot5 sp371 fans1225 -> 310/273/307/240/256 hp33 sp378
+  C SpdL2 f2% s+16,p+9,sp+7,hp-18 w[Kitasan Black, Light Hello, 1046] | StaL2 f1% t+17,g+8,sp+7,hp-21 w[Sweep Tosho] | PowL1 f1% t+7,p+12,sp+5,hp-20 w[Fine Motion!] | GutL1 f3% s+6,p+4,g+10,sp+7,hp-20 w[King Halo, Mr. C.B.] | WitL2 f0% s+2,w+8,sp+6,hp+5 w[Etsuko Otonashi]
+  E Training: Turf (level 1) => Speed+17; Power+8; Skill Pts+10; Dance+13; Visuals+13; Energy-19; bond Fine Motion+7; bond Sweep Tosho+7
+  E Training Level Up => Speed training leveled up
+  E First-Rate Coaching => Speed+10
+T24 310/273/307/244/256 hp33/104 mot5 sp382 fans1225 -> 335/288/337/264/276 hp23 sp563
+  C SpdL2 f33% s+17,p+9,sp+7,hp-20 w[Kitasan Black] | StaL2 f31% t+17,g+9,sp+7,hp-21 w[King Halo!, Mr. C.B.!, Director Akikawa] | PowL1 f32% t+6,p+11,sp+5,hp-20 w[1046] | GutL1 f34% s+3,p+3,g+11,sp+8,hp-20 w[Fine Motion, Sweep Tosho, Etsuko Otonashi] | WitL2 f0% s+2,w+8,sp+6,hp+5
+  E Training: Turf (level 2) => Speed+16; Power+9; Skill Pts+7; Dance+18; Energy-18; bond Kitasan Black+7; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E At Long Last... [opts:(Where... am I?)|...Huh?|(Turf...)|Get off the train.|...White stuff?|It did?] => Power+20
+  E Ready for a Challenge [opts:It sounds like you'll be able to find a whole new
+world.] => Guts+5
+  E Run in Hopeful S. (G1) => Competed as the number 1 favorite and placed 2nd; Agnes Tachyon placed 1st
+  E Solid Showing [opts:You gave it your all.|Wanted to take first?|We're gonna have to try even harder.|Let's make it happen together.|Together includes <i>them</i> too, I guess.] => Energy-10; Wit+10; Skill Pts+56
+  E The First Concert Begins!
+  E Lessons => Learned Dance Step Basics; Speed+5; Learned the song "Go This Way"; Hype Level is maxed out; Power Bonus+1; Learned Makeup Basics; Guts+5; Learned Dance Step Basics; Speed+5; Learned Dance Step Basics; Speed+5; Learned Audience Involvement Basics; Stamina+5
+  E 1st Concert Results
+  E The First Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+125; Gained 1000 fans
+T25 335/288/337/264/276 hp23/104 mot5 sp563 fans7353 -> 339/292/337/277/276 hp67 sp563
+  C SpdL2 f57% s+17,p+9,sp+7,hp-20 w[Kitasan Black, 1047] | StaL2 f55% t+18,g+9,sp+7,hp-21 w[Fine Motion, Mr. C.B., Director Akikawa, 1042] | PowL1 f56% t+6,p+11,sp+5,hp-20 w[Etsuko Otonashi, 1031] | GutL1 f59% s+3,p+3,g+11,sp+8,hp-20 w[Sweep Tosho, 1002, 1032, 1046] | WitL2 f13% s+4,w+11,sp+7,hp+5 w[King Halo, Light Hello]
+  E After the First Concert => New supporters joined!; Agnes Tachyon joined your cause!; Silence Suzuka joined your cause!
+  E New Supporters! => New supporters joined!; Zenno Rob Roy joined your cause!; Seeking the Pearl joined your cause!; Ines Fujin joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E New Year's Resolutions [opts:How about we take a walk for a change of
+pace?|Is something wrong, Cafe?|Let's enjoy some coffee.] => Energy recovered by 20
+  E Bonding with Light Hello: Letting Loose [opts:Someone's in high spirits.|And you had a little too much to drink?|...What?|I think we should head home...|Time to kick back and chow down!] => Energy recovered by 24; Guts+13; bond Light Hello is maxed out
+  E Concert Fever
+  E Lessons => Learned the song "Zero Is Where the Center Stands!"; Hype Level went up; Speed Bonus+1; Learned Expression Basics; Speed+4; Stamina+4
+T26 357/292/347/277/276 hp47/104 mot5 sp570 fans7353 -> 378/292/347/277/292 hp55 sp596
+  C SpdL2 f6% s+20,p+11,sp+9,hp-12 w[Kitasan Black, Light Hello, 1042] | StaL2 f6% t+14,g+7,sp+5,hp-21 w[1032] | PowL1 f7% t+6,p+11,sp+5,hp-20 w[Etsuko Otonashi, 1046] | GutL1 f9% s+5,p+5,g+12,sp+9,hp-20 w[King Halo, Sweep Tosho, Director Akikawa, 1002, 1047] | WitL2 f0% s+5,w+15,sp+11,hp+8 w[Fine Motion, Mr. C.B., 1031]
+  E Training: Turf (level 2) => Speed+18; Power+10; Skill Pts+7; Dance+14; Visuals+14; Energy-20; bond Kitasan Black+7
+  E First-Rate Advice => Speed+15; Skill Pts+15
+  E Training: Study (level 2) => Speed+6; Wit+16; Skill Pts+11; Passion+10; Composure+10; Energy recovered by 8; bond Fine Motion+7; bond Mr. C.B. is maxed out
+  E Training Level Up => Wit training leveled up
+  E Goal Achieved: Change of Heart => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+25; bond Director Akikawa+4
+T27 381/295/350/280/295 hp55/104 mot5 sp621 fans7353 -> 399/305/360/280/295 hp35 sp628
+  C SpdL2 f0% s+17,p+9,sp+7,hp-20 w[Kitasan Black, Director Akikawa] | StaL2 f0% t+19,g+10,sp+10,hp-21 w[Mr. C.B., Sweep Tosho, Etsuko Otonashi, 1046] | PowL1 f0% t+7,p+12,sp+5,hp-20 w[Fine Motion] | GutL1 f0% s+5,p+5,g+12,sp+7,hp-18 w[King Halo!, Light Hello, 1031, 1032, 1047] | WitL3 f0% s+2,w+10,sp+6,hp+5 w[1002, 1042]
+  E Master Trainer => Stamina+10
+  E Training: Turf (level 2) => Speed+18; Power+10; Skill Pts+7; Dance+12; Visuals+12; Energy-20; bond Kitasan Black+7; bond Director Akikawa+2
+  E Director's Appraisal => Skill Pts+2; bond Director Akikawa+5
+T28 399/305/360/280/295 hp35/104 mot5 sp630 fans7353 -> 431/305/374/280/295 hp23 sp640
+  C SpdL2 f20% s+23,p+13,sp+10,hp-12 w[Fine Motion, Kitasan Black, Light Hello, 1031, 1046] | StaL2 f27% t+18,g+9,sp+7,hp-21 w[Sweep Tosho, 1047] | PowL1 f27% t+6,p+11,sp+5,hp-20 w[Director Akikawa, 1002, 1032] | GutL1 f30% s+2,p+2,g+8,sp+4,hp-20 | WitL3 f0% s+4,w+14,sp+9,hp+8 w[Mr. C.B., Etsuko Otonashi]
+  E Lessons => Learned the song "Hey, Guess What!"; Hype Level went up; Guts Bonus+2; Learned Dance Step Intermediate Class; Speed+8
+T29 431/305/374/280/295 hp23/104 mot5 sp640 fans7353 -> 431/315/374/280/295 hp23 sp640
+  E Training: Turf (level 2) => Speed+24; Power+14; Skill Pts+10; Dance+24; Vocals+24; Energy-12; bond Fine Motion+7; bond Kitasan Black+2; bond Light Hello is maxed out
+  E Training Level Up => Speed training leveled up
+  E Dance Lesson [opts:Let's try switching to a ballad.|Huh? Where... am I?] => Stamina+10
+  E Before the Yayoi Sho
+T30 434/315/377/283/298 hp23/104 mot5 sp683 fans16975 -> 434/315/377/298/298 hp23 sp683
+  C SpdL3 f58% s+19,p+7,sp+9,hp-21 w[Sweep Tosho, Etsuko Otonashi] | StaL2 f55% t+17,g+9,sp+6,hp-21 w[Fine Motion!, Director Akikawa, 1002, 1046] | PowL1 f56% t+8,p+16,sp+6,hp-20 w[Kitasan Black, 1031, 1042] | GutL1 f41% s+4,p+4,g+11,sp+6,hp-18 w[King Halo, Light Hello, 1047] | WitL3 f18% s+5,w+15,sp+10,hp+8 w[Mr. C.B., 1032]
+  E Run in Yayoi Sho (G2) => Competed as the number 1 favorite and won; Agnes Tachyon placed 4th
+  E After the Yayoi Sho: Guidepost => Speed+3; Power+3; Guts+3; Wit+3; Skill Pts+43; hint+1 Maverick ○; bond Director Akikawa+4
+  E Reminiscent Clover [opts:Me?|What are "reminiscent clovers"?|The final straight.] => Guts+15; bond Fine Motion+5
+T31 434/315/377/298/298 hp28/104 mot5 sp683 fans16975 -> 434/350/444/298/298 hp28 sp683
+  C SpdL3 f45% s+13,p+5,sp+5,hp-21 w[Etsuko Otonashi, 1002, 1046] | StaL2 f30% t+17,g+9,sp+6,hp-18 w[Light Hello, 1031, 1032] | PowL1 f43% t+8,p+15,sp+6,hp-20 w[Kitasan Black, 1042] | GutL1 f46% s+5,p+5,g+13,sp+9,hp-20 w[King Halo, Fine Motion, Sweep Tosho] | WitL3 f8% s+5,w+15,sp+10,hp+8 w[Mr. C.B., 1047]
+  E Training: Study (level 3) => Failed training; Energy recovered by 5
+  E Whose Wish?
+  E Inspiration
+  E Spark of Inspiration => Stamina cap+5; Stamina+35; Power cap+10; Power+67; hint+2 Scramble; hint+5 Glittering Star; hint+3 After-School Stroll; hint+3 All I've Got; hint+3 Slick Surge
+  E Inspiration
+T32 440/350/444/298/314 hp36/104 mot5 sp693 fans16975 -> 440/360/444/302/314 hp36 sp712
+  C SpdL3 f27% s+19,p+9,sp+7,hp-21 w[Kitasan Black, 1047] | StaL2 f17% t+17,g+9,sp+6,hp-18 w[Light Hello, 1002, 1046] | PowL1 f25% t+8,p+15,sp+6,hp-20 w[King Halo, 1031, 1032, 1042] | GutL1 f28% s+2,p+2,g+8,sp+4,hp-20 w[Director Akikawa] | WitL3 f0% s+5,w+17,sp+11,hp+8 w[Fine Motion, Mr. C.B.]
+  E Training: Study (level 3) => Speed+6; Wit+16; Skill Pts+10; Passion+10; Visuals+10; Energy recovered by 8; bond Mr. C.B. is maxed out
+  E The Visitor [opts:You don't mean...|Let's wait until morning.|Thank you for protecting me all night.] => Stamina+10; Skill Pts+15
+  E Lessons => Learned Visuals Research Basics; Guts+4; Skill Pts+4
+T33 446/360/444/302/332 hp44/104 mot5 sp723 fans16975 -> 446/360/444/302/337 hp44 sp723
+  C SpdL3 f13% s+19,p+7,sp+9,hp-21 w[Sweep Tosho] | StaL2 f10% t+16,g+8,sp+5,hp-21 w[Fine Motion, 1042] | PowL1 f11% t+6,p+11,sp+5,hp-20 w[Director Akikawa, 1031] | GutL1 f13% s+6,p+4,g+11,sp+8,hp-20 w[King Halo, Mr. C.B., 1002, 1047] | WitL3 f0% s+3,w+15,sp+9,hp+5 w[Kitasan Black, Light Hello, 1032, 1046]
+  E Training: Study (level 3) => Speed+6; Wit+18; Skill Pts+11; Visuals+10; Composure+10; Energy recovered by 8; bond Fine Motion+7; bond Mr. C.B. is maxed out
+  E Stepping Back => Wit+5
+T34 466/365/452/302/337 hp23/104 mot5 sp732 fans16975
+  C SpdL3 f58% s+19,p+9,sp+7,hp-21 w[Kitasan Black, 1031] | StaL2 f55% t+15,g+7,sp+5,hp-21 w[1002, 1046] | PowL1 f56% t+7,p+13,sp+7,hp-20 w[Mr. C.B.!, 1032, 1042] | GutL1 f59% s+2,p+2,g+8,sp+4,hp-20 w[Director Akikawa] | WitL3 f18% s+6,w+16,sp+12,hp+5 w[King Halo, Fine Motion, Sweep Tosho, 1047]
+  E Training: Turf (level 3) => Speed+20; Power+8; Skill Pts+9; Dance+13; Visuals+13; Energy-21; bond Sweep Tosho+4
+  E Giving Up => Stamina+5
+T35 473/365/452/302/354 hp28/104 mot5 sp744 fans16975 -> 473/365/452/302/354 hp28 sp744
+  C SpdL3 f45% s+19,p+9,sp+7,hp-21 w[Kitasan Black] | StaL2 f42% t+16,g+8,sp+5,hp-21 w[Fine Motion, Etsuko Otonashi] | PowL1 f30% t+8,p+16,sp+6,hp-18 w[King Halo, Light Hello, 1032] | GutL1 f46% s+5,p+3,g+12,sp+10,hp-20 w[Mr. C.B., Sweep Tosho, 1002, 1042] | WitL3 f8% s+2,w+10,sp+6,hp+5 w[Director Akikawa, 1031, 1046]
+  E Training: Study (level 3) => Speed+7; Wit+17; Skill Pts+12; Composure+13; Energy recovered by 5; bond King Halo+7; bond Fine Motion+7; bond Sweep Tosho is maxed out
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+T36 473/365/452/315/354 hp68/104 mot5 sp744 fans16975 -> 511/397/484/325/382 hp61 sp898
+  C SpdL3 f0% s+22,p+9,sp+11,hp-13 w[Sweep Tosho, Light Hello, 1047] | StaL2 f0% t+15,g+7,sp+5,hp-21 w[1002, 1046] | PowL1 f0% t+7,p+14,sp+5,hp-20 w[King Halo, 1032] | GutL1 f0% s+3,p+4,g+11,sp+6,hp-20 w[Kitasan Black, Director Akikawa, 1042] | WitL3 f0% s+5,w+17,sp+11,hp+8 w[Fine Motion, Mr. C.B., 1031]
+  E Go for recreation with Light Hello
+  E Tycho's Radiance [opts:Anything catch your eye in particular?|...The flow?|That's a unique way of looking at it.|I think that drive in itself is a talent.|It's a little rough.|Th-thank you very much.|You're exaggerating!|I think your piece is amazing.|But you've depicted the foliage very well.|The use of color here is excellent.|See? What did I tell you?] => Energy recovered by 40; Mood remains Great; Guts+13; bond Light Hello is maxed out
+  E A Demon's Whisper [opts:Huh?|Let's take part in the experiment!] => Energy-15; Speed+10; Stamina+10
+  E Training: Study (level 3) => Speed+6; Wit+18; Skill Pts+11; Visuals+12; Composure+12; Energy recovered by 8; bond Fine Motion+7; bond Mr. C.B. is maxed out
+  E Training Level Up => Wit training leveled up
+  E The Second Concert Begins!
+  E Lessons => Learned the song "Our Blue Bird Days"; Hype Level went up; Hype Level is maxed out; Speed Bonus+2; Learned Expression Basics; Speed+4; Stamina+4; Learned Audience Involvement Intermediate Class; Stamina+8; Learned the song "Here Comes Our Time"; Hype Level is maxed out; Power+22; Learned Watch a Mid-Career Idol's Concert; Skill Pts+8; Learned Dance Step Intermediate Class; Speed+8
+  E 2nd Concert Results
+  E The Second Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+135; Gained 2000 fans
+T37 511/397/484/325/382 hp61/104 mot5 sp898 fans18975 -> 521/397/484/325/401 hp66 sp907
+  C SpeedL5 f0% s+16,p+8,sp+5,hp-25 w[Fine Motion] | StaminaL5 f0% t+21,g+11,sp+6,hp-26 w[Mr. C.B., 1026] | PowerL5 f0% t+11,p+18,sp+5,hp-26 w[1002, 1032, 1050, 1063] | GutsL5 f0% s+7,p+7,g+19,sp+8,hp-26 w[King Halo, Sweep Tosho, 1031] | WitL5 f0% hp+5,s+7,w+18,sp+9 w[Kitasan Black, Light Hello, 1042, 1047]
+  E Movements of the Heart => New supporters joined!; Mihono Bourbon joined your cause!
+  E New Supporters! => New supporters joined!; Ikuno Dictus joined your cause!; Narita Taishin joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 2) Begins!
+T38 521/397/484/329/401 hp66/104 mot5 sp911 fans18975
+  C SpeedL5 f0% s+25,p+15,sp+8,hp-15 w[Kitasan Black, Light Hello] | StaminaL5 f0% t+25,g+12,sp+8,hp-26 w[Sweep Tosho, 1046, 1050] | PowerL5 f0% t+10,p+17,sp+5,hp-26 w[1026, 1031] | GutsL5 f0% s+4,p+4,g+15,sp+5,hp-26 w[1032, 1047, 1063] | WitL5 f0% hp+11,s+18,w+34,sp+18 w[King Halo, Fine Motion, Mr. C.B., 1002, 1042]
+  E Training: SeaTraining5 (level 5) => Speed+10; Wit+19; Skill Pts+9; Passion+19; Energy recovered by 5; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Visuals+20; bond Light Hello is maxed out
+T39 543/397/484/329/438 hp77/104 mot5 sp930 fans18975
+  C SpeedL5 f0% s+42,p+24,sp+17,hp-15 w[Sweep Tosho, Kitasan Black, Light Hello, 1032] | StaminaL5 f0% t+20,g+10,sp+5,hp-26 w[1031, 1042] | PowerL5 f0% t+14,p+25,sp+7,hp-26 w[King Halo, Fine Motion, 1026, 1050, 1063] | GutsL5 f0% s+5,p+4,g+15,sp+6,hp-26 w[Mr. C.B., 1046] | WitL5 f0% hp+5,s+5,w+12,sp+6 w[1002]
+  E Training: SeaTraining5 (level 5) => Speed+22; Wit+37; Skill Pts+19; Dance+20; Visuals+20; Energy recovered by 11; bond King Halo+7; bond Fine Motion+7; bond Mr. C.B. is maxed out
+T40 590/397/510/329/438 hp62/104 mot5 sp948 fans18975 -> 612/397/520/329/475 hp73 sp967
+  C SpeedL5 f0% s+23,p+13,sp+7,hp-25 w[Kitasan Black, 1063] | StaminaL5 f0% t+20,g+10,sp+5,hp-26 w[1031, 1042] | PowerL5 f0% t+9,p+16,sp+5,hp-26 w[1050] | GutsL5 f0% s+5,p+5,g+18,sp+8,hp-26 w[Sweep Tosho, 1032, 1046, 1047] | WitL5 f0% hp+11,s+18,w+34,sp+18 w[King Halo, Fine Motion, Mr. C.B., 1002, 1026]
+  E Training: SeaTraining1 (level 5) => Speed+47; Power+26; Skill Pts+18; Dance+25; Vocals+25; Energy-15; bond Sweep Tosho is maxed out; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E At Summer Camp (Year 2) [opts:Yes, I want to know more about her.|You said your friend "leads" you. What does
+that mean?|...Is she still the only one?|Lavender|What?!] => Power+10
+T41 612/397/525/334/480 hp73/104 mot5 sp967 fans18975
+  C SpdL3 f0% s+30,p+13,sp+13,hp-21 w[King Halo, Sweep Tosho, 1047] | StaL2 f0% t+21,g+10,sp+7,hp-21 w[Fine Motion, Kitasan Black, 1046] | PowL1 f0% t+6,p+11,sp+5,hp-20 w[1002, 1050] | GutL1 f0% s+4,p+3,g+11,sp+7,hp-20 w[Mr. C.B., 1026, 1031, 1032, 1063] | WitL4 f0% s+3,w+11,sp+6,hp+5 w[Etsuko Otonashi, 1042]
+  E Training: SeaTraining5 (level 5) => Speed+22; Wit+37; Skill Pts+19; Dance+20; Passion+20; Energy recovered by 11; bond King Halo+7; bond Fine Motion+7; bond Mr. C.B. is maxed out
+  E Summer Camp (Year 2) Ends [opts:...I learned a few things.] => Power+5; Guts+5; Wit+5
+T42 647/397/540/334/480 hp52/104 mot5 sp981 fans18975 -> 650/400/543/337/480 hp104 sp1024
+  E Training: Turf (level 3) => Speed+35; Power+15; Skill Pts+14; Dance+18; Visuals+18; Energy-21; bond King Halo is maxed out; bond Sweep Tosho is maxed out
+  E Lovely Training Weather ♪ [opts:It's important to train <i>and</i> have fun!] => Acquired Practice Perfect ○; bond Fine Motion+3
+  E Lessons => Learned Relaxing Body Massage; Energy recovered by 30; Learned Relaxing Body Massage; Energy recovered by 22
+  E Before the St. Lite Kinen
+  E Run in St. Lite Kinen (G2) => Competed as the number 1 favorite and won
+  E After the St. Lite Kinen: Sixth Sense => Speed+3; Stamina+3; Power+3; Guts+3; Skill Pts+43; bond Director Akikawa+4
+T43 650/400/543/337/480 hp104/104 mot5 sp1024 fans28865 -> 659/400/543/337/501 hp104 sp1035
+  C SpdL3 f0% s+12,p+5,sp+5,hp-21 w[Etsuko Otonashi, 1042] | StaL2 f0% t+14,g+7,sp+4,hp-21 | PowL1 f0% t+7,p+14,sp+5,hp-20 w[King Halo, 1050] | GutL1 f0% s+4,p+6,g+14,sp+10,hp-20 w[Sweep Tosho, Kitasan Black!, Director Akikawa, 1031, 1032] | WitL4 f0% s+6,w+19,sp+10,hp+8 w[Fine Motion!, 1002, 1026, 1047, 1063]
+  E How to Get Across to You
+  E Even if I Ruffle Feathers [opts:It's nothing serious...|Some role model I am...|Yeah, I should get a taxi and head home soon.] => hint+1 Early Start; bond Mr. C.B. is maxed out
+T44 659/400/543/337/501 hp104/104 mot5 sp1045 fans28865 -> 675/400/543/337/509 hp104 sp1053
+  E Training: Study (level 4) => Speed+9; Wit+21; Skill Pts+11; Passion+18; Composure+18; Energy is full; bond Fine Motion is maxed out
+  E A Hint for Growth => hint+1 Fall Runner ○; bond Fine Motion is maxed out
+  E Lovely Concert Weather ♪ => Energy is full; Skill Pts+10
+  E Lessons => Learned the song "Sunbeam Cheer"; Hype Level went up; Wit Bonus+2; Learned Watch a Mid-Career Idol's Concert; Skill Pts+8; Learned Dance Step Intermediate Class; Speed+8; Learned the song "Grow Up and Shine!"; Hype Level went up; Skill Pts Bonus+3; Learned Composure Training Intermediate Class; Wit+8; Learned Dance Step Intermediate Class; Speed+8
+  E Before the Kikuka Sho
+  E Run in Kikuka Sho (G1) => Competed as the number 1 favorite and won
+T45 678/403/546/340/512 hp104/104 mot5 sp1109 fans50843
+  C SpdL3 f0% s+13,p+5,sp+5,hp-21 w[Director Akikawa, 1002, 1050] | StaL2 f0% t+16,g+8,sp+5,hp-18 w[Light Hello, 1032] | PowL1 f0% t+6,p+10,sp+4,hp-20 w[Etsuko Otonashi] | GutL1 f0% s+3,p+5,g+13,sp+7,hp-20 w[Fine Motion, Kitasan Black, 1026, 1046, 1063] | WitL4 f0% s+12,w+25,sp+17,hp+8 w[King Halo, Mr. C.B., Sweep Tosho, 1031, 1042]
+  E After the Kikuka Sho: Fruition => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+T46 694/403/546/340/541 hp104/104 mot5 sp1130 fans50843 -> 700/403/556/340/543 hp104 sp1134
+  C SpdL3 f0% s+21,p+9,sp+7,hp-13 w[King Halo, Light Hello, 1031] | StaL2 f0% t+22,g+11,sp+11,hp-21 w[Fine Motion, Mr. C.B., Sweep Tosho, Director Akikawa, 1002] | PowL1 f0% t+8,p+16,sp+6,hp-20 w[Kitasan Black, 1046, 1047] | GutL1 f0% s+2,p+2,g+9,sp+5,hp-20 w[1032, 1063] | WitL4 f0% s+3,w+11,sp+6,hp+5 w[Etsuko Otonashi, 1042, 1050]
+  E Training: Study (level 4) => Speed+16; Wit+29; Skill Pts+21; Passion+18; Composure+18; Energy is full; bond King Halo is maxed out; bond Mr. C.B. is maxed out; bond Sweep Tosho is maxed out
+  E Chasing Brilliance [opts:All good. You're really getting into this.|Satono Diamond's?|Why not get some advice?] => Mood remains Great; Speed+2; Power+2; Wit+2; bond Kitasan Black is maxed out
+  E Lessons => Learned the song "Run for Our Dream!"; Hype Level went up; Hype Level is maxed out; Skill Pts Bonus+2; Learned Group Lesson Intermediate; hint+2 Masterful Gambit; Learned Vocal Theory Basics; Power+4; Skill Pts+4; Learned Dancing and Singing Basics; Speed+4; Power+4
+T47 725/403/567/340/543 hp91/104 mot5 sp1147 fans50843 -> 763/403/584/340/543 hp70 sp1168
+  C SpdL3 f0% s+33,p+15,sp+15,hp-21 w[King Halo, Sweep Tosho, 1032, 1047, 1063] | StaL2 f0% t+16,g+8,sp+5,hp-21 w[Fine Motion, Etsuko Otonashi, 1042] | PowL1 f0% t+6,p+10,sp+4,hp-20 w[Director Akikawa] | GutL1 f0% s+3,p+3,g+10,sp+6,hp-18 w[Light Hello, 1031, 1046] | WitL4 f0% s+4,w+14,sp+8,hp+5 w[Kitasan Black, 1002, 1026]
+  E Training: Turf (level 3) => Speed+25; Power+11; Skill Pts+13; Dance+20; Vocals+20; Energy-13; bond King Halo is maxed out; bond Light Hello is maxed out
+  E A "Good Singer" [opts:"Make Debut"?|You're a good singer.|Sounds like she was a strict judge.|Really?] => Vocals+20
+T48 763/403/584/340/543 hp70/104 mot5 sp1168 fans50843 -> 776/416/597/353/556 hp90 sp1374
+  E Training: Turf (level 3) => Speed+38; Power+17; Skill Pts+21; Dance+24; Passion+24; Energy-21; bond King Halo is maxed out; bond Sweep Tosho is maxed out
+  E Training Level Up => Speed training leveled up
+  E Proposal! A New Single [opts:...A single?|Why not get a taste of Falco's day-to-day life?] => Passion+20; bond Director Akikawa+10
+  E Lessons => Learned Facial-Slimming Massage; Energy recovered by 20; Learned the song "Hoppity Sunny Days♪"; Hype Level is maxed out; Stamina Bonus+2
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; T.M. Opera O placed 2nd; Meisho Doto placed 4th
+  E After the Arima Kinen: Phenomenon => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; hint+1 Outer Swell; bond Director Akikawa+4
+  E The Third Concert Begins!
+  E 3rd Concert Results
+  E The Third Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+150; Gained 5500 fans
+T49 776/416/597/353/556 hp90/104 mot5 sp1374 fans109803 -> 813/424/621/361/564 hp76 sp1389
+  C SpdL4 f0% s+25,p+14,sp+9,hp-14 w[Kitasan Black, Light Hello, 1050, 1063] | StaL2 f0% t+14,g+7,sp+5,hp-21 w[1047] | PowL1 f0% t+8,p+16,sp+6,hp-20 w[King Halo!, 1032, 1042, 1046, 1043] | GutL1 f0% s+4,p+3,g+11,sp+9,hp-20 w[Mr. C.B., Sweep Tosho, Etsuko Otonashi] | WitL4 f0% s+6,w+18,sp+10,hp+8 w[Fine Motion!, Director Akikawa, 1002, 1026, 1031]
+  E New Supporters! => New supporters joined!; Shinko Windy joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E New Year's Shrine Visit [opts:She said she was too busy.|...?!|A body covered in scales.] => Speed+8; Stamina+8; Power+8; Guts+8; Wit+8
+T50 813/424/621/361/564 hp96/104 mot5 sp1389 fans109803 -> 813/429/621/361/564 hp104 sp1389
+  C SpdL4 f0% s+18,p+7,sp+7,hp-23 w[Mr. C.B., 1031, 1042, 1047, 1050] | StaL2 f0% t+20,g+10,sp+6,hp-21 w[Kitasan Black, Etsuko Otonashi, 1002, 1026, 1032] | PowL1 f0% t+7,p+13,sp+7,hp-20 w[Sweep Tosho] | GutL1 f0% s+2,p+2,g+8,sp+5,hp-20 w[1046] | WitL4 f0% s+6,w+13,sp+7,hp+5 w[King Halo, 1043, 1063]
+  E Training: Turf (level 4) => Speed+29; Power+16; Skill Pts+15; Dance+24; Passion+24; Energy-14; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E Raffle Time! [opts:What kind of fable?|Let's eat it!] => Energy recovered by 20
+  E Paying It Forward [opts:Cooling patches?|Let me help you carry all that.|I'll put the get-well-soon gifts over here.|Guess you'd better get well soon!] => Energy recovered by 8; Mood remains Great; bond Kitasan Black is maxed out
+  E Ready for a Challenge [opts:It sounds like you'll be able to find a whole new
+world.] => Stamina+5
+T51 813/439/621/361/564 hp89/104 mot5 sp1432 fans121658 -> 842/439/634/361/564 hp66 sp1447
+  C SpdL4 f0% s+25,p+11,sp+9,hp-23 w[King Halo, Mr. C.B., 1026, 1050] | StaL2 f0% t+21,g+10,sp+7,hp-21 w[Fine Motion, Kitasan Black, Etsuko Otonashi, 1043] | PowL1 f0% t+7,p+12,sp+5,hp-20 w[1002, 1031, 1046] | GutL1 f0% s+2,p+2,g+8,sp+5,hp-20 w[1063] | WitL4 f0% s+5,w+16,sp+11,hp+5 w[Sweep Tosho, Light Hello, 1042, 1047]
+  E Run in American JCC (G2) => Competed as the number 1 favorite and won
+  E Etsuko's Elated Coverage [opts:It's all thanks to her hard work.] => Energy-15; Mood remains Great; Stamina+10; Skill Pts+43; Gained 500 fans; bond Etsuko Otonashi+15
+  E Can You Sing?
+  E Valentine's Day [opts:I can't.|That's right...|The difference is that <i>you</i> believe in your
+friend, Cafe.|Yes...|I can't.|...I don't know.|I don't think so.] => Chasing After You leveled up
+T52 842/439/634/361/564 hp66/104 mot5 sp1447 fans121658 -> 868/439/647/381/564 hp42 sp1460
+  C SpdL4 f0% s+22,p+11,sp+7,hp-14 w[King Halo, Light Hello] | StaL2 f0% t+15,g+7,sp+6,hp-21 w[Mr. C.B.!] | PowL1 f0% t+9,p+15,sp+8,hp-20 w[Fine Motion, Sweep Tosho, Etsuko Otonashi, 1026] | GutL1 f0% s+3,p+3,g+10,sp+6,hp-20 w[1002, 1031, 1032, 1047, 1063] | WitL4 f0% s+5,w+16,sp+9,hp+5 w[Kitasan Black, 1042, 1043, 1046, 1050]
+  E Training: Turf (level 4) => Speed+29; Power+13; Skill Pts+15; Visuals+22; Composure+22; Energy-23; bond King Halo is maxed out; bond Mr. C.B. is maxed out
+  E Past Regret
+  E A Pulse-Pounding Paranormal Tour [opts:What's going on?|...Huh?|Investigate through the night.|Why not?] => Energy-10; Guts+20
+T53 868/439/647/385/564 hp42/104 mot5 sp1464 fans121658 -> 891/439/657/385/589 hp50 sp1481
+  C SpdL4 f15% s+14,p+6,sp+5,hp-23 w[Director Akikawa, 1031, 1063] | StaL2 f12% t+15,g+7,sp+6,hp-21 w[Mr. C.B.] | PowL1 f8% t+10,p+19,sp+7,hp-18 w[Kitasan Black, Light Hello, 1043, 1047, 1050] | GutL1 f15% s+2,p+2,g+10,sp+7,hp-20 w[Sweep Tosho, Etsuko Otonashi] | WitL4 f0% s+9,w+21,sp+11,hp+8 w[King Halo, Fine Motion!, 1026, 1032, 1042]
+  E Training: Turf (level 4) => Speed+26; Power+13; Skill Pts+13; Dance+18; Vocals+18; Energy-14; bond King Halo is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Passion+20; bond Light Hello is maxed out
+  E We Walk Together [opts:I'll try looking outside.|Don't you need to prepare for the race?|The race is about to start!|All right, but next time I say you need to go,
+<i>you need to go!</i>|There's no time left to waste!|Heave-ho!] => Speed+10; Power+10; hint+3 Professor of Curvature; bond Kitasan Black is maxed out
+T54 891/439/657/385/589 hp50/104 mot5 sp1481 fans121658 -> 928/439/678/385/589 hp27 sp1497
+  C SpdL4 f2% s+32,p+19,sp+10,hp-23 w[King Halo, Kitasan Black, 1043] | StaL2 f0% t+20,g+10,sp+8,hp-18 w[Sweep Tosho, Light Hello, 1063] | PowL1 f0% t+7,p+13,sp+6,hp-20 w[Fine Motion, 1031, 1047] | GutL1 f2% s+2,p+2,g+9,sp+5,hp-20 w[Director Akikawa, 1026, 1032, 1046] | WitL4 f0% s+7,w+18,sp+10,hp+8 w[Mr. C.B., 1002, 1042]
+  E Training: Study (level 4) => Speed+13; Wit+25; Skill Pts+17; Passion+18; Visuals+18; Energy recovered by 8; bond King Halo is maxed out; bond Fine Motion is maxed out
+  E A Hint for Growth => hint+1 Right-Handed ○; bond Fine Motion is maxed out
+T55 928/439/678/385/589 hp27/104 mot5 sp1497 fans121658 -> 928/474/739/385/589 hp22 sp1522
+  C SpdL5 f47% s+25,p+13,sp+7,hp-25 w[King Halo, Fine Motion, 1050] | StaL2 f42% t+18,g+9,sp+8,hp-21 w[Sweep Tosho, Etsuko Otonashi, 1043, 1046] | PowL1 f43% t+8,p+15,sp+6,hp-20 w[Kitasan Black, 1063] | GutL1 f32% s+5,p+3,g+12,sp+8,hp-18 w[Mr. C.B., Light Hello, 1026, 1042, 1047] | WitL4 f8% s+3,w+11,sp+6,hp+5 w[Director Akikawa, 1002, 1031]
+  E Training: Turf (level 4) => Speed+37; Power+21; Skill Pts+16; Dance+19; Composure+19; Energy-23; bond King Halo is maxed out; bond Kitasan Black is maxed out
+  E Training Level Up => Speed training leveled up
+  E A Stage Where You Shine
+  E Inspiration
+  E Spark of Inspiration => Stamina cap+5; Stamina+35; Power cap+10; Power+61; Turf Aptitude went up; hint+5 Competitive Spirit ○; hint+4 1,500,000 CC
+  E Inspiration
+  E Fan Fest [opts:...|What about the other customers?|Are you out of stock?] => Energy-5; Skill Pts+25
+  E Go for recreation with Light Hello
+  E Hidden Beneath the Regolith [opts:I bet it'll give you some inspiration.|Uh, I see...|I see you're a fan.|But why?|There's nothing to be embarrassed about.|It's good to have your passions.|Y-you really think so?] => Energy recovered by 80; Mood remains Great; bond Light Hello is maxed out
+T56 928/474/739/390/599 hp92/104 mot5 sp1537 fans121658 -> 940/478/751/430/609 hp92 sp1549
+  E Lovely Racing Weather ♪ => Energy-10; Guts+5; Wit+10; Skill Pts+15; hint+3 Speed Star
+  E Lessons => Learned Mic Performance Basics; Stamina+4; Wit+4; Learned Idol History Intermediate Class; Wit+6; Skill Pts+6; Learned the song "Seven Colors Scenery"; Hype Level went up; Power Bonus+2; Learned Makeup Advanced Class; Guts+12; Learned Vocal Training Advanced Class; Power+12; Learned the song "Sky-Blue Spring"; Hype Level went up; Guts+22; Learned Visuals Research Intermediate Class; Guts+6; Skill Pts+6; Learned Dance Step Advanced Class; Speed+12
+  E Before the Tenno Sho (Spring)
+T57 941/479/752/431/610 hp92/104 mot5 sp1605 fans128093
+  C SpdL5 f0% s+25,p+13,sp+7,hp-25 w[King Halo, 1026, 1031, 1046, 1047] | StaL2 f0% t+16,g+8,sp+5,hp-21 w[Fine Motion, Director Akikawa, 1050] | PowL1 f0% t+8,p+13,sp+7,hp-20 w[Sweep Tosho, Etsuko Otonashi, 1043] | GutL1 f0% s+2,p+2,g+8,sp+5,hp-20 w[1002] | WitL4 f0% s+10,w+25,sp+15,hp+8 w[Mr. C.B.!, Kitasan Black, Light Hello, 1032, 1042]
+  E Run in Tenno Sho (Spring) (G1) => Competed as the number 1 favorite and placed 3rd; Special Week placed 2nd
+  E After the Tenno Sho (Spring): Flying => Speed+1; Stamina+1; Power+1; Guts+1; Wit+1; Skill Pts+56; bond Director Akikawa+4
+T58 955/489/752/435/645 hp100/104 mot5 sp1635 fans128093 -> 969/489/752/439/677 hp104 sp1661
+  C SpdL5 f0% s+15,p+7,sp+5,hp-25 w[1002, 1026] | StaL2 f0% t+14,g+7,sp+4,hp-21 | PowL1 f0% t+8,p+16,sp+8,hp-20 w[King Halo, Mr. C.B., 1043, 1050] | GutL1 f0% s+3,p+5,g+12,sp+6,hp-20 w[Kitasan Black, Director Akikawa, 1046, 1047, 1063] | WitL5 f0% s+10,w+27,sp+16,hp+8 w[Fine Motion, Sweep Tosho!, Light Hello, 1031, 1042]
+  E Training: Study (level 4) => Speed+14; Wit+29; Skill Pts+21; Passion+20; Composure+20; Energy recovered by 8; bond Mr. C.B. is maxed out; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E A Hint for Growth => Wit+6; Skill Pts+5; bond Mr. C.B. is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E Training Level Up => Wit training leveled up
+  E A Stage Where We Shine
+  E Parting Ways => Stamina+10
+  E Training: Study (level 5) => Speed+14; Wit+32; Skill Pts+22; Visuals+22; Composure+22; Energy recovered by 4; bond Fine Motion is maxed out; bond Sweep Tosho is maxed out; bond Light Hello is maxed out
+  E A Hint for Growth => hint+1 Prudent Positioning; bond Sweep Tosho is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E Extra Training [opts:Sure!] => Energy-5; Wit+5; bond Director Akikawa+5
+T59 969/489/752/439/682 hp99/104 mot5 sp1661 fans128093 -> 969/512/752/452/682 hp81 sp1675
+  C SpdL5 f0% s+19,p+9,sp+6,hp-25 w[Fine Motion, Director Akikawa, 1031, 1047, 1063] | StaL2 f0% t+21,g+10,sp+9,hp-18 w[King Halo!, Mr. C.B.!, Light Hello, 1002] | PowL1 f0% t+7,p+12,sp+5,hp-20 w[1026, 1042, 1046, 1050] | GutL1 f0% s+3,p+5,g+12,sp+9,hp-20 w[Sweep Tosho!, Kitasan Black] | WitL5 f0% s+4,w+12,sp+6,hp+5 w[Etsuko Otonashi]
+  E Summer Plans [opts:Summer camp!|Got it!|That makes sense.]
+  E Training: Pool (level 2) => Stamina+23; Guts+13; Skill Pts+14; Passion+20; Energy-18; bond King Halo is maxed out; bond Mr. C.B. is maxed out; bond Light Hello is maxed out
+  E A Hint for Growth => hint+3 Strategist; bond Mr. C.B. is maxed out
+T60 969/512/752/452/682 hp86/104 mot5 sp1675 fans128093 -> 1000/559/765/477/723 hp86 sp1903
+  E Extra Training [opts:It's getting late. How about another time?] => Energy recovered by 5
+  E Lessons => Learned the song "Dream Sky"; Hype Level went up; Hype Level is maxed out; Wit+22; Learned Expression Intermediate Class; Speed+6; Stamina+6; Learned Visuals Research Intermediate Class; Guts+6; Skill Pts+6; Learned Dance Step Advanced Class; Speed+12; Learned Group Lesson Basics; hint+1 Straightaway Spurt; Learned the song "The World's at Our Whim"; Hype Level is maxed out; Stamina+22; Learned Flexibility Intermediate Class; Guts+6; Wit+6; Learned Yoga Intermediate Class; Stamina+6; Skill Pts+6
+  E Before the Takarazuka Kinen
+  E Run in Takarazuka Kinen (G1) => Competed as the number 1 favorite and won; Silence Suzuka placed 2nd
+  E After the Takarazuka Kinen: Realm of
+the Gods => Speed+3; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+  E The Fourth Concert Begins!
+  E 4th Concert Results
+  E The Fourth Concert Ends! => Speed+10; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+160; Gained 6500 fans; hint+1 On the Way to Our Dream
+T61 1000/559/765/477/723 hp86/104 mot5 sp1903 fans161571
+  C SpeedL5 f0% s+28,p+14,sp+11,hp-15 w[Sweep Tosho, Light Hello, 1031, 1046] | StaminaL5 f0% t+23,g+12,sp+6,hp-26 w[King Halo, 1043, 1050] | PowerL5 f0% t+9,p+16,sp+5,hp-26 w[1067] | GutsL5 f0% s+5,p+7,g+21,sp+7,hp-26 w[Fine Motion, Kitasan Black, 1002, 1047, 1063] | WitL5 f0% hp+8,s+9,w+20,sp+11 w[Mr. C.B., 1026, 1032, 1042]
+  E New Supporters! => New supporters joined!; Daiichi Ruby joined your cause!; Satono Diamond joined your cause!; Dance cap+50; Vocals cap+50; Passion cap+50; Visuals cap+50; Composure cap+50; Dance+10; Vocals+10; Passion+10; Visuals+10; Composure+10
+  E Summer Camp (Year 3) Begins!
+T62 1037/559/785/477/723 hp71/104 mot5 sp1922 fans161571
+  C SpeedL5 f0% s+62,p+38,sp+23,hp-15 w[King Halo, Sweep Tosho, Kitasan Black, Light Hello, 1031] | StaminaL5 f0% t+21,g+11,sp+5,hp-26 w[1046, 1047, 1085] | PowerL5 f0% t+10,p+17,sp+5,hp-26 w[1002, 1042, 1043] | GutsL5 f0% s+3,p+3,g+14,sp+5,hp-26 w[1026, 1067] | WitL5 f0% hp+11,s+13,w+30,sp+16 w[Fine Motion, Mr. C.B., 1032, 1063]
+  E Training: SeaTraining1 (level 5) => Speed+37; Power+20; Skill Pts+19; Dance+25; Visuals+25; Energy-15; bond Sweep Tosho is maxed out; bond Light Hello is maxed out
+T63 1115/559/834/477/723 hp56/104 mot5 sp1956 fans161571 -> 1115/559/834/477/728 hp56 sp1956
+  C SpeedL5 f0% s+27,p+15,sp+9,hp-25 w[Kitasan Black, 1032, 1042, 1067, 1085] | StaminaL5 f0% t+20,g+10,sp+5,hp-26 w[1002, 1047] | PowerL5 f0% t+14,p+24,sp+9,hp-23 w[Sweep Tosho, Light Hello, 1031, 1046, 1050] | GutsL5 f0% s+6,p+6,g+16,sp+6,hp-26 w[King Halo, 1026, 1063] | WitL5 f0% hp+8,s+8,w+19,sp+10 w[Mr. C.B., 1043]
+  E Training: SeaTraining1 (level 5) => Speed+78; Power+49; Skill Pts+34; Vocals+30; Visuals+30; Energy-15; bond King Halo is maxed out; bond Sweep Tosho is maxed out; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E The Witch => Wit+5
+T64 1128/559/834/477/754 hp64/104 mot5 sp1974 fans161571 -> 1178/559/864/477/754 hp39 sp1999
+  C SpeedL5 f0% s+39,p+22,sp+16,hp-25 w[Sweep Tosho, Kitasan Black, 1063, 1067] | StaminaL5 f0% t+23,g+12,sp+6,hp-26 w[King Halo, 1002, 1046] | PowerL5 f0% t+10,p+17,sp+5,hp-26 w[1043, 1050, 1085] | GutsL5 f0% s+6,p+5,g+18,sp+8,hp-23 w[Mr. C.B.!, Light Hello, 1026, 1031, 1032] | WitL5 f0% hp+5,s+5,w+13,sp+6 w[1042, 1047]
+  E Training: SeaTraining5 (level 5) => Speed+13; Wit+26; Skill Pts+18; Vocals+13; Composure+13; Energy recovered by 8; bond Mr. C.B. is maxed out
+T65 1183/559/869/477/754 hp39/104 mot4 sp1999 fans161571 -> 1212/559/895/477/754 hp14 sp2016
+  C SpdL5 f21% s+24,p+19,sp+9,hp-25 w[King Halo, Kitasan Black, 1085] | StaL2 f17% t+15,g+7,sp+5,hp-21 w[Fine Motion, 1026] | PowL1 f18% t+6,p+11,sp+6,hp-20 w[Mr. C.B., 1002, 1043] | GutL1 f20% s+2,p+2,g+9,sp+5,hp-20 w[1031, 1032, 1047, 1050] | WitL5 f0% s+5,w+13,sp+6,hp+5 w[Light Hello, 1046, 1067]
+  E Training: SeaTraining1 (level 5) => Speed+50; Power+30; Skill Pts+25; Passion+23; Visuals+23; Energy-25; bond Sweep Tosho is maxed out; bond Kitasan Black is maxed out
+  E Summer Camp (Year 3) Ends [opts:I don't understand...] => Speed+5; Power+5; Wit+5
+  E Migraine Blues [opts:Are you okay?|I mean, I'd be happy to...] => Mood went down; Wit-5
+T66 1212/559/895/477/754 hp14/104 mot4 sp2016 fans161571
+  C SpdL5 f84% s+10,p+11,sp+6,hp-25 w[King Halo, 1002, 1026] | StaL2 f54% t+19,g+9,sp+6,hp-18 w[Fine Motion!, Light Hello, 1031, 1043, 1047] | PowL1 f79% t+9,p+17,sp+8,hp-20 w[Sweep Tosho, Kitasan Black, Etsuko Otonashi, 1032, 1042] | GutL1 f83% s+1,p+2,g+9,sp+6,hp-20 w[Mr. C.B., Director Akikawa, 1046, 1050] | WitL5 f38% s+2,w+12,sp+6,hp+5 w[1063, 1067, 1085]
+  E Training: Turf (level 5) => Speed+29 to new heights; Power+26; Skill Pts+17; Dance+21; Composure+21; Energy-25; bond King Halo is maxed out; bond Kitasan Black is maxed out
+  E What We Want
+T67 1212/559/895/490/754 hp62/104 mot5 sp2016 fans161571 -> 1220/559/895/494/785 hp70 sp2040
+  C SpdL5 f0% s+7,p+7,sp+5,hp-25 w[1063] | StaL2 f0% t+18,g+9,sp+8,hp-21 w[Sweep Tosho, 1042, 1046] | PowL1 f0% t+7,p+13,sp+6,hp-20 w[Fine Motion, 1047, 1067] | GutL1 f0% s+1,p+2,g+9,sp+5,hp-20 w[1031, 1050] | WitL5 f0% s+5,w+23,sp+12,hp+8 w[Mr. C.B., Light Hello, 1002, 1032, 1043]
+  E Go for recreation with Light Hello
+  E Scaling Mons Huygens [opts:Thanks for inviting me out today.|A friend of yours?|After meeting me?|Huh?|Light Hello...|S-sorry about that!] => Energy recovered by 48; Mood went up; Guts+13; bond Light Hello is maxed out
+  E Endeavor Together
+  E Training: Study (level 5) => Speed+8 to new heights; Wit+31; Skill Pts+20; Passion+22; Composure+22; Energy recovered by 8; bond Mr. C.B. is maxed out; bond Light Hello is maxed out
+  E Another Day's Hard Work! => Guts+4; Skill Pts+4; Vocals+20; bond Light Hello is maxed out
+  E In Pursuit of Big Dreams
+T68 1220/559/895/494/785 hp70/104 mot5 sp2040 fans161571 -> 1242/571/935/494/797 hp90 sp2040
+  C SpdL5 f0% s+11,p+12,sp+7,hp-25 w[King Halo, 1050, 1063] | StaL2 f0% t+19,g+10,sp+10,hp-21 w[Mr. C.B., Sweep Tosho, 1002] | PowL1 f0% t+7,p+12,sp+5,hp-20 w[Etsuko Otonashi, 1026, 1042, 1067] | GutL1 f0% s+1,p+4,g+11,sp+6,hp-20 w[Kitasan Black, Director Akikawa, 1043] | WitL5 f0% s+3,w+19,sp+9,hp+8 w[Fine Motion, 1031]
+  E Lessons => Learned Isolation Intermediate Class; Speed+3 to new heights; Wit+6; Learned Isolation Intermediate Class; Speed+3 to new heights; Wit+6; Learned the song "Precious Treasure Box"; Hype Level went up; Speed+13 to new heights; Learned Audience Involvement Advanced Class; Stamina+12; Learned Facial-Slimming Massage; Energy recovered by 20; Learned the song "Present March♪"; Hype Level went up; Power+22; Learned Vocal Training Advanced Class; Power+12; Learned Dancing and Singing Intermediate Class; Speed+3 to new heights; Power+6
+T69 1257/571/953/494/797 hp65/104 mot5 sp2054 fans161571 -> 1266/571/953/494/833 hp78 sp2077
+  C SpdL5 f0% s+7,p+7,sp+5,hp-25 w[1002, 1085] | StaL2 f0% t+16,g+8,sp+5,hp-21 w[Director Akikawa, 1046, 1050, 1063, 1067] | PowL1 f0% t+9,p+18,sp+7,hp-20 w[King Halo, Fine Motion, 1026, 1043, 1047] | GutL1 f0% s+1,p+3,g+11,sp+8,hp-20 w[Sweep Tosho, Etsuko Otonashi, 1031, 1032] | WitL5 f0% s+6,w+27,sp+14,hp+8 w[Mr. C.B., Kitasan Black, Light Hello, 1042]
+  E Training: Turf (level 5) => Speed+15 to new heights; Power+18; Skill Pts+14; Dance+21; Passion+21; Energy-25; bond King Halo is maxed out
+  E Training: Study (level 5) => Speed+9 to new heights; Wit+36; Skill Pts+23; Passion+19; Vocals+19; Energy recovered by 8; bond Mr. C.B. is maxed out; bond Kitasan Black is maxed out; bond Light Hello is maxed out
+  E Extra Training [opts:It's getting late. How about another time?] => Energy recovered by 5
+  E Closer Together [opts:"Song brings us closer together"...] => hint+1 Lane Legerdemain
+T70 1266/571/953/494/833 hp78/104 mot5 sp2077 fans161571 -> 1266/571/953/494/833 hp78 sp2077
+  E Before the Japan Cup
+T71 1267/574/956/497/836 hp78/104 mot5 sp2133 fans216516
+  C SpdL5 f0% s+13,p+15,sp+8,hp-25 w[Kitasan Black, Etsuko Otonashi, 1032, 1042, 1043] | StaL2 f0% t+15,g+7,sp+5,hp-21 w[1031, 1046] | PowL1 f0% t+6,p+11,sp+5,hp-20 w[Director Akikawa, 1063] | GutL1 f0% s+2,p+3,g+12,sp+8,hp-20 w[Fine Motion, Mr. C.B.!, 1047, 1050, 1085] | WitL5 f0% s+4,w+19,sp+11,hp+5 w[King Halo, Sweep Tosho, 1002, 1026, 1067]
+  E Run in Japan C. (G1) => Competed as the number 1 favorite and won; Zenno Rob Roy placed 2nd
+  E After the Japan C.: Revival => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; hint+1 Wet Conditions ○; bond Director Akikawa+4
+T72 1290/584/988/507/846 hp53/104 mot5 sp2199 fans216516 -> 1291/599/991/510/849 hp53 sp2277
+  E Training: Turf (level 5) => Speed+17 to new heights; Power+22; Skill Pts+16; Dance+23; Composure+23; Energy-25; bond Etsuko Otonashi+2; bond Kitasan Black is maxed out
+  E Reporter's Appraisal => Speed+1 to new heights; bond Etsuko Otonashi+7
+  E Our Song => Speed+5 to new heights; Stamina+10; Power+10; Guts+10; Wit+10; Skill Pts+50; Learned the song "Girls' Legend U"; Hype Level went up; The next concert is shaping up to be a special one
+  E Holiday Season [opts:...|This feels surprisingly... normal?|But you realize it's mostly dirt in America
+though, right?|Yeah!|You want to go celebrity spotting?|...I know.] => Chasing After You leveled up
+  E Lessons => Learned the song "Run n' Run!"; The next concert is shaping up to be a special one; Skill Pts+22; Learned Group Lesson Intermediate; hint+2 After-School Stroll
+  E Before the Arima Kinen
+  E Run in Arima Kinen (G1) => Competed as the number 1 favorite and won; Agnes Tachyon placed 2nd
+  E After the Arima Kinen: Skyscrapers => Speed+1 to new heights; Stamina+3; Power+3; Guts+3; Wit+3; Skill Pts+56; bond Director Akikawa+4
+  E The Tireless Wonder [opts:Your nails?] => Stamina+12; hint+1 Long Straightaways ○
+  E The Grand Concert Begins!
+T73 1298/614/1006/525/864 hp53/104 mot5 sp2387 fans280461
+  C SpdL5 f0% s+17,p+21,sp+10,hp-25 w[King Halo, Kitasan Black, 1026] | StaL2 f0% t+19,g+9,sp+6,hp-21 w[Fine Motion, 1047, 1050, 1063, 1067] | PowL1 f0% t+7,p+12,sp+5,hp-20 w[Director Akikawa, 1031, 1042, 1046] | GutL1 f0% s+1,p+3,g+11,sp+8,hp-20 w[Sweep Tosho, 1002, 1032] | WitL5 f0% s+5,w+22,sp+12,hp+8 w[Mr. C.B., Light Hello, 1043, 1085]
+  E Grand Concert Results
+  E Grand Finale => Speed+7 to new heights; Stamina+15; Power+15; Guts+15; Wit+15; Skill Pts+110; Gained 9000 fans; hint+1 I Wanna Win with You
+T74 1308/614/1006/525/902 hp61/104 mot5 sp2413 fans280461 -> 1308/614/1006/525/902 hp61 sp2413
+  E Training: Study (level 5) => Speed+10 to new heights; Wit+38; Skill Pts+26; Dance+19; Passion+19; Energy recovered by 8; bond Mr. C.B. is maxed out; bond Light Hello is maxed out
+  E Before the URA Finale Qualifier [opts:We'll make it one for the history books!]
+T75 1314/626/1018/537/914 hp61/104 mot5 sp2463 fans293282
+  C SpdL5 f0% s+12,p+12,sp+10,hp-25 w[Sweep Tosho, 1050] | StaL2 f0% t+15,g+7,sp+5,hp-21 w[Etsuko Otonashi, 1067, 1085] | PowL1 f0% t+10,p+19,sp+7,hp-20 w[Fine Motion, Kitasan Black, 1002, 1042, 1043] | GutL1 f0% s+2,p+4,g+11,sp+6,hp-20 w[King Halo, 1031, 1032, 1046, 1047] | WitL5 f0% s+4,w+21,sp+11,hp+8 w[Mr. C.B., Light Hello, 1063]
+  E Run in URA Finale Qualifier (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Qualifier [opts:We'll win it no problem!] => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+50
+T76 1322/626/1018/537/950 hp69/104 mot5 sp2487 fans293282 -> 1322/626/1018/537/950 hp69 sp2487
+  E Training: Study (level 5) => Speed+8 to new heights; Wit+36; Skill Pts+24; Dance+17; Visuals+17; Energy recovered by 8; bond Mr. C.B. is maxed out; bond Light Hello is maxed out
+  E Before the URA Finale Semifinal [opts:I believe she's going to win.]
+  E Run in URA Finale Semifinal (EX) => Competed as the number 1 favorite and won
+T77 1328/638/1030/549/962 hp69/104 mot5 sp2562 fans311597
+  C SpdL5 f0% s+11,p+12,sp+7,hp-25 w[King Halo, 1032, 1042] | StaL2 f0% t+23,g+12,sp+8,hp-18 w[Fine Motion, Kitasan Black, Light Hello, 1085] | PowL1 f0% t+8,p+14,sp+8,hp-20 w[Sweep Tosho, 1047, 1067] | GutL1 f0% s+1,p+2,g+8,sp+4,hp-20 w[Director Akikawa] | WitL5 f0% s+4,w+21,sp+11,hp+8 w[Mr. C.B., 1002, 1026, 1050, 1063]
+  E After the URA Finale Semifinal [opts:The finals.] => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+75
+T78 1336/638/1030/549/998 hp77/104 mot5 sp2586 fans311597 -> 1366/673/1059/598/1015 hp77 sp2
+  E Training: Study (level 5) => Speed+8 to new heights; Wit+36; Skill Pts+24; Visuals+20; Composure+20; Energy recovered by 8; bond Mr. C.B. is maxed out
+  E Lessons => Learned Dance Step Advanced Class; Speed+6 to new heights; Learned Vocal Training Advanced Class; Power+12; Learned Yoga Intermediate Class; Stamina+6; Skill Pts+6; Learned Makeup Advanced Class; Guts+12; Learned Dance Step Advanced Class; Speed+6 to new heights; Learned Audience Involvement Advanced Class; Stamina+12
+  E Before the URA Finale Finals [opts:I will!]
+  E Run in URA Finale Finals (EX) => Competed as the number 1 favorite and won
+  E After the URA Finale Finals => Speed+6 to new heights; Stamina+12; Power+12; Guts+12; Wit+12; Skill Pts+100
+  E Twinkle Monthly Special Issue [opts:I'm here!|You're right about that.|The right side?|I don't know what to say.] => Skill Pts+5
+  E Until It Shines in Full [opts:I can't wait.|It was amazing!|Still?|What?!|That can't be true.|Make sure to rest up.|Light Hello...|With pleasure!] => Speed+10 to new heights; Guts+20; Skill Pts+27
+  E Silent Successor [opts:Is this for the younger students?|Hey, where's your friend right now?|Cafe, you are... the Umamusume...] => Speed+2 to new heights; Stamina+5; Power+5; Guts+5; Wit+5; Skill Pts+20
