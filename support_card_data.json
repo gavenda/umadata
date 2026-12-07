@@ -425,7 +425,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-07-16 22:14:13",
     "create_time": "2025-07-16 22:14:13",
     "extra_data": {
@@ -695,7 +695,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 05:38:53",
     "create_time": "2025-06-26 05:38:53",
     "extra_data": {
@@ -710,7 +710,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-07-06 18:30:37",
     "create_time": "2025-07-06 18:30:37",
     "extra_data": {
@@ -875,7 +875,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-11-09 15:40:24",
     "create_time": "2025-11-09 15:40:24",
     "extra_data": {
@@ -1070,7 +1070,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-11-09 15:40:24",
     "create_time": "2025-11-09 15:40:24",
     "extra_data": {
@@ -1130,7 +1130,7 @@
     "exp": 0,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2026-03-19 18:19:39",
     "create_time": "2026-03-19 18:19:39",
     "extra_data": {
@@ -1220,7 +1220,7 @@
     "exp": 0,
     "limit_break_count": 0,
     "favorite_flag": 0,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2026-09-16 13:52:30",
     "create_time": "2026-09-16 13:52:30",
     "extra_data": {
@@ -1520,7 +1520,7 @@
     "exp": 74990,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 1,
+    "stock": 2,
     "possess_time": "2025-06-27 13:44:56",
     "create_time": "2025-06-27 13:44:56",
     "extra_data": {
@@ -1595,7 +1595,7 @@
     "exp": 74990,
     "limit_break_count": 4,
     "favorite_flag": 1,
-    "stock": 0,
+    "stock": 1,
     "possess_time": "2025-06-26 18:24:25",
     "create_time": "2025-06-26 18:24:25",
     "extra_data": {
@@ -1655,7 +1655,7 @@
     "exp": 74990,
     "limit_break_count": 4,
     "favorite_flag": 0,
-    "stock": 2,
+    "stock": 3,
     "possess_time": "2025-06-26 05:04:42",
     "create_time": "2025-06-26 05:04:42",
     "extra_data": {

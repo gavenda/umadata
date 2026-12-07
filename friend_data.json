@@ -1,5 +1,5 @@
 {
-  "last_friend_checked_time": "2026-11-26 04:01:34",
+  "last_friend_checked_time": "2026-12-06 16:39:37",
   "friend_list": [
     {
       "friend_viewer_id": 961684374778,
@@ -230,6 +230,12 @@
       "follower_time": "0000-00-00 00:00:00"
     },
     {
+      "friend_viewer_id": 972347769437,
+      "state": 1,
+      "follow_time": "2026-12-06 16:39:54",
+      "follower_time": "0000-00-00 00:00:00"
+    },
+    {
       "friend_viewer_id": 179642086322,
       "state": 1,
       "follow_time": "2025-09-17 09:15:22",
@@ -362,9 +368,9 @@
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 972347769437,
+      "friend_viewer_id": 466653688829,
       "state": 1,
-      "follow_time": "2026-12-06 16:39:54",
+      "follow_time": "2026-12-07 04:29:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
@@ -628,181 +634,181 @@
   ],
   "recommend_list": [
     {
-      "friend_viewer_id": 545112609602,
+      "friend_viewer_id": 747646615572,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 240733639106,
+      "friend_viewer_id": 912775970347,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 202239811655,
+      "friend_viewer_id": 884807190699,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 119387944300,
+      "friend_viewer_id": 433717523535,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 456273473699,
+      "friend_viewer_id": 440299890795,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 177794829731,
+      "friend_viewer_id": 499624754155,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 696017326755,
+      "friend_viewer_id": 823666814715,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 482332878118,
+      "friend_viewer_id": 976017471401,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 419805209268,
+      "friend_viewer_id": 754231108137,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 177185111988,
+      "friend_viewer_id": 492986340145,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 560638684647,
+      "friend_viewer_id": 964697579399,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 275916515453,
+      "friend_viewer_id": 852374454919,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 734553127421,
+      "friend_viewer_id": 990322114436,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 128819043938,
+      "friend_viewer_id": 386423275920,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 983493684066,
+      "friend_viewer_id": 882462881424,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 835631427682,
+      "friend_viewer_id": 337296251320,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 269505217865,
+      "friend_viewer_id": 174951695800,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 301320215373,
+      "friend_viewer_id": 272257169164,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 778146980045,
+      "friend_viewer_id": 473408304780,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 489420236749,
+      "friend_viewer_id": 549246711542,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 111883672877,
+      "friend_viewer_id": 319251040879,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 471002374329,
+      "friend_viewer_id": 764350300518,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 131203759343,
+      "friend_viewer_id": 595062358118,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 313286294639,
+      "friend_viewer_id": 502707166970,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 194560390191,
+      "friend_viewer_id": 370698102522,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 275329938735,
+      "friend_viewer_id": 116849786618,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 567692763537,
+      "friend_viewer_id": 527549429305,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 607935673602,
+      "friend_viewer_id": 138673466341,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 519058143234,
+      "friend_viewer_id": 137139784931,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
     },
     {
-      "friend_viewer_id": 630419779833,
+      "friend_viewer_id": 262989964515,
       "state": 0,
       "follow_time": "0000-00-00 00:00:00",
       "follower_time": "0000-00-00 00:00:00"
@@ -816,13 +822,13 @@
       "honor_data": {
         "honor_id": 100214
       },
-      "last_login_time": "2026-12-06 15:32:02",
+      "last_login_time": "2026-12-06 18:32:03",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30028,
       "partner_chara_id": 0,
       "comment": "Please feed me carats",
-      "fan": 378833655,
+      "fan": 379741238,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -911,13 +917,13 @@
       "honor_data": {
         "honor_id": 101302
       },
-      "last_login_time": "2026-12-06 16:04:40",
+      "last_login_time": "2026-12-07 02:19:45",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30107,
       "partner_chara_id": 0,
       "comment": "horse yuri",
-      "fan": 1297995728,
+      "fan": 1304517563,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -1036,7 +1042,7 @@
       "support_card_id": 30054,
       "partner_chara_id": 0,
       "comment": "Gloom and doom！",
-      "fan": 642807603,
+      "fan": 643949268,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -1141,13 +1147,13 @@
       "honor_data": {
         "honor_id": 100187
       },
-      "last_login_time": "2026-12-06 00:59:01",
+      "last_login_time": "2026-12-07 00:39:48",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30101,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1026422543,
+      "fan": 1027627802,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -1272,13 +1278,13 @@
       "honor_data": {
         "honor_id": 411102
       },
-      "last_login_time": "2026-12-06 13:57:37",
+      "last_login_time": "2026-12-07 01:10:03",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30137,
       "partner_chara_id": 0,
       "comment": "I love my hungry daughter．",
-      "fan": 1125258429,
+      "fan": 1130441201,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -1399,7 +1405,7 @@
       "honor_data": {
         "honor_id": 100106
       },
-      "last_login_time": "2026-12-06 15:37:34",
+      "last_login_time": "2026-12-07 04:17:10",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30028,
@@ -1734,7 +1740,7 @@
       "honor_data": {
         "honor_id": 104301
       },
-      "last_login_time": "2026-12-06 15:22:24",
+      "last_login_time": "2026-12-06 21:28:38",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30052,
@@ -1921,19 +1927,19 @@
       "honor_data": {
         "honor_id": 310104
       },
-      "last_login_time": "2026-12-05 19:09:07",
+      "last_login_time": "2026-12-07 01:30:10",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
-      "support_card_id": 30078,
+      "support_card_id": 30130,
       "partner_chara_id": 0,
       "comment": "Wacky Tachy inflatable tube sleeves",
-      "fan": 1422924290,
+      "fan": 1424950828,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30078,
+        "support_card_id": 30130,
         "exp": 118185,
         "limit_break_count": 4
       },
@@ -2032,13 +2038,13 @@
       "honor_data": {
         "honor_id": 101805
       },
-      "last_login_time": "2026-12-06 16:12:41",
+      "last_login_time": "2026-12-06 22:44:07",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30010,
       "partner_chara_id": 0,
       "comment": "UwU",
-      "fan": 652639429,
+      "fan": 653913511,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2183,13 +2189,13 @@
       "honor_data": {
         "honor_id": 100187
       },
-      "last_login_time": "2026-12-06 08:56:01",
+      "last_login_time": "2026-12-07 02:23:54",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30097,
       "partner_chara_id": 0,
       "comment": "Teh－O for my Teio",
-      "fan": 1072776017,
+      "fan": 1075480223,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2282,13 +2288,13 @@
       "honor_data": {
         "honor_id": 411102
       },
-      "last_login_time": "2026-12-06 02:20:05",
+      "last_login_time": "2026-12-07 03:51:38",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30078,
       "partner_chara_id": 0,
       "comment": "ty Cygams for Suzuka buff",
-      "fan": 841004494,
+      "fan": 846363448,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2369,13 +2375,13 @@
       "honor_data": {
         "honor_id": 407102
       },
-      "last_login_time": "2026-12-05 18:09:27",
+      "last_login_time": "2026-12-06 16:59:19",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30101,
       "partner_chara_id": 0,
       "comment": "Let’s play goo goo babies",
-      "fan": 571855287,
+      "fan": 572166343,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2603,13 +2609,13 @@
       "honor_data": {
         "honor_id": 106403
       },
-      "last_login_time": "2026-12-06 13:52:05",
+      "last_login_time": "2026-12-07 02:45:25",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30101,
       "partner_chara_id": 0,
       "comment": "Stamina Groundwork RS：Stamina Loopa",
-      "fan": 1376377212,
+      "fan": 1384766256,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2726,7 +2732,7 @@
       "honor_data": {
         "honor_id": 102004
       },
-      "last_login_time": "2026-12-06 10:44:15",
+      "last_login_time": "2026-12-06 19:58:42",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30010,
@@ -2826,13 +2832,13 @@
       "honor_data": {
         "honor_id": 106404
       },
-      "last_login_time": "2026-12-06 04:33:44",
+      "last_login_time": "2026-12-07 01:02:11",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30010,
       "partner_chara_id": 0,
       "comment": "Poorest player on the leaderboard，AMA．",
-      "fan": 1037186694,
+      "fan": 1039638359,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -2937,13 +2943,13 @@
       "honor_data": {
         "honor_id": 411101
       },
-      "last_login_time": "2026-12-06 14:42:58",
+      "last_login_time": "2026-12-07 03:32:23",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30086,
       "partner_chara_id": 0,
       "comment": "Mejiro Farmily",
-      "fan": 1461761023,
+      "fan": 1465490312,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3072,13 +3078,13 @@
       "honor_data": {
         "honor_id": 412101
       },
-      "last_login_time": "2026-12-06 14:48:55",
+      "last_login_time": "2026-12-06 18:48:31",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "What Makes The Sky Blue？",
-      "fan": 284337756,
+      "fan": 285978842,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3282,13 +3288,13 @@
       "honor_data": {
         "honor_id": 106504
       },
-      "last_login_time": "2026-12-06 15:35:28",
+      "last_login_time": "2026-12-07 02:46:38",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30030,
       "partner_chara_id": 0,
       "comment": "o7 Haru Urara， run free ＜3",
-      "fan": 1137211241,
+      "fan": 1137542890,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3405,13 +3411,13 @@
       "honor_data": {
         "honor_id": 104604
       },
-      "last_login_time": "2026-12-06 14:42:49",
+      "last_login_time": "2026-12-07 00:32:59",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 10049,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1627571600,
+      "fan": 1631628356,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3632,13 +3638,13 @@
       "honor_data": {
         "honor_id": 310122
       },
-      "last_login_time": "2026-12-06 15:53:40",
+      "last_login_time": "2026-12-06 20:29:12",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30052,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 475780770,
+      "fan": 477198124,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3723,13 +3729,13 @@
       "honor_data": {
         "honor_id": 100101
       },
-      "last_login_time": "2026-12-06 14:01:44",
+      "last_login_time": "2026-12-07 00:12:16",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1158387633,
+      "fan": 1158836015,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3874,13 +3880,13 @@
       "honor_data": {
         "honor_id": 406101
       },
-      "last_login_time": "2026-12-06 07:26:00",
+      "last_login_time": "2026-12-07 01:26:20",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30024,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 283035558,
+      "fan": 283053737,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -3989,13 +3995,13 @@
       "honor_data": {
         "honor_id": 100187
       },
-      "last_login_time": "2026-12-06 13:22:33",
+      "last_login_time": "2026-12-07 01:38:47",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 342818692,
+      "fan": 344793084,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -4096,13 +4102,13 @@
       "honor_data": {
         "honor_id": 410102
       },
-      "last_login_time": "2026-12-06 11:12:18",
+      "last_login_time": "2026-12-07 02:08:08",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 632116068,
+      "fan": 632373058,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -4227,13 +4233,13 @@
       "honor_data": {
         "honor_id": 102104
       },
-      "last_login_time": "2026-12-06 14:27:26",
+      "last_login_time": "2026-12-07 02:00:13",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30101,
       "partner_chara_id": 0,
       "comment": "Detonador de Yeguas",
-      "fan": 873434158,
+      "fan": 878589029,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -4378,13 +4384,13 @@
       "honor_data": {
         "honor_id": 102102
       },
-      "last_login_time": "2026-12-06 10:06:25",
+      "last_login_time": "2026-12-07 01:59:23",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30090,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 387151659,
+      "fan": 389185186,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -4525,13 +4531,13 @@
       "honor_data": {
         "honor_id": 330201
       },
-      "last_login_time": "2026-12-06 15:00:17",
+      "last_login_time": "2026-12-07 03:04:30",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30097,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1283916111,
+      "fan": 1285297458,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -4640,13 +4646,13 @@
       "honor_data": {
         "honor_id": 104603
       },
-      "last_login_time": "2026-12-06 15:00:29",
+      "last_login_time": "2026-12-07 03:56:42",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30097,
       "partner_chara_id": 0,
       "comment": "Rng is stupid ",
-      "fan": 839964689,
+      "fan": 840757213,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5110,17 +5116,17 @@
     {
       "viewer_id": 124084570174,
       "name": "Riyria",
-      "honor_id": 100188,
+      "honor_id": 100573,
       "honor_data": {
-        "honor_id": 100188
+        "honor_id": 100573
       },
-      "last_login_time": "2026-12-06 13:55:37",
+      "last_login_time": "2026-12-07 03:34:49",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30010,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 644340520,
+      "fan": 645807042,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5209,6 +5215,137 @@
       "circle_user": {
         "viewer_id": 124084570174,
         "circle_id": 210244830,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 1
+    },
+    {
+      "viewer_id": 972347769437,
+      "name": "Zekip",
+      "honor_id": 104404,
+      "honor_data": {
+        "honor_id": 104404
+      },
+      "last_login_time": "2026-12-06 22:53:20",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30010,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 799980123,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30010,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 972347769437,
+        "trained_chara_id": 0,
+        "card_id": 106802,
+        "rank_score": 19229,
+        "rank": 18,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 6,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 6,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 8,
+        "rarity": 3,
+        "talent_level": 5,
+        "register_time": "2026-10-26 09:39:30",
+        "factor_info_array": [
+          {
+            "factor_id": 403,
+            "level": 0
+          },
+          {
+            "factor_id": 1102,
+            "level": 0
+          },
+          {
+            "factor_id": 1001002,
+            "level": 0
+          },
+          {
+            "factor_id": 1001203,
+            "level": 0
+          },
+          {
+            "factor_id": 1001602,
+            "level": 0
+          },
+          {
+            "factor_id": 1001701,
+            "level": 0
+          },
+          {
+            "factor_id": 2003801,
+            "level": 0
+          },
+          {
+            "factor_id": 2005002,
+            "level": 0
+          },
+          {
+            "factor_id": 2005302,
+            "level": 0
+          },
+          {
+            "factor_id": 2007101,
+            "level": 0
+          },
+          {
+            "factor_id": 2007202,
+            "level": 0
+          },
+          {
+            "factor_id": 2011402,
+            "level": 0
+          },
+          {
+            "factor_id": 2016602,
+            "level": 0
+          },
+          {
+            "factor_id": 2017001,
+            "level": 0
+          },
+          {
+            "factor_id": 2100702,
+            "level": 0
+          },
+          {
+            "factor_id": 3000402,
+            "level": 0
+          },
+          {
+            "factor_id": 10680202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 30
+      },
+      "circle_info": {
+        "circle_id": 121595101,
+        "name": "Presigious"
+      },
+      "circle_user": {
+        "viewer_id": 972347769437,
+        "circle_id": 121595101,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -5328,13 +5465,13 @@
       "honor_data": {
         "honor_id": 410101
       },
-      "last_login_time": "2026-12-06 13:34:33",
+      "last_login_time": "2026-12-07 02:58:31",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "I just love onee－sans",
-      "fan": 1048229101,
+      "fan": 1049820879,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5467,13 +5604,13 @@
       "honor_data": {
         "honor_id": 103005
       },
-      "last_login_time": "2026-12-06 16:22:09",
+      "last_login_time": "2026-12-07 01:38:50",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30107,
       "partner_chara_id": 0,
       "comment": "Please lend me your strength！",
-      "fan": 1298826013,
+      "fan": 1301538527,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5626,13 +5763,13 @@
       "honor_data": {
         "honor_id": 310123
       },
-      "last_login_time": "2026-12-06 12:49:46",
+      "last_login_time": "2026-12-07 03:41:28",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30036,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1464489361,
+      "fan": 1466913185,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5725,13 +5862,13 @@
       "honor_data": {
         "honor_id": 105602
       },
-      "last_login_time": "2026-12-06 14:12:03",
+      "last_login_time": "2026-12-07 02:35:03",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "i really dislike spark farming．",
-      "fan": 309233503,
+      "fan": 309479469,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5836,13 +5973,13 @@
       "honor_data": {
         "honor_id": 502206
       },
-      "last_login_time": "2026-12-06 15:16:41",
+      "last_login_time": "2026-12-07 03:57:19",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30137,
       "partner_chara_id": 0,
       "comment": "Krusty Krab Unfair！",
-      "fan": 407581025,
+      "fan": 408928427,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -5959,13 +6096,13 @@
       "honor_data": {
         "honor_id": 100191
       },
-      "last_login_time": "2026-12-06 16:13:01",
+      "last_login_time": "2026-12-07 02:48:05",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
       "partner_chara_id": 0,
       "comment": "margozensky of twitter／x",
-      "fan": 332435987,
+      "fan": 332864031,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6047,13 +6184,13 @@
       "honor_data": {
         "honor_id": 106203
       },
-      "last_login_time": "2026-12-06 12:42:23",
+      "last_login_time": "2026-12-07 01:40:07",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30107,
       "partner_chara_id": 0,
       "comment": "Front／Pace main！ Ardan ＋ Maruzensky Oshi",
-      "fan": 437421114,
+      "fan": 437428778,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6262,13 +6399,13 @@
       "honor_data": {
         "honor_id": 100214
       },
-      "last_login_time": "2026-12-06 14:03:49",
+      "last_login_time": "2026-12-07 00:55:51",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30134,
       "partner_chara_id": 0,
       "comment": "．",
-      "fan": 1155050477,
+      "fan": 1157910936,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6421,13 +6558,13 @@
       "honor_data": {
         "honor_id": 402101
       },
-      "last_login_time": "2026-12-06 14:06:01",
+      "last_login_time": "2026-12-07 02:43:21",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30137,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 1901034072,
+      "fan": 1907171445,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6552,13 +6689,13 @@
       "honor_data": {
         "honor_id": 100214
       },
-      "last_login_time": "2026-12-06 14:24:11",
+      "last_login_time": "2026-12-07 03:04:43",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30011,
       "partner_chara_id": 0,
       "comment": "にんじんプリン",
-      "fan": 2306140740,
+      "fan": 2312161191,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6671,13 +6808,13 @@
       "honor_data": {
         "honor_id": 100190
       },
-      "last_login_time": "2026-12-06 14:08:44",
+      "last_login_time": "2026-12-06 22:23:28",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30070,
       "partner_chara_id": 0,
       "comment": "I don’t even know what im doing bruhh（ 0－0）",
-      "fan": 211664538,
+      "fan": 212058224,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6877,13 +7014,13 @@
       "honor_data": {
         "honor_id": 106202
       },
-      "last_login_time": "2026-12-06 02:50:51",
+      "last_login_time": "2026-12-06 22:14:40",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30134,
       "partner_chara_id": 0,
       "comment": "Ardan is beautiful",
-      "fan": 502212568,
+      "fan": 504720886,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -6994,7 +7131,7 @@
       "support_card_id": 30052,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 449282392,
+      "fan": 449788273,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -7218,7 +7355,7 @@
       "honor_data": {
         "honor_id": 406101
       },
-      "last_login_time": "2026-12-05 20:36:48",
+      "last_login_time": "2026-12-06 21:17:19",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30016,
@@ -7310,13 +7447,13 @@
       "honor_data": {
         "honor_id": 408101
       },
-      "last_login_time": "2026-12-06 15:00:01",
+      "last_login_time": "2026-12-07 01:31:09",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30020,
       "partner_chara_id": 0,
       "comment": "Mejiro Palmer Alert！",
-      "fan": 2632007542,
+      "fan": 2636125459,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -7465,13 +7602,13 @@
       "honor_data": {
         "honor_id": 104302
       },
-      "last_login_time": "2026-12-06 15:10:16",
+      "last_login_time": "2026-12-07 02:13:58",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 20041,
       "partner_chara_id": 0,
       "comment": "3＊ speed   6＊ power uma",
-      "fan": 189021047,
+      "fan": 194382327,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -7564,13 +7701,13 @@
       "honor_data": {
         "honor_id": 100186
       },
-      "last_login_time": "2026-12-06 13:16:14",
+      "last_login_time": "2026-12-06 23:15:43",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30137,
       "partner_chara_id": 0,
       "comment": "Future Vivlos，Gentildonna， Still in Love Trainer～",
-      "fan": 688073069,
+      "fan": 691313805,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -7765,50 +7902,50 @@
       "friend_state": 1
     },
     {
-      "viewer_id": 972347769437,
-      "name": "Zekip",
-      "honor_id": 104404,
+      "viewer_id": 466653688829,
+      "name": "Watson",
+      "honor_id": 503101,
       "honor_data": {
-        "honor_id": 104404
+        "honor_id": 503101
       },
-      "last_login_time": "2026-12-06 14:23:18",
+      "last_login_time": "2026-12-07 03:07:59",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
-      "support_card_id": 30010,
+      "support_card_id": 30066,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 798456178,
+      "fan": 528727867,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30010,
+        "support_card_id": 30066,
         "exp": 118185,
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 972347769437,
+        "viewer_id": 466653688829,
         "trained_chara_id": 0,
-        "card_id": 106802,
-        "rank_score": 19229,
-        "rank": 18,
+        "card_id": 100101,
+        "rank_score": 15065,
+        "rank": 15,
         "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 6,
-        "proper_running_style_sashi": 6,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 6,
+        "proper_ground_dirt": 3,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 6,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 5,
         "proper_distance_middle": 7,
-        "proper_distance_long": 8,
+        "proper_distance_long": 7,
         "rarity": 3,
         "talent_level": 5,
-        "register_time": "2026-10-26 09:39:30",
+        "register_time": "2026-10-05 21:45:01",
         "factor_info_array": [
           {
-            "factor_id": 403,
+            "factor_id": 103,
             "level": 0
           },
           {
@@ -7816,23 +7953,23 @@
             "level": 0
           },
           {
-            "factor_id": 1001002,
+            "factor_id": 1000302,
             "level": 0
           },
           {
-            "factor_id": 1001203,
+            "factor_id": 1002202,
             "level": 0
           },
           {
-            "factor_id": 1001602,
+            "factor_id": 1003102,
             "level": 0
           },
           {
-            "factor_id": 1001701,
+            "factor_id": 2004301,
             "level": 0
           },
           {
-            "factor_id": 2003801,
+            "factor_id": 2004602,
             "level": 0
           },
           {
@@ -7840,31 +7977,11 @@
             "level": 0
           },
           {
-            "factor_id": 2005302,
+            "factor_id": 2007301,
             "level": 0
           },
           {
-            "factor_id": 2007101,
-            "level": 0
-          },
-          {
-            "factor_id": 2007202,
-            "level": 0
-          },
-          {
-            "factor_id": 2011402,
-            "level": 0
-          },
-          {
-            "factor_id": 2016602,
-            "level": 0
-          },
-          {
-            "factor_id": 2017001,
-            "level": 0
-          },
-          {
-            "factor_id": 2100702,
+            "factor_id": 2016601,
             "level": 0
           },
           {
@@ -7872,20 +7989,20 @@
             "level": 0
           },
           {
-            "factor_id": 10680202,
+            "factor_id": 10010101,
             "level": 0
           }
         ],
         "factor_extend_array": [],
-        "skill_count": 30
+        "skill_count": 23
       },
       "circle_info": {
-        "circle_id": 121595101,
-        "name": "Presigious"
+        "circle_id": 654762944,
+        "name": "Glue Gang"
       },
       "circle_user": {
-        "viewer_id": 972347769437,
-        "circle_id": 121595101,
+        "viewer_id": 466653688829,
+        "circle_id": 654762944,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -7896,177 +8013,62 @@
       "friend_state": 1
     },
     {
-      "viewer_id": 545112609602,
-      "name": "Hunterprince",
-      "honor_id": 320003,
+      "viewer_id": 747646615572,
+      "name": "AbstructiveAlex",
+      "honor_id": 411101,
       "honor_data": {
-        "honor_id": 320003
+        "honor_id": 411101
       },
-      "last_login_time": "2026-12-06 16:38:50",
+      "last_login_time": "2026-12-07 01:06:47",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
-      "support_card_id": 30010,
+      "support_card_id": 30107,
       "partner_chara_id": 0,
-      "comment": "One day I will get those Sparks～  3＊stamina 6＊speed",
-      "fan": 306233173,
+      "comment": "uma",
+      "fan": 429395967,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30010,
+        "support_card_id": 30107,
         "exp": 118185,
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 545112609602,
+        "viewer_id": 747646615572,
         "trained_chara_id": 0,
-        "card_id": 101601,
-        "rank_score": 19084,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 4,
-        "proper_distance_short": 2,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 5,
-        "register_time": "2026-09-02 05:08:18",
-        "factor_info_array": [
-          {
-            "factor_id": 203,
-            "level": 0
-          },
-          {
-            "factor_id": 2302,
-            "level": 0
-          },
-          {
-            "factor_id": 1001002,
-            "level": 0
-          },
-          {
-            "factor_id": 1001602,
-            "level": 0
-          },
-          {
-            "factor_id": 1001802,
-            "level": 0
-          },
-          {
-            "factor_id": 1002202,
-            "level": 0
-          },
-          {
-            "factor_id": 2003603,
-            "level": 0
-          },
-          {
-            "factor_id": 2004901,
-            "level": 0
-          },
-          {
-            "factor_id": 2010502,
-            "level": 0
-          },
-          {
-            "factor_id": 2010701,
-            "level": 0
-          },
-          {
-            "factor_id": 2011102,
-            "level": 0
-          },
-          {
-            "factor_id": 2016402,
-            "level": 0
-          },
-          {
-            "factor_id": 2100702,
-            "level": 0
-          },
-          {
-            "factor_id": 10160102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 24
-      },
-      "circle_info": {
-        "circle_id": 444069315,
-        "name": "Ponygon"
-      },
-      "circle_user": {
-        "viewer_id": 545112609602,
-        "circle_id": 444069315,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 240733639106,
-      "name": "seene",
-      "honor_id": 505101,
-      "honor_data": {
-        "honor_id": 505101
-      },
-      "last_login_time": "2026-12-06 16:39:02",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30134,
-      "partner_chara_id": 0,
-      "comment": "Don’t forget Machan．",
-      "fan": 185663108,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30134,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 240733639106,
-        "trained_chara_id": 0,
-        "card_id": 102602,
-        "rank_score": 20832,
-        "rank": 22,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
+        "card_id": 102001,
+        "rank_score": 17046,
+        "rank": 16,
+        "proper_ground_turf": 8,
+        "proper_ground_dirt": 3,
         "proper_running_style_nige": 7,
-        "proper_running_style_senko": 3,
-        "proper_running_style_sashi": 3,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 5,
-        "proper_distance_mile": 7,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 4,
+        "proper_running_style_oikomi": 3,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 6,
         "proper_distance_middle": 7,
         "proper_distance_long": 7,
-        "rarity": 3,
+        "rarity": 4,
         "talent_level": 5,
-        "register_time": "2026-12-06 00:17:50",
+        "register_time": "2026-08-27 13:14:23",
         "factor_info_array": [
           {
-            "factor_id": 201,
+            "factor_id": 202,
             "level": 0
           },
           {
-            "factor_id": 3402,
+            "factor_id": 1101,
             "level": 0
           },
           {
-            "factor_id": 1001902,
+            "factor_id": 1000802,
+            "level": 0
+          },
+          {
+            "factor_id": 1001701,
             "level": 0
           },
           {
@@ -8074,221 +8076,39 @@
             "level": 0
           },
           {
-            "factor_id": 2004303,
+            "factor_id": 2000501,
             "level": 0
           },
           {
-            "factor_id": 2005402,
+            "factor_id": 2001502,
             "level": 0
           },
           {
-            "factor_id": 2011001,
+            "factor_id": 2005401,
             "level": 0
           },
           {
-            "factor_id": 2011102,
+            "factor_id": 2007001,
             "level": 0
           },
           {
-            "factor_id": 2016502,
+            "factor_id": 2012601,
             "level": 0
           },
           {
-            "factor_id": 10260202,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 20
-      },
-      "circle_info": {
-        "circle_id": 399270852,
-        "name": "Ae ：3"
-      },
-      "circle_user": {
-        "viewer_id": 240733639106,
-        "circle_id": 399270852,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 202239811655,
-      "name": "NargaHR",
-      "honor_id": 310122,
-      "honor_data": {
-        "honor_id": 310122
-      },
-      "last_login_time": "2026-12-06 16:39:01",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30137,
-      "partner_chara_id": 0,
-      "comment": "MEJIRO POWER！ON！",
-      "fan": 73028960,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30137,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 202239811655,
-        "trained_chara_id": 0,
-        "card_id": 102701,
-        "rank_score": 18731,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 2,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 2,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 6,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 6,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-12-02 19:07:14",
-        "factor_info_array": [
-          {
-            "factor_id": 201,
+            "factor_id": 2012701,
             "level": 0
           },
           {
-            "factor_id": 2201,
+            "factor_id": 2015801,
             "level": 0
           },
           {
-            "factor_id": 1000502,
+            "factor_id": 2015901,
             "level": 0
           },
           {
-            "factor_id": 2005102,
-            "level": 0
-          },
-          {
-            "factor_id": 2006002,
-            "level": 0
-          },
-          {
-            "factor_id": 2007203,
-            "level": 0
-          },
-          {
-            "factor_id": 10270102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 11
-      },
-      "circle_info": {
-        "circle_id": 687986819,
-        "name": "BR Pocoto"
-      },
-      "circle_user": {
-        "viewer_id": 202239811655,
-        "circle_id": 687986819,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 119387944300,
-      "name": "Gimme",
-      "honor_id": 401102,
-      "honor_data": {
-        "honor_id": 401102
-      },
-      "last_login_time": "2026-12-06 16:39:01",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30010,
-      "partner_chara_id": 0,
-      "comment": "Bright is so cute！",
-      "fan": 310009875,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30010,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 119387944300,
-        "trained_chara_id": 0,
-        "card_id": 100501,
-        "rank_score": 18214,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 2,
-        "proper_running_style_nige": 5,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 6,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 7,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 6,
-        "proper_distance_long": 3,
-        "rarity": 3,
-        "talent_level": 3,
-        "register_time": "2026-11-07 13:03:30",
-        "factor_info_array": [
-          {
-            "factor_id": 302,
-            "level": 0
-          },
-          {
-            "factor_id": 3202,
-            "level": 0
-          },
-          {
-            "factor_id": 1001802,
-            "level": 0
-          },
-          {
-            "factor_id": 2001602,
-            "level": 0
-          },
-          {
-            "factor_id": 2003302,
-            "level": 0
-          },
-          {
-            "factor_id": 2010502,
-            "level": 0
-          },
-          {
-            "factor_id": 2010702,
-            "level": 0
-          },
-          {
-            "factor_id": 2015902,
-            "level": 0
-          },
-          {
-            "factor_id": 2019002,
-            "level": 0
-          },
-          {
-            "factor_id": 2022802,
+            "factor_id": 2024601,
             "level": 0
           },
           {
@@ -8296,24 +8116,24 @@
             "level": 0
           },
           {
-            "factor_id": 3000402,
+            "factor_id": 3000401,
             "level": 0
           },
           {
-            "factor_id": 10050101,
+            "factor_id": 10200102,
             "level": 0
           }
         ],
         "factor_extend_array": [],
-        "skill_count": 25
+        "skill_count": 27
       },
       "circle_info": {
-        "circle_id": 315362689,
-        "name": "Fobbits"
+        "circle_id": 902436519,
+        "name": "Friends"
       },
       "circle_user": {
-        "viewer_id": 119387944300,
-        "circle_id": 315362689,
+        "viewer_id": 747646615572,
+        "circle_id": 902436519,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -8324,74 +8144,185 @@
       "friend_state": 0
     },
     {
-      "viewer_id": 456273473699,
-      "name": "Rin",
-      "honor_id": 102004,
+      "viewer_id": 912775970347,
+      "name": "vyze",
+      "honor_id": 401102,
       "honor_data": {
-        "honor_id": 102004
+        "honor_id": 401102
       },
-      "last_login_time": "2026-12-06 16:38:55",
+      "last_login_time": "2026-12-06 16:51:10",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
+      "support_card_id": 30016,
       "partner_chara_id": 0,
-      "comment": "Naizuri enjoyer",
-      "fan": 751924487,
+      "comment": "3＊stam 3＊dirt g1－maxed oguri gp",
+      "fan": 2158491754,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30028,
+        "support_card_id": 30016,
         "exp": 118185,
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 456273473699,
+        "viewer_id": 912775970347,
         "trained_chara_id": 0,
         "card_id": 100601,
-        "rank_score": 18255,
-        "rank": 17,
+        "rank_score": 19602,
+        "rank": 19,
         "proper_ground_turf": 7,
-        "proper_ground_dirt": 6,
+        "proper_ground_dirt": 8,
         "proper_running_style_nige": 2,
         "proper_running_style_senko": 7,
         "proper_running_style_sashi": 7,
         "proper_running_style_oikomi": 4,
         "proper_distance_short": 3,
         "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 5,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 6,
+        "rarity": 4,
         "talent_level": 5,
-        "register_time": "2026-04-19 04:18:31",
+        "register_time": "2026-07-21 22:27:31",
         "factor_info_array": [
           {
-            "factor_id": 202,
+            "factor_id": 203,
             "level": 0
           },
           {
-            "factor_id": 2202,
+            "factor_id": 1203,
             "level": 0
           },
           {
-            "factor_id": 1000702,
+            "factor_id": 1000301,
             "level": 0
           },
           {
-            "factor_id": 1001003,
+            "factor_id": 1001002,
+            "level": 0
+          },
+          {
+            "factor_id": 1002402,
+            "level": 0
+          },
+          {
+            "factor_id": 1003002,
+            "level": 0
+          },
+          {
+            "factor_id": 2001402,
+            "level": 0
+          },
+          {
+            "factor_id": 2004902,
+            "level": 0
+          },
+          {
+            "factor_id": 2015802,
+            "level": 0
+          },
+          {
+            "factor_id": 2015902,
+            "level": 0
+          },
+          {
+            "factor_id": 2016702,
+            "level": 0
+          },
+          {
+            "factor_id": 2024002,
+            "level": 0
+          },
+          {
+            "factor_id": 2100902,
+            "level": 0
+          },
+          {
+            "factor_id": 10060101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 24
+      },
+      "circle_info": {
+        "circle_id": 167212548,
+        "name": "Arondight"
+      },
+      "circle_user": {
+        "viewer_id": 912775970347,
+        "circle_id": 167212548,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 884807190699,
+      "name": "TheTwinPatriot",
+      "honor_id": 504101,
+      "honor_data": {
+        "honor_id": 504101
+      },
+      "last_login_time": "2026-12-06 17:13:11",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30007,
+      "partner_chara_id": 0,
+      "comment": "Harikite to ikuyo",
+      "fan": 809038485,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30007,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 884807190699,
+        "trained_chara_id": 0,
+        "card_id": 103501,
+        "rank_score": 19860,
+        "rank": 19,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 3,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 3,
+        "register_time": "2026-08-17 11:52:52",
+        "factor_info_array": [
+          {
+            "factor_id": 303,
+            "level": 0
+          },
+          {
+            "factor_id": 3402,
+            "level": 0
+          },
+          {
+            "factor_id": 1000502,
+            "level": 0
+          },
+          {
+            "factor_id": 1001002,
             "level": 0
           },
           {
             "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1001902,
-            "level": 0
-          },
-          {
-            "factor_id": 1002002,
             "level": 0
           },
           {
@@ -8403,40 +8334,36 @@
             "level": 0
           },
           {
-            "factor_id": 2002201,
+            "factor_id": 2002802,
             "level": 0
           },
           {
-            "factor_id": 2003501,
+            "factor_id": 2003303,
             "level": 0
           },
           {
-            "factor_id": 2003603,
+            "factor_id": 2011101,
             "level": 0
           },
           {
-            "factor_id": 2010702,
+            "factor_id": 2011502,
             "level": 0
           },
           {
-            "factor_id": 2011702,
-            "level": 0
-          },
-          {
-            "factor_id": 10060102,
+            "factor_id": 10350101,
             "level": 0
           }
         ],
         "factor_extend_array": [],
-        "skill_count": 27
+        "skill_count": 23
       },
       "circle_info": {
-        "circle_id": 132902185,
-        "name": "Rose"
+        "circle_id": 313985233,
+        "name": "ENDCRYPTED"
       },
       "circle_user": {
-        "viewer_id": 456273473699,
-        "circle_id": 132902185,
+        "viewer_id": 884807190699,
+        "circle_id": 313985233,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -8447,240 +8374,58 @@
       "friend_state": 0
     },
     {
-      "viewer_id": 177794829731,
-      "name": "ナキト",
-      "honor_id": 505101,
+      "viewer_id": 433717523535,
+      "name": "Arcturus",
+      "honor_id": 100690,
       "honor_data": {
-        "honor_id": 505101
+        "honor_id": 100690
       },
-      "last_login_time": "2026-12-06 16:38:50",
+      "last_login_time": "2026-12-07 04:27:27",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "UmaL0l1FVE",
-      "fan": 427091712,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 177794829731,
-        "trained_chara_id": 0,
-        "card_id": 101701,
-        "rank_score": 14459,
-        "rank": 14,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 6,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 6,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 8,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-08-29 01:10:20",
-        "factor_info_array": [
-          {
-            "factor_id": 203,
-            "level": 0
-          },
-          {
-            "factor_id": 2202,
-            "level": 0
-          },
-          {
-            "factor_id": 1000501,
-            "level": 0
-          },
-          {
-            "factor_id": 2003301,
-            "level": 0
-          },
-          {
-            "factor_id": 2005902,
-            "level": 0
-          },
-          {
-            "factor_id": 2006002,
-            "level": 0
-          },
-          {
-            "factor_id": 10170102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 9
-      },
-      "circle_info": {
-        "circle_id": 884087142,
-        "name": "SD Clasic"
-      },
-      "circle_user": {
-        "viewer_id": 177794829731,
-        "circle_id": 884087142,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 696017326755,
-      "name": "Mateo",
-      "honor_id": 100106,
-      "honor_data": {
-        "honor_id": 100106
-      },
-      "last_login_time": "2026-12-06 16:39:01",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "Let’s have fun or something！",
-      "fan": 47754048,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 696017326755,
-        "trained_chara_id": 0,
-        "card_id": 104502,
-        "rank_score": 18987,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 4,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 1,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 3,
-        "register_time": "2026-10-23 04:05:43",
-        "factor_info_array": [
-          {
-            "factor_id": 302,
-            "level": 0
-          },
-          {
-            "factor_id": 3302,
-            "level": 0
-          },
-          {
-            "factor_id": 2003402,
-            "level": 0
-          },
-          {
-            "factor_id": 2005002,
-            "level": 0
-          },
-          {
-            "factor_id": 3000401,
-            "level": 0
-          },
-          {
-            "factor_id": 10450202,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 18
-      },
-      "circle_info": {
-        "circle_id": 599941767,
-        "name": "Honse4JGR"
-      },
-      "circle_user": {
-        "viewer_id": 696017326755,
-        "circle_id": 599941767,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 482332878118,
-      "name": "Jay",
-      "honor_id": 406101,
-      "honor_data": {
-        "honor_id": 406101
-      },
-      "last_login_time": "2026-12-06 02:05:40",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30010,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 452696636,
+      "fan": 120115555,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30010,
+        "support_card_id": 30028,
         "exp": 118185,
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 482332878118,
+        "viewer_id": 433717523535,
         "trained_chara_id": 0,
-        "card_id": 105001,
-        "rank_score": 10051,
-        "rank": 13,
+        "card_id": 103201,
+        "rank_score": 20486,
+        "rank": 21,
         "proper_ground_turf": 8,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 2,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 7,
-        "proper_distance_short": 2,
+        "proper_ground_dirt": 2,
+        "proper_running_style_nige": 3,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 6,
+        "proper_running_style_oikomi": 2,
+        "proper_distance_short": 1,
         "proper_distance_mile": 4,
         "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 4,
-        "register_time": "2025-09-06 23:30:09",
+        "proper_distance_long": 6,
+        "rarity": 5,
+        "talent_level": 3,
+        "register_time": "2026-08-29 00:48:36",
         "factor_info_array": [
           {
-            "factor_id": 203,
+            "factor_id": 502,
             "level": 0
           },
           {
-            "factor_id": 2402,
+            "factor_id": 1103,
             "level": 0
           },
           {
-            "factor_id": 1001902,
-            "level": 0
-          },
-          {
-            "factor_id": 2003302,
+            "factor_id": 2001302,
             "level": 0
           },
           {
@@ -8688,831 +8433,11 @@
             "level": 0
           },
           {
-            "factor_id": 2006202,
-            "level": 0
-          },
-          {
-            "factor_id": 10500101,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 8
-      },
-      "circle_info": {
-        "circle_id": 920368825,
-        "name": "Tsushima"
-      },
-      "circle_user": {
-        "viewer_id": 482332878118,
-        "circle_id": 920368825,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 419805209268,
-      "name": "SeparDNR2014",
-      "honor_id": 103102,
-      "honor_data": {
-        "honor_id": 103102
-      },
-      "last_login_time": "2026-12-06 16:39:01",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30106,
-      "partner_chara_id": 0,
-      "comment": "Air Groove is my beloved （＾＿－） ",
-      "fan": 162418267,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30106,
-        "exp": 56935,
-        "limit_break_count": 2
-      },
-      "user_trained_chara": {
-        "viewer_id": 419805209268,
-        "trained_chara_id": 0,
-        "card_id": 101801,
-        "rank_score": 20074,
-        "rank": 20,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 4,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 5,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 4,
-        "rarity": 5,
-        "talent_level": 5,
-        "register_time": "2026-08-03 15:05:10",
-        "factor_info_array": [
-          {
-            "factor_id": 302,
-            "level": 0
-          },
-          {
-            "factor_id": 3202,
-            "level": 0
-          },
-          {
-            "factor_id": 1001602,
-            "level": 0
-          },
-          {
-            "factor_id": 1002102,
-            "level": 0
-          },
-          {
-            "factor_id": 2005002,
-            "level": 0
-          },
-          {
-            "factor_id": 2007202,
-            "level": 0
-          },
-          {
-            "factor_id": 2011202,
-            "level": 0
-          },
-          {
-            "factor_id": 2013601,
-            "level": 0
-          },
-          {
-            "factor_id": 2013702,
-            "level": 0
-          },
-          {
-            "factor_id": 2016601,
-            "level": 0
-          },
-          {
-            "factor_id": 10180102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 21
-      },
-      "circle_info": {
-        "circle_id": 365070556,
-        "name": "DNR／LNR"
-      },
-      "circle_user": {
-        "viewer_id": 419805209268,
-        "circle_id": 365070556,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 177185111988,
-      "name": "good",
-      "honor_id": 100541,
-      "honor_data": {
-        "honor_id": 100541
-      },
-      "last_login_time": "2026-12-06 16:38:58",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30016,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 199013051,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30016,
-        "exp": 82935,
-        "limit_break_count": 3
-      },
-      "user_trained_chara": {
-        "viewer_id": 177185111988,
-        "trained_chara_id": 0,
-        "card_id": 101001,
-        "rank_score": 13544,
-        "rank": 14,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 6,
-        "proper_running_style_nige": 5,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 3,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 7,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 5,
-        "proper_distance_long": 1,
-        "rarity": 3,
-        "talent_level": 5,
-        "register_time": "2025-12-23 18:19:33",
-        "factor_info_array": [
-          {
-            "factor_id": 301,
-            "level": 0
-          },
-          {
-            "factor_id": 2202,
-            "level": 0
-          },
-          {
-            "factor_id": 2003301,
+            "factor_id": 2003803,
             "level": 0
           },
           {
             "factor_id": 2005702,
-            "level": 0
-          },
-          {
-            "factor_id": 2010501,
-            "level": 0
-          },
-          {
-            "factor_id": 2011202,
-            "level": 0
-          },
-          {
-            "factor_id": 3000201,
-            "level": 0
-          },
-          {
-            "factor_id": 10100102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 11
-      },
-      "circle_info": {
-        "circle_id": 731341167,
-        "name": "CursedCarb"
-      },
-      "circle_user": {
-        "viewer_id": 177185111988,
-        "circle_id": 731341167,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 560638684647,
-      "name": "Sir Sleepy",
-      "honor_id": 104502,
-      "honor_data": {
-        "honor_id": 104502
-      },
-      "last_login_time": "2026-12-06 12:57:49",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30016,
-      "partner_chara_id": 0,
-      "comment": "We are．．． Musume，Pretty Derby",
-      "fan": 164453520,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30016,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 560638684647,
-        "trained_chara_id": 0,
-        "card_id": 102602,
-        "rank_score": 18653,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 3,
-        "proper_running_style_sashi": 1,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 5,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-07-10 17:49:14",
-        "factor_info_array": [
-          {
-            "factor_id": 503,
-            "level": 0
-          },
-          {
-            "factor_id": 3202,
-            "level": 0
-          },
-          {
-            "factor_id": 1000502,
-            "level": 0
-          },
-          {
-            "factor_id": 2003301,
-            "level": 0
-          },
-          {
-            "factor_id": 2004301,
-            "level": 0
-          },
-          {
-            "factor_id": 2005402,
-            "level": 0
-          },
-          {
-            "factor_id": 2007403,
-            "level": 0
-          },
-          {
-            "factor_id": 2012502,
-            "level": 0
-          },
-          {
-            "factor_id": 2100102,
-            "level": 0
-          },
-          {
-            "factor_id": 3000202,
-            "level": 0
-          },
-          {
-            "factor_id": 10260202,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 19
-      },
-      "circle_info": {
-        "circle_id": 531605055,
-        "name": "Umapyuis"
-      },
-      "circle_user": {
-        "viewer_id": 560638684647,
-        "circle_id": 531605055,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 275916515453,
-      "name": "Kai",
-      "honor_id": 100150,
-      "honor_data": {
-        "honor_id": 100150
-      },
-      "last_login_time": "2026-12-06 16:38:52",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "PERSONA",
-      "fan": 93833819,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 275916515453,
-        "trained_chara_id": 0,
-        "card_id": 104002,
-        "rank_score": 18254,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 4,
-        "proper_running_style_nige": 3,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 8,
-        "proper_running_style_oikomi": 2,
-        "proper_distance_short": 2,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 6,
-        "proper_distance_long": 6,
-        "rarity": 3,
-        "talent_level": 4,
-        "register_time": "2026-07-08 04:09:33",
-        "factor_info_array": [
-          {
-            "factor_id": 502,
-            "level": 0
-          },
-          {
-            "factor_id": 2302,
-            "level": 0
-          },
-          {
-            "factor_id": 1000602,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1002102,
-            "level": 0
-          },
-          {
-            "factor_id": 2003302,
-            "level": 0
-          },
-          {
-            "factor_id": 2004602,
-            "level": 0
-          },
-          {
-            "factor_id": 2004802,
-            "level": 0
-          },
-          {
-            "factor_id": 2004902,
-            "level": 0
-          },
-          {
-            "factor_id": 2100502,
-            "level": 0
-          },
-          {
-            "factor_id": 2102102,
-            "level": 0
-          },
-          {
-            "factor_id": 10400202,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 15
-      },
-      "circle_info": {
-        "circle_id": 132538955,
-        "name": "v1horsefan"
-      },
-      "circle_user": {
-        "viewer_id": 275916515453,
-        "circle_id": 132538955,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 734553127421,
-      "name": "obi",
-      "honor_id": 503101,
-      "honor_data": {
-        "honor_id": 503101
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30036,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 38847403,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30036,
-        "exp": 23885,
-        "limit_break_count": 0
-      },
-      "user_trained_chara": {
-        "viewer_id": 734553127421,
-        "trained_chara_id": 0,
-        "card_id": 101901,
-        "rank_score": 15311,
-        "rank": 15,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 7,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 6,
-        "proper_distance_short": 2,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 3,
-        "rarity": 4,
-        "talent_level": 3,
-        "register_time": "2026-08-18 05:36:26",
-        "factor_info_array": [
-          {
-            "factor_id": 402,
-            "level": 0
-          },
-          {
-            "factor_id": 3301,
-            "level": 0
-          },
-          {
-            "factor_id": 1000102,
-            "level": 0
-          },
-          {
-            "factor_id": 1000301,
-            "level": 0
-          },
-          {
-            "factor_id": 1001602,
-            "level": 0
-          },
-          {
-            "factor_id": 2016801,
-            "level": 0
-          },
-          {
-            "factor_id": 10190102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 14
-      },
-      "circle_info": {
-        "circle_id": 189076284,
-        "name": "BodoqueCL"
-      },
-      "circle_user": {
-        "viewer_id": 734553127421,
-        "circle_id": 189076284,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 128819043938,
-      "name": "Maegami－Chan",
-      "honor_id": 100601,
-      "honor_data": {
-        "honor_id": 100601
-      },
-      "last_login_time": "2026-12-06 16:38:49",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "Tawawa on Monday",
-      "fan": 219885098,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 128819043938,
-        "trained_chara_id": 0,
-        "card_id": 100602,
-        "rank_score": 22213,
-        "rank": 25,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 7,
-        "proper_running_style_nige": 3,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 4,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 6,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-08-01 10:32:05",
-        "factor_info_array": [
-          {
-            "factor_id": 502,
-            "level": 0
-          },
-          {
-            "factor_id": 3303,
-            "level": 0
-          },
-          {
-            "factor_id": 1000702,
-            "level": 0
-          },
-          {
-            "factor_id": 2003502,
-            "level": 0
-          },
-          {
-            "factor_id": 2003602,
-            "level": 0
-          },
-          {
-            "factor_id": 2011102,
-            "level": 0
-          },
-          {
-            "factor_id": 2013502,
-            "level": 0
-          },
-          {
-            "factor_id": 2015701,
-            "level": 0
-          },
-          {
-            "factor_id": 2017002,
-            "level": 0
-          },
-          {
-            "factor_id": 2100701,
-            "level": 0
-          },
-          {
-            "factor_id": 10060201,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 17
-      },
-      "circle_info": {
-        "circle_id": 149221638,
-        "name": "Mr．Pierro"
-      },
-      "circle_user": {
-        "viewer_id": 128819043938,
-        "circle_id": 149221638,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 983493684066,
-      "name": "Fireboy Guest",
-      "honor_id": 102102,
-      "honor_data": {
-        "honor_id": 102102
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30004,
-      "partner_chara_id": 0,
-      "comment": "De Balatrito a Carreras de caballas，mi vida da vueltas",
-      "fan": 55991679,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30004,
-        "exp": 23885,
-        "limit_break_count": 0
-      },
-      "user_trained_chara": {
-        "viewer_id": 983493684066,
-        "trained_chara_id": 0,
-        "card_id": 100701,
-        "rank_score": 19848,
-        "rank": 19,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 6,
-        "proper_running_style_sashi": 6,
-        "proper_running_style_oikomi": 7,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 6,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 5,
-        "talent_level": 5,
-        "register_time": "2026-11-01 00:40:52",
-        "factor_info_array": [
-          {
-            "factor_id": 202,
-            "level": 0
-          },
-          {
-            "factor_id": 3403,
-            "level": 0
-          },
-          {
-            "factor_id": 1000502,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1001602,
-            "level": 0
-          },
-          {
-            "factor_id": 2001601,
-            "level": 0
-          },
-          {
-            "factor_id": 2005001,
-            "level": 0
-          },
-          {
-            "factor_id": 2006202,
-            "level": 0
-          },
-          {
-            "factor_id": 2014702,
-            "level": 0
-          },
-          {
-            "factor_id": 2014802,
-            "level": 0
-          },
-          {
-            "factor_id": 2016602,
-            "level": 0
-          },
-          {
-            "factor_id": 2100302,
-            "level": 0
-          },
-          {
-            "factor_id": 2100703,
-            "level": 0
-          },
-          {
-            "factor_id": 10070102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 19
-      },
-      "circle_info": {
-        "circle_id": 328016326,
-        "name": "antojantes"
-      },
-      "circle_user": {
-        "viewer_id": 983493684066,
-        "circle_id": 328016326,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 835631427682,
-      "name": "Tisza",
-      "honor_id": 104302,
-      "honor_data": {
-        "honor_id": 104302
-      },
-      "last_login_time": "2026-12-06 16:38:58",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "Let’s have fun！",
-      "fan": 106472098,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 835631427682,
-        "trained_chara_id": 0,
-        "card_id": 106002,
-        "rank_score": 18270,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 2,
-        "proper_running_style_senko": 8,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 4,
-        "proper_distance_short": 2,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-07-12 17:34:25",
-        "factor_info_array": [
-          {
-            "factor_id": 401,
-            "level": 0
-          },
-          {
-            "factor_id": 3402,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1001601,
-            "level": 0
-          },
-          {
-            "factor_id": 2004902,
             "level": 0
           },
           {
@@ -9524,24 +8449,642 @@
             "level": 0
           },
           {
-            "factor_id": 2100201,
+            "factor_id": 2016602,
             "level": 0
           },
           {
-            "factor_id": 2102101,
-            "level": 0
-          },
-          {
-            "factor_id": 10600202,
+            "factor_id": 10320102,
             "level": 0
           }
         ],
         "factor_extend_array": [],
-        "skill_count": 13
+        "skill_count": 18
+      },
+      "circle_info": {
+        "circle_id": 705219414,
+        "name": "UmaElysium"
+      },
+      "circle_user": {
+        "viewer_id": 433717523535,
+        "circle_id": 705219414,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 440299890795,
+      "name": "hana",
+      "honor_id": 502203,
+      "honor_data": {
+        "honor_id": 502203
+      },
+      "last_login_time": "2026-12-07 00:16:31",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30084,
+      "partner_chara_id": 0,
+      "comment": "o（＾＾o）howdy trainer！（o＾＾）o",
+      "fan": 124996119,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30084,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 440299890795,
+        "trained_chara_id": 0,
+        "card_id": 101002,
+        "rank_score": 13824,
+        "rank": 14,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 6,
+        "proper_running_style_nige": 6,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 5,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 7,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 3,
+        "proper_distance_long": 3,
+        "rarity": 5,
+        "talent_level": 4,
+        "register_time": "2026-08-14 06:19:30",
+        "factor_info_array": [
+          {
+            "factor_id": 502,
+            "level": 0
+          },
+          {
+            "factor_id": 2201,
+            "level": 0
+          },
+          {
+            "factor_id": 1000701,
+            "level": 0
+          },
+          {
+            "factor_id": 1001301,
+            "level": 0
+          },
+          {
+            "factor_id": 1001802,
+            "level": 0
+          },
+          {
+            "factor_id": 2000101,
+            "level": 0
+          },
+          {
+            "factor_id": 2001601,
+            "level": 0
+          },
+          {
+            "factor_id": 2002302,
+            "level": 0
+          },
+          {
+            "factor_id": 2004601,
+            "level": 0
+          },
+          {
+            "factor_id": 10100202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 15
+      },
+      "circle_info": {
+        "circle_id": 162983330,
+        "name": "umastoria"
+      },
+      "circle_user": {
+        "viewer_id": 440299890795,
+        "circle_id": 162983330,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 499624754155,
+      "name": "Thrayne",
+      "honor_id": 330201,
+      "honor_data": {
+        "honor_id": 330201
+      },
+      "last_login_time": "2026-12-06 21:04:47",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30010,
+      "partner_chara_id": 0,
+      "comment": "Ardan／Golshi Oshi，Stay Hydrated，Stay Calm，and Finish Strong．",
+      "fan": 458228109,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30010,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 499624754155,
+        "trained_chara_id": 0,
+        "card_id": 100601,
+        "rank_score": 18582,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 6,
+        "proper_running_style_nige": 2,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 5,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 6,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-06-21 08:33:33",
+        "factor_info_array": [
+          {
+            "factor_id": 503,
+            "level": 0
+          },
+          {
+            "factor_id": 3202,
+            "level": 0
+          },
+          {
+            "factor_id": 1000801,
+            "level": 0
+          },
+          {
+            "factor_id": 1001202,
+            "level": 0
+          },
+          {
+            "factor_id": 1001602,
+            "level": 0
+          },
+          {
+            "factor_id": 1002101,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 1002402,
+            "level": 0
+          },
+          {
+            "factor_id": 2003602,
+            "level": 0
+          },
+          {
+            "factor_id": 2004902,
+            "level": 0
+          },
+          {
+            "factor_id": 2007202,
+            "level": 0
+          },
+          {
+            "factor_id": 2010302,
+            "level": 0
+          },
+          {
+            "factor_id": 2013101,
+            "level": 0
+          },
+          {
+            "factor_id": 2013802,
+            "level": 0
+          },
+          {
+            "factor_id": 2015902,
+            "level": 0
+          },
+          {
+            "factor_id": 2016002,
+            "level": 0
+          },
+          {
+            "factor_id": 3000302,
+            "level": 0
+          },
+          {
+            "factor_id": 10060102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 24
+      },
+      "circle_info": {
+        "circle_id": 303839437,
+        "name": "HappyTimes"
+      },
+      "circle_user": {
+        "viewer_id": 499624754155,
+        "circle_id": 303839437,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 823666814715,
+      "name": "Admiral＿bard",
+      "honor_id": 401301,
+      "honor_data": {
+        "honor_id": 401301
+      },
+      "last_login_time": "2026-12-07 04:27:27",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30119,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 39347238,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30119,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 823666814715,
+        "trained_chara_id": 0,
+        "card_id": 102202,
+        "rank_score": 17525,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 4,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 3,
+        "proper_running_style_oikomi": 5,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 5,
+        "rarity": 3,
+        "talent_level": 2,
+        "register_time": "2026-10-22 21:12:23",
+        "factor_info_array": [
+          {
+            "factor_id": 402,
+            "level": 0
+          },
+          {
+            "factor_id": 2202,
+            "level": 0
+          },
+          {
+            "factor_id": 1001401,
+            "level": 0
+          },
+          {
+            "factor_id": 2001602,
+            "level": 0
+          },
+          {
+            "factor_id": 2005001,
+            "level": 0
+          },
+          {
+            "factor_id": 2010303,
+            "level": 0
+          },
+          {
+            "factor_id": 2016603,
+            "level": 0
+          },
+          {
+            "factor_id": 2100701,
+            "level": 0
+          },
+          {
+            "factor_id": 10220202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 19
+      },
+      "circle_info": {
+        "circle_id": 689550701,
+        "name": "～Umapyio～"
+      },
+      "circle_user": {
+        "viewer_id": 823666814715,
+        "circle_id": 689550701,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 976017471401,
+      "name": "FayeGanCeann",
+      "honor_id": 100106,
+      "honor_data": {
+        "honor_id": 100106
+      },
+      "last_login_time": "2026-12-07 04:27:13",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30101,
+      "partner_chara_id": 0,
+      "comment": "For Haru，Anything",
+      "fan": 65153660,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30101,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 976017471401,
+        "trained_chara_id": 0,
+        "card_id": 105202,
+        "rank_score": 21339,
+        "rank": 23,
+        "proper_ground_turf": 1,
+        "proper_ground_dirt": 7,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 1,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 7,
+        "proper_distance_short": 7,
+        "proper_distance_mile": 8,
+        "proper_distance_middle": 2,
+        "proper_distance_long": 2,
+        "rarity": 5,
+        "talent_level": 5,
+        "register_time": "2026-07-30 02:18:34",
+        "factor_info_array": [
+          {
+            "factor_id": 103,
+            "level": 0
+          },
+          {
+            "factor_id": 2401,
+            "level": 0
+          },
+          {
+            "factor_id": 2008502,
+            "level": 0
+          },
+          {
+            "factor_id": 2010702,
+            "level": 0
+          },
+          {
+            "factor_id": 2014401,
+            "level": 0
+          },
+          {
+            "factor_id": 10520202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 19
+      },
+      "circle_info": {
+        "circle_id": 644249019,
+        "name": "Sightseers"
+      },
+      "circle_user": {
+        "viewer_id": 976017471401,
+        "circle_id": 644249019,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 754231108137,
+      "name": "luisgamercool23",
+      "honor_id": 100101,
+      "honor_data": {
+        "honor_id": 100101
+      },
+      "last_login_time": "2026-12-07 01:10:25",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30052,
+      "partner_chara_id": 0,
+      "comment": "Hello ma’am will you help me find my son his name is Samuel",
+      "fan": 490704141,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30052,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 754231108137,
+        "trained_chara_id": 0,
+        "card_id": 101401,
+        "rank_score": 18482,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 6,
+        "proper_running_style_nige": 3,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 5,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 6,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-12-05 20:47:28",
+        "factor_info_array": [
+          {
+            "factor_id": 303,
+            "level": 0
+          },
+          {
+            "factor_id": 1102,
+            "level": 0
+          },
+          {
+            "factor_id": 1001002,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 2003302,
+            "level": 0
+          },
+          {
+            "factor_id": 2005102,
+            "level": 0
+          },
+          {
+            "factor_id": 2005602,
+            "level": 0
+          },
+          {
+            "factor_id": 2025502,
+            "level": 0
+          },
+          {
+            "factor_id": 10140102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 19
+      },
+      "circle_info": {
+        "circle_id": 975323207,
+        "name": "GLUFactory"
+      },
+      "circle_user": {
+        "viewer_id": 754231108137,
+        "circle_id": 975323207,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 492986340145,
+      "name": "Stars Valentine",
+      "honor_id": 101802,
+      "honor_data": {
+        "honor_id": 101802
+      },
+      "last_login_time": "2026-12-07 04:27:27",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 20012,
+      "partner_chara_id": 0,
+      "comment": "Get Rowdy",
+      "fan": 68834451,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 20012,
+        "exp": 74990,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 492986340145,
+        "trained_chara_id": 0,
+        "card_id": 100401,
+        "rank_score": 18122,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 4,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 3,
+        "proper_running_style_sashi": 1,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 6,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-09-18 17:47:13",
+        "factor_info_array": [
+          {
+            "factor_id": 501,
+            "level": 0
+          },
+          {
+            "factor_id": 3302,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 1002402,
+            "level": 0
+          },
+          {
+            "factor_id": 2003601,
+            "level": 0
+          },
+          {
+            "factor_id": 2102502,
+            "level": 0
+          },
+          {
+            "factor_id": 3000202,
+            "level": 0
+          },
+          {
+            "factor_id": 10040102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 17
       },
       "circle_info": null,
       "circle_user": {
-        "viewer_id": 835631427682,
+        "viewer_id": 492986340145,
         "circle_id": 0,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
@@ -9553,347 +9096,50 @@
       "friend_state": 0
     },
     {
-      "viewer_id": 269505217865,
-      "name": "Kate＿Kun",
-      "honor_id": 100705,
+      "viewer_id": 964697579399,
+      "name": "sky＿vie4",
+      "honor_id": 504102,
       "honor_data": {
-        "honor_id": 100705
+        "honor_id": 504102
       },
-      "last_login_time": "2026-12-06 16:39:00",
+      "last_login_time": "2026-12-07 04:27:18",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
-      "support_card_id": 30036,
+      "support_card_id": 30119,
       "partner_chara_id": 0,
       "comment": "Let's have fun!",
-      "fan": 210829251,
+      "fan": 80025954,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
       "team_evaluation_point": 0,
       "user_support_card": {
-        "support_card_id": 30036,
+        "support_card_id": 30119,
         "exp": 118185,
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 269505217865,
+        "viewer_id": 964697579399,
         "trained_chara_id": 0,
-        "card_id": 100601,
-        "rank_score": 20645,
-        "rank": 21,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 8,
-        "proper_running_style_nige": 2,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 4,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 6,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-11-24 08:43:30",
-        "factor_info_array": [
-          {
-            "factor_id": 303,
-            "level": 0
-          },
-          {
-            "factor_id": 1203,
-            "level": 0
-          },
-          {
-            "factor_id": 1000702,
-            "level": 0
-          },
-          {
-            "factor_id": 1001601,
-            "level": 0
-          },
-          {
-            "factor_id": 1002202,
-            "level": 0
-          },
-          {
-            "factor_id": 1002302,
-            "level": 0
-          },
-          {
-            "factor_id": 2003402,
-            "level": 0
-          },
-          {
-            "factor_id": 2003502,
-            "level": 0
-          },
-          {
-            "factor_id": 2005802,
-            "level": 0
-          },
-          {
-            "factor_id": 3000402,
-            "level": 0
-          },
-          {
-            "factor_id": 10060103,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 15
-      },
-      "circle_info": {
-        "circle_id": 645294933,
-        "name": "Umapyoi"
-      },
-      "circle_user": {
-        "viewer_id": 269505217865,
-        "circle_id": 645294933,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 301320215373,
-      "name": "Snailz",
-      "honor_id": 409101,
-      "honor_data": {
-        "honor_id": 409101
-      },
-      "last_login_time": "2026-12-06 16:38:54",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30134,
-      "partner_chara_id": 0,
-      "comment": "Heya",
-      "fan": 341477172,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30134,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 301320215373,
-        "trained_chara_id": 0,
-        "card_id": 101502,
-        "rank_score": 19265,
-        "rank": 18,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 3,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 3,
-        "proper_distance_middle": 8,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 3,
-        "register_time": "2026-11-17 12:52:44",
-        "factor_info_array": [
-          {
-            "factor_id": 102,
-            "level": 0
-          },
-          {
-            "factor_id": 3303,
-            "level": 0
-          },
-          {
-            "factor_id": 1001002,
-            "level": 0
-          },
-          {
-            "factor_id": 2013202,
-            "level": 0
-          },
-          {
-            "factor_id": 2015902,
-            "level": 0
-          },
-          {
-            "factor_id": 2016602,
-            "level": 0
-          },
-          {
-            "factor_id": 2017002,
-            "level": 0
-          },
-          {
-            "factor_id": 10150201,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 19
-      },
-      "circle_info": {
-        "circle_id": 230711013,
-        "name": "Avalon URA"
-      },
-      "circle_user": {
-        "viewer_id": 301320215373,
-        "circle_id": 230711013,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 778146980045,
-      "name": "Ben III",
-      "honor_id": 310102,
-      "honor_data": {
-        "honor_id": 310102
-      },
-      "last_login_time": "2026-12-06 16:38:55",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30010,
-      "partner_chara_id": 0,
-      "comment": "Umazing． ",
-      "fan": 100182293,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30010,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 778146980045,
-        "trained_chara_id": 0,
-        "card_id": 102501,
-        "rank_score": 19004,
-        "rank": 17,
-        "proper_ground_turf": 7,
+        "card_id": 103201,
+        "rank_score": 17142,
+        "rank": 16,
+        "proper_ground_turf": 8,
         "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 6,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 5,
+        "proper_running_style_nige": 3,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 6,
+        "proper_running_style_oikomi": 2,
         "proper_distance_short": 1,
-        "proper_distance_mile": 2,
-        "proper_distance_middle": 8,
+        "proper_distance_mile": 4,
+        "proper_distance_middle": 7,
         "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 4,
-        "register_time": "2026-12-04 22:32:28",
+        "rarity": 5,
+        "talent_level": 5,
+        "register_time": "2026-11-02 23:17:38",
         "factor_info_array": [
           {
             "factor_id": 502,
-            "level": 0
-          },
-          {
-            "factor_id": 3302,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 2003302,
-            "level": 0
-          },
-          {
-            "factor_id": 2006102,
-            "level": 0
-          },
-          {
-            "factor_id": 2014203,
-            "level": 0
-          },
-          {
-            "factor_id": 3000402,
-            "level": 0
-          },
-          {
-            "factor_id": 10250103,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 14
-      },
-      "circle_info": {
-        "circle_id": 738983518,
-        "name": "Umarangers"
-      },
-      "circle_user": {
-        "viewer_id": 778146980045,
-        "circle_id": 738983518,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 489420236749,
-      "name": "Chenche",
-      "honor_id": 103503,
-      "honor_data": {
-        "honor_id": 103503
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30029,
-      "partner_chara_id": 0,
-      "comment": "Rice Shower ＜3",
-      "fan": 182248090,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30029,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 489420236749,
-        "trained_chara_id": 0,
-        "card_id": 102002,
-        "rank_score": 22112,
-        "rank": 25,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 8,
-        "proper_running_style_sashi": 4,
-        "proper_running_style_oikomi": 3,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 5,
-        "proper_distance_middle": 8,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-08-24 19:03:39",
-        "factor_info_array": [
-          {
-            "factor_id": 203,
             "level": 0
           },
           {
@@ -9901,11 +9147,7 @@
             "level": 0
           },
           {
-            "factor_id": 1000502,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
+            "factor_id": 1001602,
             "level": 0
           },
           {
@@ -9913,19 +9155,11 @@
             "level": 0
           },
           {
-            "factor_id": 2000801,
+            "factor_id": 1002402,
             "level": 0
           },
           {
-            "factor_id": 2003302,
-            "level": 0
-          },
-          {
-            "factor_id": 2005102,
-            "level": 0
-          },
-          {
-            "factor_id": 2007102,
+            "factor_id": 2007601,
             "level": 0
           },
           {
@@ -9933,94 +9167,7 @@
             "level": 0
           },
           {
-            "factor_id": 3000401,
-            "level": 0
-          },
-          {
-            "factor_id": 10200203,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 15
-      },
-      "circle_info": {
-        "circle_id": 958222350,
-        "name": "RealMadrid"
-      },
-      "circle_user": {
-        "viewer_id": 489420236749,
-        "circle_id": 958222350,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 111883672877,
-      "name": "MexTwix",
-      "honor_id": 106501,
-      "honor_data": {
-        "honor_id": 106501
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30088,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 57302150,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30088,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 111883672877,
-        "trained_chara_id": 0,
-        "card_id": 103201,
-        "rank_score": 18302,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 3,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 6,
-        "proper_running_style_oikomi": 4,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 4,
-        "proper_distance_middle": 8,
-        "proper_distance_long": 8,
-        "rarity": 5,
-        "talent_level": 4,
-        "register_time": "2026-11-01 05:13:04",
-        "factor_info_array": [
-          {
-            "factor_id": 501,
-            "level": 0
-          },
-          {
-            "factor_id": 3302,
-            "level": 0
-          },
-          {
-            "factor_id": 1001002,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1002302,
+            "factor_id": 2102101,
             "level": 0
           },
           {
@@ -10029,15 +9176,15 @@
           }
         ],
         "factor_extend_array": [],
-        "skill_count": 15
+        "skill_count": 16
       },
       "circle_info": {
-        "circle_id": 110643504,
-        "name": "Bakushin！"
+        "circle_id": 163019901,
+        "name": "horse mtn"
       },
       "circle_user": {
-        "viewer_id": 111883672877,
-        "circle_id": 110643504,
+        "viewer_id": 964697579399,
+        "circle_id": 163019901,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -10048,875 +9195,19 @@
       "friend_state": 0
     },
     {
-      "viewer_id": 471002374329,
-      "name": "Cat",
-      "honor_id": 105403,
+      "viewer_id": 852374454919,
+      "name": "Kamel",
+      "honor_id": 103104,
       "honor_data": {
-        "honor_id": 105403
+        "honor_id": 103104
       },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30101,
-      "partner_chara_id": 0,
-      "comment": "Nekos train the best Umas！",
-      "fan": 606359878,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30101,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 471002374329,
-        "trained_chara_id": 0,
-        "card_id": 101701,
-        "rank_score": 18629,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 6,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 5,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 5,
-        "talent_level": 5,
-        "register_time": "2026-11-27 19:59:27",
-        "factor_info_array": [
-          {
-            "factor_id": 203,
-            "level": 0
-          },
-          {
-            "factor_id": 1103,
-            "level": 0
-          },
-          {
-            "factor_id": 1000501,
-            "level": 0
-          },
-          {
-            "factor_id": 1000602,
-            "level": 0
-          },
-          {
-            "factor_id": 1000702,
-            "level": 0
-          },
-          {
-            "factor_id": 1001102,
-            "level": 0
-          },
-          {
-            "factor_id": 2001902,
-            "level": 0
-          },
-          {
-            "factor_id": 2010302,
-            "level": 0
-          },
-          {
-            "factor_id": 2011502,
-            "level": 0
-          },
-          {
-            "factor_id": 2016602,
-            "level": 0
-          },
-          {
-            "factor_id": 2017002,
-            "level": 0
-          },
-          {
-            "factor_id": 10170102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 20
-      },
-      "circle_info": {
-        "circle_id": 387084942,
-        "name": "GENTLEMEN"
-      },
-      "circle_user": {
-        "viewer_id": 471002374329,
-        "circle_id": 387084942,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 131203759343,
-      "name": "TsukiEmily",
-      "honor_id": 100105,
-      "honor_data": {
-        "honor_id": 100105
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30036,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 180290130,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30036,
-        "exp": 82935,
-        "limit_break_count": 3
-      },
-      "user_trained_chara": {
-        "viewer_id": 131203759343,
-        "trained_chara_id": 0,
-        "card_id": 106801,
-        "rank_score": 14787,
-        "rank": 15,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 6,
-        "proper_running_style_sashi": 5,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 4,
-        "register_time": "2026-03-21 23:14:47",
-        "factor_info_array": [
-          {
-            "factor_id": 102,
-            "level": 0
-          },
-          {
-            "factor_id": 3202,
-            "level": 0
-          },
-          {
-            "factor_id": 1000502,
-            "level": 0
-          },
-          {
-            "factor_id": 1000602,
-            "level": 0
-          },
-          {
-            "factor_id": 1002402,
-            "level": 0
-          },
-          {
-            "factor_id": 2003303,
-            "level": 0
-          },
-          {
-            "factor_id": 2003702,
-            "level": 0
-          },
-          {
-            "factor_id": 2004301,
-            "level": 0
-          },
-          {
-            "factor_id": 2005102,
-            "level": 0
-          },
-          {
-            "factor_id": 2012201,
-            "level": 0
-          },
-          {
-            "factor_id": 2012702,
-            "level": 0
-          },
-          {
-            "factor_id": 10680101,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 14
-      },
-      "circle_info": {
-        "circle_id": 480094951,
-        "name": "GUAC"
-      },
-      "circle_user": {
-        "viewer_id": 131203759343,
-        "circle_id": 480094951,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 313286294639,
-      "name": "SheTopMyGun",
-      "honor_id": 310117,
-      "honor_data": {
-        "honor_id": 310117
-      },
-      "last_login_time": "2026-12-06 16:38:56",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30101,
-      "partner_chara_id": 0,
-      "comment": "Mambo",
-      "fan": 306301073,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30101,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 313286294639,
-        "trained_chara_id": 0,
-        "card_id": 101401,
-        "rank_score": 18844,
-        "rank": 17,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 6,
-        "proper_running_style_nige": 3,
-        "proper_running_style_senko": 8,
-        "proper_running_style_sashi": 8,
-        "proper_running_style_oikomi": 5,
-        "proper_distance_short": 2,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 3,
-        "register_time": "2026-07-07 16:16:05",
-        "factor_info_array": [
-          {
-            "factor_id": 103,
-            "level": 0
-          },
-          {
-            "factor_id": 3403,
-            "level": 0
-          },
-          {
-            "factor_id": 2004602,
-            "level": 0
-          },
-          {
-            "factor_id": 2005102,
-            "level": 0
-          },
-          {
-            "factor_id": 2005701,
-            "level": 0
-          },
-          {
-            "factor_id": 2013102,
-            "level": 0
-          },
-          {
-            "factor_id": 2016402,
-            "level": 0
-          },
-          {
-            "factor_id": 2100102,
-            "level": 0
-          },
-          {
-            "factor_id": 2102301,
-            "level": 0
-          },
-          {
-            "factor_id": 3000203,
-            "level": 0
-          },
-          {
-            "factor_id": 10140103,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 18
-      },
-      "circle_info": {
-        "circle_id": 753880129,
-        "name": "TeamMambo"
-      },
-      "circle_user": {
-        "viewer_id": 313286294639,
-        "circle_id": 753880129,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 194560390191,
-      "name": "Yoisaki",
-      "honor_id": 502205,
-      "honor_data": {
-        "honor_id": 502205
-      },
-      "last_login_time": "2026-12-06 16:38:51",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30081,
-      "partner_chara_id": 0,
-      "comment": "The sky lights up with you",
-      "fan": 65200167,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30081,
-        "exp": 82935,
-        "limit_break_count": 3
-      },
-      "user_trained_chara": {
-        "viewer_id": 194560390191,
-        "trained_chara_id": 0,
-        "card_id": 104901,
-        "rank_score": 17807,
-        "rank": 17,
-        "proper_ground_turf": 8,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 5,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 6,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-10-12 02:49:29",
-        "factor_info_array": [
-          {
-            "factor_id": 102,
-            "level": 0
-          },
-          {
-            "factor_id": 3402,
-            "level": 0
-          },
-          {
-            "factor_id": 1001202,
-            "level": 0
-          },
-          {
-            "factor_id": 1002302,
-            "level": 0
-          },
-          {
-            "factor_id": 2005002,
-            "level": 0
-          },
-          {
-            "factor_id": 2013902,
-            "level": 0
-          },
-          {
-            "factor_id": 2016902,
-            "level": 0
-          },
-          {
-            "factor_id": 2100102,
-            "level": 0
-          },
-          {
-            "factor_id": 10490101,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 13
-      },
-      "circle_info": {
-        "circle_id": 860671858,
-        "name": "durka"
-      },
-      "circle_user": {
-        "viewer_id": 194560390191,
-        "circle_id": 860671858,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 275329938735,
-      "name": "Tkut",
-      "honor_id": 411201,
-      "honor_data": {
-        "honor_id": 411201
-      },
-      "last_login_time": "2026-12-06 16:39:00",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30078,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 233373307,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30078,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 275329938735,
-        "trained_chara_id": 0,
-        "card_id": 101701,
-        "rank_score": 24850,
-        "rank": 31,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 7,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 5,
-        "proper_distance_short": 3,
-        "proper_distance_mile": 7,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 5,
-        "register_time": "2026-12-02 00:33:48",
-        "factor_info_array": [
-          {
-            "factor_id": 503,
-            "level": 0
-          },
-          {
-            "factor_id": 3401,
-            "level": 0
-          },
-          {
-            "factor_id": 1002302,
-            "level": 0
-          },
-          {
-            "factor_id": 2003302,
-            "level": 0
-          },
-          {
-            "factor_id": 2005102,
-            "level": 0
-          },
-          {
-            "factor_id": 2005801,
-            "level": 0
-          },
-          {
-            "factor_id": 2025302,
-            "level": 0
-          },
-          {
-            "factor_id": 2025502,
-            "level": 0
-          },
-          {
-            "factor_id": 2100302,
-            "level": 0
-          },
-          {
-            "factor_id": 10170102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 19
-      },
-      "circle_info": {
-        "circle_id": 558007525,
-        "name": "UmaFamilia"
-      },
-      "circle_user": {
-        "viewer_id": 275329938735,
-        "circle_id": 558007525,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 567692763537,
-      "name": "Hayden",
-      "honor_id": 102102,
-      "honor_data": {
-        "honor_id": 102102
-      },
-      "last_login_time": "2026-12-06 16:38:59",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 249804168,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 567692763537,
-        "trained_chara_id": 0,
-        "card_id": 100701,
-        "rank_score": 9301,
-        "rank": 12,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 6,
-        "proper_running_style_oikomi": 7,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 5,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 5,
-        "register_time": "2025-08-21 02:24:21",
-        "factor_info_array": [
-          {
-            "factor_id": 103,
-            "level": 0
-          },
-          {
-            "factor_id": 2403,
-            "level": 0
-          },
-          {
-            "factor_id": 1000301,
-            "level": 0
-          },
-          {
-            "factor_id": 1001003,
-            "level": 0
-          },
-          {
-            "factor_id": 2003301,
-            "level": 0
-          },
-          {
-            "factor_id": 2003501,
-            "level": 0
-          },
-          {
-            "factor_id": 2004501,
-            "level": 0
-          },
-          {
-            "factor_id": 2014802,
-            "level": 0
-          },
-          {
-            "factor_id": 10070101,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 7
-      },
-      "circle_info": {
-        "circle_id": 502282938,
-        "name": "neigh"
-      },
-      "circle_user": {
-        "viewer_id": 567692763537,
-        "circle_id": 502282938,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 607935673602,
-      "name": "Veilwolf",
-      "honor_id": 100104,
-      "honor_data": {
-        "honor_id": 100104
-      },
-      "last_login_time": "2026-12-06 16:38:50",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30028,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 66291456,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30028,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 607935673602,
-        "trained_chara_id": 0,
-        "card_id": 103701,
-        "rank_score": 11682,
-        "rank": 13,
-        "proper_ground_turf": 7,
-        "proper_ground_dirt": 1,
-        "proper_running_style_nige": 1,
-        "proper_running_style_senko": 6,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 5,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 4,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 4,
-        "talent_level": 4,
-        "register_time": "2025-11-11 17:38:25",
-        "factor_info_array": [
-          {
-            "factor_id": 501,
-            "level": 0
-          },
-          {
-            "factor_id": 2302,
-            "level": 0
-          },
-          {
-            "factor_id": 1001002,
-            "level": 0
-          },
-          {
-            "factor_id": 1001601,
-            "level": 0
-          },
-          {
-            "factor_id": 1002401,
-            "level": 0
-          },
-          {
-            "factor_id": 2004602,
-            "level": 0
-          },
-          {
-            "factor_id": 2005002,
-            "level": 0
-          },
-          {
-            "factor_id": 2016302,
-            "level": 0
-          },
-          {
-            "factor_id": 10370102,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 7
-      },
-      "circle_info": {
-        "circle_id": 219034454,
-        "name": "Index BR"
-      },
-      "circle_user": {
-        "viewer_id": 607935673602,
-        "circle_id": 219034454,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 519058143234,
-      "name": "Marc",
-      "honor_id": 100106,
-      "honor_data": {
-        "honor_id": 100106
-      },
-      "last_login_time": "2026-12-06 13:09:11",
-      "leader_chara_id": 0,
-      "leader_chara_dress_id": 0,
-      "support_card_id": 30101,
-      "partner_chara_id": 0,
-      "comment": "Let's have fun!",
-      "fan": 281406344,
-      "rank_score": 0,
-      "team_stadium_win_count": 0,
-      "single_mode_play_count": 0,
-      "team_evaluation_point": 0,
-      "user_support_card": {
-        "support_card_id": 30101,
-        "exp": 118185,
-        "limit_break_count": 4
-      },
-      "user_trained_chara": {
-        "viewer_id": 519058143234,
-        "trained_chara_id": 0,
-        "card_id": 101502,
-        "rank_score": 18886,
-        "rank": 17,
-        "proper_ground_turf": 8,
-        "proper_ground_dirt": 3,
-        "proper_running_style_nige": 5,
-        "proper_running_style_senko": 7,
-        "proper_running_style_sashi": 7,
-        "proper_running_style_oikomi": 1,
-        "proper_distance_short": 1,
-        "proper_distance_mile": 3,
-        "proper_distance_middle": 7,
-        "proper_distance_long": 7,
-        "rarity": 3,
-        "talent_level": 3,
-        "register_time": "2026-09-17 01:21:11",
-        "factor_info_array": [
-          {
-            "factor_id": 303,
-            "level": 0
-          },
-          {
-            "factor_id": 3302,
-            "level": 0
-          },
-          {
-            "factor_id": 1000502,
-            "level": 0
-          },
-          {
-            "factor_id": 1001201,
-            "level": 0
-          },
-          {
-            "factor_id": 1001902,
-            "level": 0
-          },
-          {
-            "factor_id": 1002302,
-            "level": 0
-          },
-          {
-            "factor_id": 2002602,
-            "level": 0
-          },
-          {
-            "factor_id": 2003501,
-            "level": 0
-          },
-          {
-            "factor_id": 2007202,
-            "level": 0
-          },
-          {
-            "factor_id": 2013102,
-            "level": 0
-          },
-          {
-            "factor_id": 2015903,
-            "level": 0
-          },
-          {
-            "factor_id": 2016003,
-            "level": 0
-          },
-          {
-            "factor_id": 2017002,
-            "level": 0
-          },
-          {
-            "factor_id": 2019002,
-            "level": 0
-          },
-          {
-            "factor_id": 2100702,
-            "level": 0
-          },
-          {
-            "factor_id": 10150202,
-            "level": 0
-          }
-        ],
-        "factor_extend_array": [],
-        "skill_count": 22
-      },
-      "circle_info": {
-        "circle_id": 399155902,
-        "name": "tyfp"
-      },
-      "circle_user": {
-        "viewer_id": 519058143234,
-        "circle_id": 399155902,
-        "membership": 0,
-        "join_time": "0000-00-00 00:00:00",
-        "penalty_end_time": "0000-00-00 00:00:00",
-        "item_request_end_time": "0000-00-00 00:00:00",
-        "last_check_post_id": 0,
-        "ranking_result_check_time": "0000-00-00 00:00:00"
-      },
-      "friend_state": 0
-    },
-    {
-      "viewer_id": 630419779833,
-      "name": "Vinh",
-      "honor_id": 402101,
-      "honor_data": {
-        "honor_id": 402101
-      },
-      "last_login_time": "2026-12-06 13:14:44",
+      "last_login_time": "2026-12-07 04:27:27",
       "leader_chara_id": 0,
       "leader_chara_dress_id": 0,
       "support_card_id": 30052,
       "partner_chara_id": 0,
-      "comment": "big hat on top",
-      "fan": 1892835808,
+      "comment": "Let's have fun!",
+      "fan": 1473031924,
       "rank_score": 0,
       "team_stadium_win_count": 0,
       "single_mode_play_count": 0,
@@ -10927,27 +9218,1574 @@
         "limit_break_count": 4
       },
       "user_trained_chara": {
-        "viewer_id": 630419779833,
+        "viewer_id": 852374454919,
         "trained_chara_id": 0,
-        "card_id": 102602,
-        "rank_score": 12669,
+        "card_id": 106801,
+        "rank_score": 13938,
         "rank": 14,
         "proper_ground_turf": 7,
-        "proper_ground_dirt": 2,
+        "proper_ground_dirt": 1,
         "proper_running_style_nige": 7,
-        "proper_running_style_senko": 3,
-        "proper_running_style_sashi": 2,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 5,
         "proper_running_style_oikomi": 1,
         "proper_distance_short": 5,
-        "proper_distance_mile": 8,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 5,
+        "register_time": "2026-06-13 08:32:05",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 2102,
+            "level": 0
+          },
+          {
+            "factor_id": 1000303,
+            "level": 0
+          },
+          {
+            "factor_id": 2002603,
+            "level": 0
+          },
+          {
+            "factor_id": 2003701,
+            "level": 0
+          },
+          {
+            "factor_id": 10680102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 16
+      },
+      "circle_info": {
+        "circle_id": 322486855,
+        "name": "〔ー・RΘΘK・ー〕"
+      },
+      "circle_user": {
+        "viewer_id": 852374454919,
+        "circle_id": 322486855,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 990322114436,
+      "name": "JUG",
+      "honor_id": 100605,
+      "honor_data": {
+        "honor_id": 100605
+      },
+      "last_login_time": "2026-12-07 04:27:27",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30101,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 29310404,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30101,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 990322114436,
+        "trained_chara_id": 0,
+        "card_id": 101502,
+        "rank_score": 22644,
+        "rank": 26,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 3,
+        "proper_running_style_nige": 5,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 4,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 1,
+        "register_time": "2026-07-24 14:29:02",
+        "factor_info_array": [
+          {
+            "factor_id": 503,
+            "level": 0
+          },
+          {
+            "factor_id": 3302,
+            "level": 0
+          },
+          {
+            "factor_id": 1000501,
+            "level": 0
+          },
+          {
+            "factor_id": 1001202,
+            "level": 0
+          },
+          {
+            "factor_id": 2003302,
+            "level": 0
+          },
+          {
+            "factor_id": 2015702,
+            "level": 0
+          },
+          {
+            "factor_id": 2023702,
+            "level": 0
+          },
+          {
+            "factor_id": 10150202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 15
+      },
+      "circle_info": null,
+      "circle_user": {
+        "viewer_id": 990322114436,
+        "circle_id": 0,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 386423275920,
+      "name": "Slendie",
+      "honor_id": 401102,
+      "honor_data": {
+        "honor_id": 401102
+      },
+      "last_login_time": "2026-12-07 01:24:23",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30010,
+      "partner_chara_id": 0,
+      "comment": "Loopa mains for oshi gains！",
+      "fan": 736237543,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30010,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 386423275920,
+        "trained_chara_id": 0,
+        "card_id": 103401,
+        "rank_score": 10793,
+        "rank": 13,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 7,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 7,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 6,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-12-06 03:32:51",
+        "factor_info_array": [
+          {
+            "factor_id": 102,
+            "level": 0
+          },
+          {
+            "factor_id": 2402,
+            "level": 0
+          },
+          {
+            "factor_id": 1001901,
+            "level": 0
+          },
+          {
+            "factor_id": 2004601,
+            "level": 0
+          },
+          {
+            "factor_id": 2004901,
+            "level": 0
+          },
+          {
+            "factor_id": 2013101,
+            "level": 0
+          },
+          {
+            "factor_id": 2015901,
+            "level": 0
+          },
+          {
+            "factor_id": 2016001,
+            "level": 0
+          },
+          {
+            "factor_id": 2016101,
+            "level": 0
+          },
+          {
+            "factor_id": 2016501,
+            "level": 0
+          },
+          {
+            "factor_id": 2016601,
+            "level": 0
+          },
+          {
+            "factor_id": 2020301,
+            "level": 0
+          },
+          {
+            "factor_id": 2025501,
+            "level": 0
+          },
+          {
+            "factor_id": 2100901,
+            "level": 0
+          },
+          {
+            "factor_id": 3000202,
+            "level": 0
+          },
+          {
+            "factor_id": 10340101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 16
+      },
+      "circle_info": {
+        "circle_id": 670672507,
+        "name": "UmaDynasty"
+      },
+      "circle_user": {
+        "viewer_id": 386423275920,
+        "circle_id": 670672507,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 882462881424,
+      "name": "Raiku",
+      "honor_id": 105602,
+      "honor_data": {
+        "honor_id": 105602
+      },
+      "last_login_time": "2026-12-07 00:39:34",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 20008,
+      "partner_chara_id": 0,
+      "comment": "Persona fan en decadencia ",
+      "fan": 499698761,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 20008,
+        "exp": 74990,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 882462881424,
+        "trained_chara_id": 0,
+        "card_id": 103201,
+        "rank_score": 16424,
+        "rank": 16,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 2,
+        "proper_running_style_nige": 3,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 6,
+        "proper_running_style_oikomi": 2,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 5,
         "proper_distance_middle": 7,
         "proper_distance_long": 6,
         "rarity": 4,
+        "talent_level": 3,
+        "register_time": "2026-07-28 20:51:57",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 3302,
+            "level": 0
+          },
+          {
+            "factor_id": 1001703,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 1002303,
+            "level": 0
+          },
+          {
+            "factor_id": 1002401,
+            "level": 0
+          },
+          {
+            "factor_id": 2001302,
+            "level": 0
+          },
+          {
+            "factor_id": 2011001,
+            "level": 0
+          },
+          {
+            "factor_id": 2013103,
+            "level": 0
+          },
+          {
+            "factor_id": 2100701,
+            "level": 0
+          },
+          {
+            "factor_id": 10320101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 27
+      },
+      "circle_info": {
+        "circle_id": 336809439,
+        "name": "UMAPYOI"
+      },
+      "circle_user": {
+        "viewer_id": 882462881424,
+        "circle_id": 336809439,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 337296251320,
+      "name": "TomCat",
+      "honor_id": 101802,
+      "honor_data": {
+        "honor_id": 101802
+      },
+      "last_login_time": "2026-12-06 18:10:53",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30016,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 336651974,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30016,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 337296251320,
+        "trained_chara_id": 0,
+        "card_id": 100201,
+        "rank_score": 19178,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 5,
+        "proper_running_style_sashi": 3,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 4,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 4,
+        "rarity": 4,
         "talent_level": 5,
-        "register_time": "2026-04-09 07:34:08",
+        "register_time": "2026-09-13 14:16:42",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 3303,
+            "level": 0
+          },
+          {
+            "factor_id": 1000902,
+            "level": 0
+          },
+          {
+            "factor_id": 1001202,
+            "level": 0
+          },
+          {
+            "factor_id": 1001702,
+            "level": 0
+          },
+          {
+            "factor_id": 1001802,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 2007102,
+            "level": 0
+          },
+          {
+            "factor_id": 2008502,
+            "level": 0
+          },
+          {
+            "factor_id": 2012501,
+            "level": 0
+          },
+          {
+            "factor_id": 2016603,
+            "level": 0
+          },
+          {
+            "factor_id": 10020102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 28
+      },
+      "circle_info": {
+        "circle_id": 841327852,
+        "name": "Umatsuri"
+      },
+      "circle_user": {
+        "viewer_id": 337296251320,
+        "circle_id": 841327852,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 174951695800,
+      "name": "NuGGss",
+      "honor_id": 502205,
+      "honor_data": {
+        "honor_id": 502205
+      },
+      "last_login_time": "2026-12-07 04:27:21",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30107,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 29706952,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30107,
+        "exp": 56935,
+        "limit_break_count": 2
+      },
+      "user_trained_chara": {
+        "viewer_id": 174951695800,
+        "trained_chara_id": 0,
+        "card_id": 105701,
+        "rank_score": 18223,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 2,
+        "proper_running_style_nige": 2,
+        "proper_running_style_senko": 3,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 7,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 1,
+        "register_time": "2026-12-04 05:40:10",
+        "factor_info_array": [
+          {
+            "factor_id": 202,
+            "level": 0
+          },
+          {
+            "factor_id": 2402,
+            "level": 0
+          },
+          {
+            "factor_id": 1000502,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 2010302,
+            "level": 0
+          },
+          {
+            "factor_id": 2011102,
+            "level": 0
+          },
+          {
+            "factor_id": 2015902,
+            "level": 0
+          },
+          {
+            "factor_id": 3000502,
+            "level": 0
+          },
+          {
+            "factor_id": 10570102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 16
+      },
+      "circle_info": {
+        "circle_id": 266992613,
+        "name": "Sniff Glue"
+      },
+      "circle_user": {
+        "viewer_id": 174951695800,
+        "circle_id": 266992613,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 272257169164,
+      "name": "VetProf",
+      "honor_id": 402102,
+      "honor_data": {
+        "honor_id": 402102
+      },
+      "last_login_time": "2026-12-06 23:07:33",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30101,
+      "partner_chara_id": 0,
+      "comment": "fish",
+      "fan": 347042592,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30101,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 272257169164,
+        "trained_chara_id": 0,
+        "card_id": 102001,
+        "rank_score": 18231,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 4,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 4,
+        "proper_running_style_oikomi": 3,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 6,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-08-23 01:17:10",
+        "factor_info_array": [
+          {
+            "factor_id": 503,
+            "level": 0
+          },
+          {
+            "factor_id": 3403,
+            "level": 0
+          },
+          {
+            "factor_id": 1000702,
+            "level": 0
+          },
+          {
+            "factor_id": 1000802,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 1002003,
+            "level": 0
+          },
+          {
+            "factor_id": 1002402,
+            "level": 0
+          },
+          {
+            "factor_id": 2002302,
+            "level": 0
+          },
+          {
+            "factor_id": 2011102,
+            "level": 0
+          },
+          {
+            "factor_id": 2015201,
+            "level": 0
+          },
+          {
+            "factor_id": 2016002,
+            "level": 0
+          },
+          {
+            "factor_id": 10200102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 28
+      },
+      "circle_info": {
+        "circle_id": 156390839,
+        "name": "Honse"
+      },
+      "circle_user": {
+        "viewer_id": 272257169164,
+        "circle_id": 156390839,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 473408304780,
+      "name": "Mochii",
+      "honor_id": 504101,
+      "honor_data": {
+        "honor_id": 504101
+      },
+      "last_login_time": "2026-12-07 04:27:26",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30134,
+      "partner_chara_id": 0,
+      "comment": "．",
+      "fan": 296109685,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30134,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 473408304780,
+        "trained_chara_id": 0,
+        "card_id": 101802,
+        "rank_score": 18610,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 4,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 7,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 4,
+        "rarity": 3,
+        "talent_level": 5,
+        "register_time": "2026-07-16 12:40:30",
         "factor_info_array": [
           {
             "factor_id": 303,
+            "level": 0
+          },
+          {
+            "factor_id": 3202,
+            "level": 0
+          },
+          {
+            "factor_id": 1000302,
+            "level": 0
+          },
+          {
+            "factor_id": 2001902,
+            "level": 0
+          },
+          {
+            "factor_id": 2003301,
+            "level": 0
+          },
+          {
+            "factor_id": 2004602,
+            "level": 0
+          },
+          {
+            "factor_id": 2007602,
+            "level": 0
+          },
+          {
+            "factor_id": 2011502,
+            "level": 0
+          },
+          {
+            "factor_id": 2013203,
+            "level": 0
+          },
+          {
+            "factor_id": 2100102,
+            "level": 0
+          },
+          {
+            "factor_id": 2102202,
+            "level": 0
+          },
+          {
+            "factor_id": 10180202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 16
+      },
+      "circle_info": null,
+      "circle_user": {
+        "viewer_id": 473408304780,
+        "circle_id": 0,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 549246711542,
+      "name": "darka",
+      "honor_id": 103602,
+      "honor_data": {
+        "honor_id": 103602
+      },
+      "last_login_time": "2026-12-06 23:56:41",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30034,
+      "partner_chara_id": 0,
+      "comment": "god i love Agnes Tachyon",
+      "fan": 69054103,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30034,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 549246711542,
+        "trained_chara_id": 0,
+        "card_id": 102501,
+        "rank_score": 10784,
+        "rank": 13,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 5,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 6,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 2,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 3,
+        "register_time": "2025-12-09 20:44:31",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 3402,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 10250101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 12
+      },
+      "circle_info": {
+        "circle_id": 444666085,
+        "name": "Negara SND"
+      },
+      "circle_user": {
+        "viewer_id": 549246711542,
+        "circle_id": 444666085,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 319251040879,
+      "name": "thaivachi",
+      "honor_id": 105001,
+      "honor_data": {
+        "honor_id": 105001
+      },
+      "last_login_time": "2026-12-07 04:27:25",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30117,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 54142049,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30117,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 319251040879,
+        "trained_chara_id": 0,
+        "card_id": 102701,
+        "rank_score": 17989,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 2,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 3,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 1,
+        "register_time": "2026-09-19 17:09:25",
+        "factor_info_array": [
+          {
+            "factor_id": 302,
+            "level": 0
+          },
+          {
+            "factor_id": 1102,
+            "level": 0
+          },
+          {
+            "factor_id": 1001502,
+            "level": 0
+          },
+          {
+            "factor_id": 2004302,
+            "level": 0
+          },
+          {
+            "factor_id": 2004502,
+            "level": 0
+          },
+          {
+            "factor_id": 2006002,
+            "level": 0
+          },
+          {
+            "factor_id": 2006402,
+            "level": 0
+          },
+          {
+            "factor_id": 2012402,
+            "level": 0
+          },
+          {
+            "factor_id": 2020802,
+            "level": 0
+          },
+          {
+            "factor_id": 10270102,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 22
+      },
+      "circle_info": {
+        "circle_id": 544507322,
+        "name": "MyLilUma"
+      },
+      "circle_user": {
+        "viewer_id": 319251040879,
+        "circle_id": 544507322,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 764350300518,
+      "name": "Ogurisgreed",
+      "honor_id": 100614,
+      "honor_data": {
+        "honor_id": 100614
+      },
+      "last_login_time": "2026-12-07 04:27:14",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30100,
+      "partner_chara_id": 0,
+      "comment": "Fatty",
+      "fan": 49299236,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30100,
+        "exp": 82935,
+        "limit_break_count": 3
+      },
+      "user_trained_chara": {
+        "viewer_id": 764350300518,
+        "trained_chara_id": 0,
+        "card_id": 102701,
+        "rank_score": 19794,
+        "rank": 19,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 2,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 2,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 5,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 1,
+        "register_time": "2026-07-21 12:24:50",
+        "factor_info_array": [
+          {
+            "factor_id": 102,
+            "level": 0
+          },
+          {
+            "factor_id": 3301,
+            "level": 0
+          },
+          {
+            "factor_id": 1001001,
+            "level": 0
+          },
+          {
+            "factor_id": 2001502,
+            "level": 0
+          },
+          {
+            "factor_id": 2003501,
+            "level": 0
+          },
+          {
+            "factor_id": 2008202,
+            "level": 0
+          },
+          {
+            "factor_id": 2100102,
+            "level": 0
+          },
+          {
+            "factor_id": 3000202,
+            "level": 0
+          },
+          {
+            "factor_id": 10270103,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 19
+      },
+      "circle_info": {
+        "circle_id": 150510971,
+        "name": "You do You"
+      },
+      "circle_user": {
+        "viewer_id": 764350300518,
+        "circle_id": 150510971,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 595062358118,
+      "name": "Vii",
+      "honor_id": 100104,
+      "honor_data": {
+        "honor_id": 100104
+      },
+      "last_login_time": "2026-12-06 17:10:11",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30113,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 68060200,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30113,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 595062358118,
+        "trained_chara_id": 0,
+        "card_id": 106802,
+        "rank_score": 17839,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 8,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 6,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 1,
+        "register_time": "2026-10-27 23:12:38",
+        "factor_info_array": [
+          {
+            "factor_id": 302,
+            "level": 0
+          },
+          {
+            "factor_id": 3403,
+            "level": 0
+          },
+          {
+            "factor_id": 1000602,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 2012602,
+            "level": 0
+          },
+          {
+            "factor_id": 2012802,
+            "level": 0
+          },
+          {
+            "factor_id": 2014301,
+            "level": 0
+          },
+          {
+            "factor_id": 2023702,
+            "level": 0
+          },
+          {
+            "factor_id": 2100702,
+            "level": 0
+          },
+          {
+            "factor_id": 10680202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 25
+      },
+      "circle_info": {
+        "circle_id": 804586006,
+        "name": "uma club"
+      },
+      "circle_user": {
+        "viewer_id": 595062358118,
+        "circle_id": 804586006,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 502707166970,
+      "name": "poh",
+      "honor_id": 100611,
+      "honor_data": {
+        "honor_id": 100611
+      },
+      "last_login_time": "2026-12-06 20:28:40",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30137,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 100446558,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30137,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 502707166970,
+        "trained_chara_id": 0,
+        "card_id": 100201,
+        "rank_score": 21534,
+        "rank": 23,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 5,
+        "proper_running_style_sashi": 3,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 4,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 3,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-07-31 01:56:33",
+        "factor_info_array": [
+          {
+            "factor_id": 302,
+            "level": 0
+          },
+          {
+            "factor_id": 3303,
+            "level": 0
+          },
+          {
+            "factor_id": 1001603,
+            "level": 0
+          },
+          {
+            "factor_id": 2003302,
+            "level": 0
+          },
+          {
+            "factor_id": 2004302,
+            "level": 0
+          },
+          {
+            "factor_id": 2012502,
+            "level": 0
+          },
+          {
+            "factor_id": 10020101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 16
+      },
+      "circle_info": {
+        "circle_id": 623768823,
+        "name": "Caballas"
+      },
+      "circle_user": {
+        "viewer_id": 502707166970,
+        "circle_id": 623768823,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 370698102522,
+      "name": "Borubarii ",
+      "honor_id": 402101,
+      "honor_data": {
+        "honor_id": 402101
+      },
+      "last_login_time": "2026-12-06 23:54:51",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30101,
+      "partner_chara_id": 0,
+      "comment": "hihi Sumi tu byla",
+      "fan": 1661241644,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30101,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 370698102522,
+        "trained_chara_id": 0,
+        "card_id": 101502,
+        "rank_score": 18757,
+        "rank": 17,
+        "proper_ground_turf": 8,
+        "proper_ground_dirt": 3,
+        "proper_running_style_nige": 5,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 4,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 7,
+        "rarity": 4,
+        "talent_level": 5,
+        "register_time": "2026-08-10 07:44:40",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 3401,
+            "level": 0
+          },
+          {
+            "factor_id": 1000502,
+            "level": 0
+          },
+          {
+            "factor_id": 1001002,
+            "level": 0
+          },
+          {
+            "factor_id": 2000102,
+            "level": 0
+          },
+          {
+            "factor_id": 2000401,
+            "level": 0
+          },
+          {
+            "factor_id": 2001402,
+            "level": 0
+          },
+          {
+            "factor_id": 2005002,
+            "level": 0
+          },
+          {
+            "factor_id": 2005801,
+            "level": 0
+          },
+          {
+            "factor_id": 2013103,
+            "level": 0
+          },
+          {
+            "factor_id": 2013502,
+            "level": 0
+          },
+          {
+            "factor_id": 2016202,
+            "level": 0
+          },
+          {
+            "factor_id": 2100702,
+            "level": 0
+          },
+          {
+            "factor_id": 10150203,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 23
+      },
+      "circle_info": {
+        "circle_id": 530507547,
+        "name": "UMANITY－風"
+      },
+      "circle_user": {
+        "viewer_id": 370698102522,
+        "circle_id": 530507547,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 116849786618,
+      "name": "MurasakiSana",
+      "honor_id": 106404,
+      "honor_data": {
+        "honor_id": 106404
+      },
+      "last_login_time": "2026-12-07 00:51:44",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30028,
+      "partner_chara_id": 0,
+      "comment": "Small fish in the world full of whales",
+      "fan": 906521557,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30028,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 116849786618,
+        "trained_chara_id": 0,
+        "card_id": 106802,
+        "rank_score": 18946,
+        "rank": 17,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 7,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 5,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 8,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 7,
+        "rarity": 5,
+        "talent_level": 5,
+        "register_time": "2026-11-03 11:36:40",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 2102,
+            "level": 0
+          },
+          {
+            "factor_id": 1000502,
+            "level": 0
+          },
+          {
+            "factor_id": 1001001,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 1002402,
+            "level": 0
+          },
+          {
+            "factor_id": 2005301,
+            "level": 0
+          },
+          {
+            "factor_id": 2005402,
+            "level": 0
+          },
+          {
+            "factor_id": 2007202,
+            "level": 0
+          },
+          {
+            "factor_id": 2011902,
+            "level": 0
+          },
+          {
+            "factor_id": 2024602,
+            "level": 0
+          },
+          {
+            "factor_id": 10680202,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 24
+      },
+      "circle_info": {
+        "circle_id": 768431874,
+        "name": "Umatomos"
+      },
+      "circle_user": {
+        "viewer_id": 116849786618,
+        "circle_id": 768431874,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 527549429305,
+      "name": "Rikka",
+      "honor_id": 105401,
+      "honor_data": {
+        "honor_id": 105401
+      },
+      "last_login_time": "2026-12-07 04:27:25",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 20005,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 34985313,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 20005,
+        "exp": 49790,
+        "limit_break_count": 3
+      },
+      "user_trained_chara": {
+        "viewer_id": 527549429305,
+        "trained_chara_id": 0,
+        "card_id": 101902,
+        "rank_score": 16159,
+        "rank": 16,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 7,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 7,
+        "proper_distance_short": 2,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 3,
+        "rarity": 4,
+        "talent_level": 2,
+        "register_time": "2026-08-26 18:44:12",
+        "factor_info_array": [
+          {
+            "factor_id": 302,
             "level": 0
           },
           {
@@ -10959,35 +10797,23 @@
             "level": 0
           },
           {
-            "factor_id": 1001802,
+            "factor_id": 1001801,
             "level": 0
           },
           {
-            "factor_id": 1001902,
+            "factor_id": 2001602,
             "level": 0
           },
           {
-            "factor_id": 1002202,
+            "factor_id": 2010602,
             "level": 0
           },
           {
-            "factor_id": 1002401,
+            "factor_id": 2022702,
             "level": 0
           },
           {
-            "factor_id": 2000102,
-            "level": 0
-          },
-          {
-            "factor_id": 2015201,
-            "level": 0
-          },
-          {
-            "factor_id": 3000201,
-            "level": 0
-          },
-          {
-            "factor_id": 10260202,
+            "factor_id": 10190202,
             "level": 0
           }
         ],
@@ -10995,12 +10821,322 @@
         "skill_count": 14
       },
       "circle_info": {
-        "circle_id": 360148218,
-        "name": "HIME"
+        "circle_id": 983936352,
+        "name": "Crown Coin"
       },
       "circle_user": {
-        "viewer_id": 630419779833,
-        "circle_id": 360148218,
+        "viewer_id": 527549429305,
+        "circle_id": 983936352,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 138673466341,
+      "name": "KrissP",
+      "honor_id": 100303,
+      "honor_data": {
+        "honor_id": 100303
+      },
+      "last_login_time": "2026-12-07 04:27:25",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30010,
+      "partner_chara_id": 0,
+      "comment": "Cheval grand please come to global",
+      "fan": 79367312,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30010,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 138673466341,
+        "trained_chara_id": 0,
+        "card_id": 100601,
+        "rank_score": 10543,
+        "rank": 13,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 6,
+        "proper_running_style_nige": 3,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 4,
+        "proper_distance_short": 3,
+        "proper_distance_mile": 7,
+        "proper_distance_middle": 8,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 5,
+        "register_time": "2026-01-14 17:30:39",
+        "factor_info_array": [
+          {
+            "factor_id": 203,
+            "level": 0
+          },
+          {
+            "factor_id": 1102,
+            "level": 0
+          },
+          {
+            "factor_id": 2013501,
+            "level": 0
+          },
+          {
+            "factor_id": 10060101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 7
+      },
+      "circle_info": null,
+      "circle_user": {
+        "viewer_id": 138673466341,
+        "circle_id": 0,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 137139784931,
+      "name": "Marco",
+      "honor_id": 100186,
+      "honor_data": {
+        "honor_id": 100186
+      },
+      "last_login_time": "2026-12-07 04:27:14",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30081,
+      "partner_chara_id": 0,
+      "comment": "Let's have fun!",
+      "fan": 175754149,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30081,
+        "exp": 118185,
+        "limit_break_count": 4
+      },
+      "user_trained_chara": {
+        "viewer_id": 137139784931,
+        "trained_chara_id": 0,
+        "card_id": 100702,
+        "rank_score": 14552,
+        "rank": 15,
+        "proper_ground_turf": 7,
+        "proper_ground_dirt": 2,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 7,
+        "proper_running_style_sashi": 6,
+        "proper_running_style_oikomi": 7,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 6,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 3,
+        "talent_level": 3,
+        "register_time": "2026-09-04 17:57:04",
+        "factor_info_array": [
+          {
+            "factor_id": 501,
+            "level": 0
+          },
+          {
+            "factor_id": 3301,
+            "level": 0
+          },
+          {
+            "factor_id": 1000601,
+            "level": 0
+          },
+          {
+            "factor_id": 1001101,
+            "level": 0
+          },
+          {
+            "factor_id": 1001902,
+            "level": 0
+          },
+          {
+            "factor_id": 1002102,
+            "level": 0
+          },
+          {
+            "factor_id": 2001501,
+            "level": 0
+          },
+          {
+            "factor_id": 2001901,
+            "level": 0
+          },
+          {
+            "factor_id": 2004901,
+            "level": 0
+          },
+          {
+            "factor_id": 2011101,
+            "level": 0
+          },
+          {
+            "factor_id": 2013902,
+            "level": 0
+          },
+          {
+            "factor_id": 2015901,
+            "level": 0
+          },
+          {
+            "factor_id": 2016602,
+            "level": 0
+          },
+          {
+            "factor_id": 2017001,
+            "level": 0
+          },
+          {
+            "factor_id": 2021001,
+            "level": 0
+          },
+          {
+            "factor_id": 2100701,
+            "level": 0
+          },
+          {
+            "factor_id": 10070201,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 21
+      },
+      "circle_info": {
+        "circle_id": 593781607,
+        "name": "ULegend"
+      },
+      "circle_user": {
+        "viewer_id": 137139784931,
+        "circle_id": 593781607,
+        "membership": 0,
+        "join_time": "0000-00-00 00:00:00",
+        "penalty_end_time": "0000-00-00 00:00:00",
+        "item_request_end_time": "0000-00-00 00:00:00",
+        "last_check_post_id": 0,
+        "ranking_result_check_time": "0000-00-00 00:00:00"
+      },
+      "friend_state": 0
+    },
+    {
+      "viewer_id": 262989964515,
+      "name": "Devil Misha",
+      "honor_id": 102102,
+      "honor_data": {
+        "honor_id": 102102
+      },
+      "last_login_time": "2026-12-07 04:27:11",
+      "leader_chara_id": 0,
+      "leader_chara_dress_id": 0,
+      "support_card_id": 30021,
+      "partner_chara_id": 0,
+      "comment": "加油！let’s love our uma！",
+      "fan": 218807263,
+      "rank_score": 0,
+      "team_stadium_win_count": 0,
+      "single_mode_play_count": 0,
+      "team_evaluation_point": 0,
+      "user_support_card": {
+        "support_card_id": 30021,
+        "exp": 82935,
+        "limit_break_count": 3
+      },
+      "user_trained_chara": {
+        "viewer_id": 262989964515,
+        "trained_chara_id": 0,
+        "card_id": 103501,
+        "rank_score": 13036,
+        "rank": 14,
+        "proper_ground_turf": 8,
+        "proper_ground_dirt": 1,
+        "proper_running_style_nige": 1,
+        "proper_running_style_senko": 6,
+        "proper_running_style_sashi": 7,
+        "proper_running_style_oikomi": 1,
+        "proper_distance_short": 1,
+        "proper_distance_mile": 2,
+        "proper_distance_middle": 7,
+        "proper_distance_long": 7,
+        "rarity": 5,
+        "talent_level": 5,
+        "register_time": "2026-11-21 14:46:21",
+        "factor_info_array": [
+          {
+            "factor_id": 102,
+            "level": 0
+          },
+          {
+            "factor_id": 1103,
+            "level": 0
+          },
+          {
+            "factor_id": 1001001,
+            "level": 0
+          },
+          {
+            "factor_id": 1001202,
+            "level": 0
+          },
+          {
+            "factor_id": 1002302,
+            "level": 0
+          },
+          {
+            "factor_id": 2003602,
+            "level": 0
+          },
+          {
+            "factor_id": 2005001,
+            "level": 0
+          },
+          {
+            "factor_id": 2013902,
+            "level": 0
+          },
+          {
+            "factor_id": 2021201,
+            "level": 0
+          },
+          {
+            "factor_id": 10350101,
+            "level": 0
+          }
+        ],
+        "factor_extend_array": [],
+        "skill_count": 13
+      },
+      "circle_info": {
+        "circle_id": 407615257,
+        "name": "Premarin"
+      },
+      "circle_user": {
+        "viewer_id": 262989964515,
+        "circle_id": 407615257,
         "membership": 0,
         "join_time": "0000-00-00 00:00:00",
         "penalty_end_time": "0000-00-00 00:00:00",
@@ -11304,7 +11440,7 @@
         "honor_id": 100190
       },
       "name": "PseudomorphAi",
-      "last_login_time": "2026-12-05 20:42:25",
+      "last_login_time": "2026-12-06 19:29:54",
       "support_card_id": 30028,
       "user_support_card": {
         "support_card_id": 30028,
@@ -11319,7 +11455,7 @@
         "honor_id": 105904
       },
       "name": "Slist",
-      "last_login_time": "2026-12-06 15:07:51",
+      "last_login_time": "2026-12-06 18:16:51",
       "support_card_id": 30010,
       "user_support_card": {
         "support_card_id": 30010,
@@ -11364,7 +11500,7 @@
         "honor_id": 104101
       },
       "name": "Tony",
-      "last_login_time": "2026-12-06 16:20:37",
+      "last_login_time": "2026-12-07 03:27:10",
       "support_card_id": 30019,
       "user_support_card": {
         "support_card_id": 30019,
@@ -11394,7 +11530,7 @@
         "honor_id": 100705
       },
       "name": "Bibinho",
-      "last_login_time": "2026-12-06 15:52:41",
+      "last_login_time": "2026-12-06 19:39:56",
       "support_card_id": 30045,
       "user_support_card": {
         "support_card_id": 30045,
@@ -11409,7 +11545,7 @@
         "honor_id": 101201
       },
       "name": "Cyntia",
-      "last_login_time": "2026-12-06 03:45:22",
+      "last_login_time": "2026-12-06 18:35:50",
       "support_card_id": 30034,
       "user_support_card": {
         "support_card_id": 30034,
@@ -11454,7 +11590,7 @@
         "honor_id": 409401
       },
       "name": "Gemix",
-      "last_login_time": "2026-12-05 17:46:57",
+      "last_login_time": "2026-12-06 17:34:55",
       "support_card_id": 30010,
       "user_support_card": {
         "support_card_id": 30010,
@@ -11469,7 +11605,7 @@
         "honor_id": 102004
       },
       "name": "Posti",
-      "last_login_time": "2026-12-05 22:00:04",
+      "last_login_time": "2026-12-06 18:46:53",
       "support_card_id": 30134,
       "user_support_card": {
         "support_card_id": 30134,
@@ -11529,7 +11665,7 @@
         "honor_id": 407201
       },
       "name": "Razuro",
-      "last_login_time": "2026-12-06 13:20:39",
+      "last_login_time": "2026-12-07 01:16:29",
       "support_card_id": 30028,
       "user_support_card": {
         "support_card_id": 30028,
@@ -11544,7 +11680,7 @@
         "honor_id": 101120
       },
       "name": "RedShirtKing",
-      "last_login_time": "2026-12-06 08:37:38",
+      "last_login_time": "2026-12-07 00:20:06",
       "support_card_id": 30052,
       "user_support_card": {
         "support_card_id": 30052,
